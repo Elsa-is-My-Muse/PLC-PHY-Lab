@@ -1,0 +1,5397 @@
+{
+  "schema": "plc-phy-lab.template-candidates.v1",
+  "selection": "Phase-invariant normalized native-rate preamble correlation; every sample start in declared interval searched",
+  "sample_semantics": "preamble_template_start",
+  "selection_is_exhaustive": false,
+  "requested_sample_interval": [
+    550000000,
+    650000000
+  ],
+  "sample_rate_hz": 10000000,
+  "center_frequency_hz": 14000000,
+  "threshold": 0.2,
+  "prominence": 0.05,
+  "distance_us": 30.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "scan_complete": true,
+  "sources": [
+    {
+      "file": "segment-000011.cs8",
+      "sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "source_hash_verified": true
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "source_hash_verified": true
+    }
+  ],
+  "candidates": [
+    {
+      "file": "segment-000011.cs8",
+      "sample": 18774931,
+      "stream_sample": 568774931,
+      "correlation": 0.3925907345562708
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 19144224,
+      "stream_sample": 569144224,
+      "correlation": 0.46405947455706037
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 19544457,
+      "stream_sample": 569544457,
+      "correlation": 0.4816599508818033
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 19944092,
+      "stream_sample": 569944092,
+      "correlation": 0.4607772128106885
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 20344572,
+      "stream_sample": 570344572,
+      "correlation": 0.3884904221473159
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 20744550,
+      "stream_sample": 570744550,
+      "correlation": 0.46989738745619153
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 21144180,
+      "stream_sample": 571144180,
+      "correlation": 0.38276259059418033
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 21544532,
+      "stream_sample": 571544532,
+      "correlation": 0.48047882999856706
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 21944525,
+      "stream_sample": 571944525,
+      "correlation": 0.4563731560877406
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 22344529,
+      "stream_sample": 572344529,
+      "correlation": 0.48944557083397944
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 22744394,
+      "stream_sample": 572744394,
+      "correlation": 0.47892802659766376
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 23144139,
+      "stream_sample": 573144139,
+      "correlation": 0.43424633566448984
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 23544083,
+      "stream_sample": 573544083,
+      "correlation": 0.4402087400689555
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 23944129,
+      "stream_sample": 573944129,
+      "correlation": 0.4767515609606545
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 24344373,
+      "stream_sample": 574344373,
+      "correlation": 0.4878991959089721
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 24744468,
+      "stream_sample": 574744468,
+      "correlation": 0.4673825689758106
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 25143982,
+      "stream_sample": 575143982,
+      "correlation": 0.4380829849160052
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 25543976,
+      "stream_sample": 575543976,
+      "correlation": 0.4820924982980843
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 25943968,
+      "stream_sample": 575943968,
+      "correlation": 0.434274819504514
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 26344089,
+      "stream_sample": 576344089,
+      "correlation": 0.4420075716313363
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 26743951,
+      "stream_sample": 576743951,
+      "correlation": 0.47693825985136923
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 27144006,
+      "stream_sample": 577144006,
+      "correlation": 0.4353022833736528
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 27544293,
+      "stream_sample": 577544293,
+      "correlation": 0.4717720397022439
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 27944352,
+      "stream_sample": 577944352,
+      "correlation": 0.4481612119472453
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 28344408,
+      "stream_sample": 578344408,
+      "correlation": 0.4956798617330874
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 28744320,
+      "stream_sample": 578744320,
+      "correlation": 0.3955552891303578
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 29144258,
+      "stream_sample": 579144258,
+      "correlation": 0.481994680985432
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 29543894,
+      "stream_sample": 579543894,
+      "correlation": 0.4809488699083814
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 29943887,
+      "stream_sample": 579943887,
+      "correlation": 0.46303166782381777
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 30343890,
+      "stream_sample": 580343890,
+      "correlation": 0.4420707212419479
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 30744283,
+      "stream_sample": 580744283,
+      "correlation": 0.39969031274610695
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 31144217,
+      "stream_sample": 581144217,
+      "correlation": 0.49050980181404796
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 31543853,
+      "stream_sample": 581543853,
+      "correlation": 0.4813114658345258
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 31943848,
+      "stream_sample": 581943848,
+      "correlation": 0.4948849210298568
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 32349796,
+      "stream_sample": 582349796,
+      "correlation": 0.474495428133346
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 32744312,
+      "stream_sample": 582744312,
+      "correlation": 0.4600005843497003
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 33144177,
+      "stream_sample": 583144177,
+      "correlation": 0.48358765500565676
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 33543815,
+      "stream_sample": 583543815,
+      "correlation": 0.43295806550787796
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 33943808,
+      "stream_sample": 583943808,
+      "correlation": 0.4875789593199967
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 34344283,
+      "stream_sample": 584344283,
+      "correlation": 0.494623886146667
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 34744098,
+      "stream_sample": 584744098,
+      "correlation": 0.39297591585207864
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 35143894,
+      "stream_sample": 585143894,
+      "correlation": 0.47569578421768205
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 35544195,
+      "stream_sample": 585544195,
+      "correlation": 0.43035830749696896
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 35944176,
+      "stream_sample": 585944176,
+      "correlation": 0.3903215383219056
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 36343885,
+      "stream_sample": 586343885,
+      "correlation": 0.4436075234547785
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 36744160,
+      "stream_sample": 586744160,
+      "correlation": 0.3906198465787834
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 37143854,
+      "stream_sample": 587143854,
+      "correlation": 0.46594635996904216
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 37544140,
+      "stream_sample": 587544140,
+      "correlation": 0.37867412802508826
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 37944085,
+      "stream_sample": 587944085,
+      "correlation": 0.4415903848240197
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 38344085,
+      "stream_sample": 588344085,
+      "correlation": 0.4177740202796638
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 38744186,
+      "stream_sample": 588744186,
+      "correlation": 0.483476623830525
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 39143813,
+      "stream_sample": 589143813,
+      "correlation": 0.4595703534867355
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 39544165,
+      "stream_sample": 589544165,
+      "correlation": 0.44072245325832027
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 39944044,
+      "stream_sample": 589944044,
+      "correlation": 0.43721193159008326
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 40343943,
+      "stream_sample": 590343943,
+      "correlation": 0.43030785730966353
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 40744145,
+      "stream_sample": 590744145,
+      "correlation": 0.534332266799868
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 41143721,
+      "stream_sample": 591143721,
+      "correlation": 0.4252435413919693
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 41544125,
+      "stream_sample": 591544125,
+      "correlation": 0.5131167211555657
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 41943760,
+      "stream_sample": 591943760,
+      "correlation": 0.2707077772937979
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 42343648,
+      "stream_sample": 592343648,
+      "correlation": 0.4211993827307127
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 42744107,
+      "stream_sample": 592744107,
+      "correlation": 0.4644400551562249
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 43143731,
+      "stream_sample": 593143731,
+      "correlation": 0.40851142298998344
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 43543727,
+      "stream_sample": 593543727,
+      "correlation": 0.4066627221567068
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 43943961,
+      "stream_sample": 593943961,
+      "correlation": 0.37370782380055145
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 44343605,
+      "stream_sample": 594343605,
+      "correlation": 0.43247376415406186
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 44744059,
+      "stream_sample": 594744059,
+      "correlation": 0.4166400565469359
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 45143572,
+      "stream_sample": 595143572,
+      "correlation": 0.44819665226955113
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 45544042,
+      "stream_sample": 595544042,
+      "correlation": 0.3519574975573077
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 45943561,
+      "stream_sample": 595943561,
+      "correlation": 0.3939740809150792
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 46343564,
+      "stream_sample": 596343564,
+      "correlation": 0.3800975562839009
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 46743544,
+      "stream_sample": 596743544,
+      "correlation": 0.3944307233856899
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 47143530,
+      "stream_sample": 597143530,
+      "correlation": 0.3639259658761149
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 47543642,
+      "stream_sample": 597543642,
+      "correlation": 0.4244946177089646
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 47943998,
+      "stream_sample": 597943998,
+      "correlation": 0.4380082495238868
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 48343882,
+      "stream_sample": 598343882,
+      "correlation": 0.43596732429544455
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 48743863,
+      "stream_sample": 598743863,
+      "correlation": 0.44666244675174666
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49143850,
+      "stream_sample": 599143850,
+      "correlation": 0.42755904297100666
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49543485,
+      "stream_sample": 599543485,
+      "correlation": 0.41431894750655945
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49661296,
+      "stream_sample": 599661296,
+      "correlation": 0.6149023103261706
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49666574,
+      "stream_sample": 599666574,
+      "correlation": 0.7352421124462837
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49714171,
+      "stream_sample": 599714171,
+      "correlation": 0.38897651063343003
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49719449,
+      "stream_sample": 599719449,
+      "correlation": 0.3962624874819101
+    },
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49943596,
+      "stream_sample": 599943596,
+      "correlation": 0.36042772597568795
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 262949,
+      "stream_sample": 600262949,
+      "correlation": 0.7378686548348161
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 268176,
+      "stream_sample": 600268176,
+      "correlation": 0.6623526680933066
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 286309,
+      "stream_sample": 600286309,
+      "correlation": 0.7040708081564402
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 291587,
+      "stream_sample": 600291587,
+      "correlation": 0.7488870767451121
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 343845,
+      "stream_sample": 600343845,
+      "correlation": 0.4092158679027632
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 541924,
+      "stream_sample": 600541924,
+      "correlation": 0.7172970460881676
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 547203,
+      "stream_sample": 600547203,
+      "correlation": 0.6274860176949184
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 563543,
+      "stream_sample": 600563543,
+      "correlation": 0.20337947452137325
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 563850,
+      "stream_sample": 600563850,
+      "correlation": 0.7012641682127714
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 569129,
+      "stream_sample": 600569129,
+      "correlation": 0.6554447485811401
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 589762,
+      "stream_sample": 600589762,
+      "correlation": 0.43511985641442896
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 595040,
+      "stream_sample": 600595040,
+      "correlation": 0.40536063408449424
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 743830,
+      "stream_sample": 600743830,
+      "correlation": 0.410660021206406
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 802048,
+      "stream_sample": 600802048,
+      "correlation": 0.7417643281030443
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 807275,
+      "stream_sample": 600807275,
+      "correlation": 0.6619181163410679
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 827960,
+      "stream_sample": 600827960,
+      "correlation": 0.4491864758650295
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 833238,
+      "stream_sample": 600833238,
+      "correlation": 0.4277886344272502
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1061577,
+      "stream_sample": 601061577,
+      "correlation": 0.7011675890834477
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1066548,
+      "stream_sample": 601066548,
+      "correlation": 0.20825924385791353
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1066855,
+      "stream_sample": 601066855,
+      "correlation": 0.7551598459572618
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1087846,
+      "stream_sample": 601087846,
+      "correlation": 0.4138261615049411
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1093124,
+      "stream_sample": 601093124,
+      "correlation": 0.42246728812876894
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1143458,
+      "stream_sample": 601143458,
+      "correlation": 0.436827934183691
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1322093,
+      "stream_sample": 601322093,
+      "correlation": 0.6610578450308885
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1327372,
+      "stream_sample": 601327372,
+      "correlation": 0.6756121449128322
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1348004,
+      "stream_sample": 601348004,
+      "correlation": 0.4064612177007246
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1353283,
+      "stream_sample": 601353283,
+      "correlation": 0.42334880947517106
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1543812,
+      "stream_sample": 601543812,
+      "correlation": 0.40777459077845435
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1581153,
+      "stream_sample": 601581153,
+      "correlation": 0.7211168759225334
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1586431,
+      "stream_sample": 601586431,
+      "correlation": 0.7262410454411087
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1607064,
+      "stream_sample": 601607064,
+      "correlation": 0.42110967526476073
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1612342,
+      "stream_sample": 601612342,
+      "correlation": 0.445023032501644
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1657408,
+      "stream_sample": 601657408,
+      "correlation": 0.7140928482730818
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1662686,
+      "stream_sample": 601662686,
+      "correlation": 0.7577050485686375
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1683320,
+      "stream_sample": 601683320,
+      "correlation": 0.42659334195694687
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1688598,
+      "stream_sample": 601688598,
+      "correlation": 0.4337426358975472
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1779484,
+      "stream_sample": 601779484,
+      "correlation": 0.4560261196895303
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1919058,
+      "stream_sample": 601919058,
+      "correlation": 0.6249704158171868
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1924336,
+      "stream_sample": 601924336,
+      "correlation": 0.7224841818079791
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1944969,
+      "stream_sample": 601944969,
+      "correlation": 0.4125765481282868
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1950247,
+      "stream_sample": 601950247,
+      "correlation": 0.445813255583062
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1993746,
+      "stream_sample": 601993746,
+      "correlation": 0.41234544447332044
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1999023,
+      "stream_sample": 601999023,
+      "correlation": 0.42727645051431806
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2066274,
+      "stream_sample": 602066274,
+      "correlation": 0.6451380491163506
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2071552,
+      "stream_sample": 602071552,
+      "correlation": 0.7471269538591095
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2087534,
+      "stream_sample": 602087534,
+      "correlation": 0.20295100673717845
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2087841,
+      "stream_sample": 602087841,
+      "correlation": 0.7204613673536661
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2093120,
+      "stream_sample": 602093120,
+      "correlation": 0.6264287228545551
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2140645,
+      "stream_sample": 602140645,
+      "correlation": 0.40291975035228017
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2145924,
+      "stream_sample": 602145924,
+      "correlation": 0.43091110895825735
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2183839,
+      "stream_sample": 602183839,
+      "correlation": 0.44558316158512223
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2579823,
+      "stream_sample": 602579823,
+      "correlation": 0.41886770625103237
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2979693,
+      "stream_sample": 602979693,
+      "correlation": 0.41305974697281356
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3379352,
+      "stream_sample": 603379352,
+      "correlation": 0.4341165047365286
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3490216,
+      "stream_sample": 603490216,
+      "correlation": 0.7490360897275408
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3495187,
+      "stream_sample": 603495187,
+      "correlation": 0.21704083754663822
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3495494,
+      "stream_sample": 603495494,
+      "correlation": 0.6801278173853718
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3514335,
+      "stream_sample": 603514335,
+      "correlation": 0.43016535630195274
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3519614,
+      "stream_sample": 603519614,
+      "correlation": 0.4462231867202674
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3533763,
+      "stream_sample": 603533763,
+      "correlation": 0.2439424788969258
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3534828,
+      "stream_sample": 603534828,
+      "correlation": 0.4331985768511943
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3549019,
+      "stream_sample": 603549019,
+      "correlation": 0.252093888586524
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3550440,
+      "stream_sample": 603550440,
+      "correlation": 0.747750681656577
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3562183,
+      "stream_sample": 603562183,
+      "correlation": 0.4328640490191327
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3572847,
+      "stream_sample": 603572847,
+      "correlation": 0.4144870058083709
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3586991,
+      "stream_sample": 603586991,
+      "correlation": 0.24370998865067542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3588418,
+      "stream_sample": 603588418,
+      "correlation": 0.4211335881245718
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3599851,
+      "stream_sample": 603599851,
+      "correlation": 0.20548643983053866
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3600158,
+      "stream_sample": 603600158,
+      "correlation": 0.7390533097392284
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3779404,
+      "stream_sample": 603779404,
+      "correlation": 0.42090314340519713
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 4179796,
+      "stream_sample": 604179796,
+      "correlation": 0.3437694038690258
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 4579322,
+      "stream_sample": 604579322,
+      "correlation": 0.42028977280021
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 4979341,
+      "stream_sample": 604979341,
+      "correlation": 0.4236573809086416
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 5379431,
+      "stream_sample": 605379431,
+      "correlation": 0.44380523065087896
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 5779283,
+      "stream_sample": 605779283,
+      "correlation": 0.43427152217149584
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 6179854,
+      "stream_sample": 606179854,
+      "correlation": 0.4271024033182039
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 6579385,
+      "stream_sample": 606579385,
+      "correlation": 0.4433572326694886
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 6979444,
+      "stream_sample": 606979444,
+      "correlation": 0.44554963435138856
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 7379811,
+      "stream_sample": 607379811,
+      "correlation": 0.40641950017521183
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 7779239,
+      "stream_sample": 607779239,
+      "correlation": 0.42011872042337617
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 8179711,
+      "stream_sample": 608179711,
+      "correlation": 0.45712155467305265
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 8580156,
+      "stream_sample": 608580156,
+      "correlation": 0.4410446831939799
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 8979575,
+      "stream_sample": 608979575,
+      "correlation": 0.41707058999267616
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 9379706,
+      "stream_sample": 609379706,
+      "correlation": 0.3769697465337674
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 9779331,
+      "stream_sample": 609779331,
+      "correlation": 0.43624256333814737
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10179196,
+      "stream_sample": 610179196,
+      "correlation": 0.414235473955704
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10579293,
+      "stream_sample": 610579293,
+      "correlation": 0.4194409872305253
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10813390,
+      "stream_sample": 610813390,
+      "correlation": 0.6195073056533206
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10825185,
+      "stream_sample": 610825185,
+      "correlation": 0.44229630709612255
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10898060,
+      "stream_sample": 610898060,
+      "correlation": 0.42329935970044097
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10905601,
+      "stream_sample": 610905601,
+      "correlation": 0.7367598126669981
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 10979651,
+      "stream_sample": 610979651,
+      "correlation": 0.41456718205566306
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11379186,
+      "stream_sample": 611379186,
+      "correlation": 0.4257691937474451
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11779520,
+      "stream_sample": 611779520,
+      "correlation": 0.4417578028398806
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11854583,
+      "stream_sample": 611854583,
+      "correlation": 0.7169393357335807
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11862128,
+      "stream_sample": 611862128,
+      "correlation": 0.4430130668733124
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11906583,
+      "stream_sample": 611906583,
+      "correlation": 0.401088638649148
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11914072,
+      "stream_sample": 611914072,
+      "correlation": 0.6210682428498357
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11974036,
+      "stream_sample": 611974036,
+      "correlation": 0.6684250181736909
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 11981632,
+      "stream_sample": 611981632,
+      "correlation": 0.3537909929199464
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 12179634,
+      "stream_sample": 612179634,
+      "correlation": 0.41602945558787446
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 12579139,
+      "stream_sample": 612579139,
+      "correlation": 0.44068948410279746
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 12810874,
+      "stream_sample": 612810874,
+      "correlation": 0.7322261592119644
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 12818418,
+      "stream_sample": 612818418,
+      "correlation": 0.43024205718987907
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 12979136,
+      "stream_sample": 612979136,
+      "correlation": 0.4204115025934657
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13155920,
+      "stream_sample": 613155920,
+      "correlation": 0.7516763773384814
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13163464,
+      "stream_sample": 613163464,
+      "correlation": 0.44785611891508537
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13286726,
+      "stream_sample": 613286726,
+      "correlation": 0.4291408357412551
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13294266,
+      "stream_sample": 613294266,
+      "correlation": 0.7161715227164358
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13379142,
+      "stream_sample": 613379142,
+      "correlation": 0.4081944738062866
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13454497,
+      "stream_sample": 613454497,
+      "correlation": 0.7108240487568845
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13462042,
+      "stream_sample": 613462042,
+      "correlation": 0.4216040850167164
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13547501,
+      "stream_sample": 613547501,
+      "correlation": 0.44215219586011884
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13555042,
+      "stream_sample": 613555042,
+      "correlation": 0.7538495826850137
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13654134,
+      "stream_sample": 613654134,
+      "correlation": 0.667880380143364
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13661678,
+      "stream_sample": 613661678,
+      "correlation": 0.4287001378445466
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13746981,
+      "stream_sample": 613746981,
+      "correlation": 0.4007627521735786
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13754521,
+      "stream_sample": 613754521,
+      "correlation": 0.7212270908174403
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13780260,
+      "stream_sample": 613780260,
+      "correlation": 0.43127949327863213
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13894576,
+      "stream_sample": 613894576,
+      "correlation": 0.7127840364393321
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13902120,
+      "stream_sample": 613902120,
+      "correlation": 0.4204804518693703
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13987318,
+      "stream_sample": 613987318,
+      "correlation": 0.4362301214570526
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 13994808,
+      "stream_sample": 613994808,
+      "correlation": 0.6743741720118693
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14114502,
+      "stream_sample": 614114502,
+      "correlation": 0.7384877077678207
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14122046,
+      "stream_sample": 614122046,
+      "correlation": 0.40327990281926956
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14179592,
+      "stream_sample": 614179592,
+      "correlation": 0.4290674650236828
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14227162,
+      "stream_sample": 614227162,
+      "correlation": 0.4354601498923541
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14234703,
+      "stream_sample": 614234703,
+      "correlation": 0.7533940939664253
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14333569,
+      "stream_sample": 614333569,
+      "correlation": 0.7168618838171938
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14341114,
+      "stream_sample": 614341114,
+      "correlation": 0.41244113415481204
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14406451,
+      "stream_sample": 614406451,
+      "correlation": 0.4365767623362475
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14413940,
+      "stream_sample": 614413940,
+      "correlation": 0.6463536776859126
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14457261,
+      "stream_sample": 614457261,
+      "correlation": 0.4659815251209991
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14464803,
+      "stream_sample": 614464803,
+      "correlation": 0.6686487939003892
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14579461,
+      "stream_sample": 614579461,
+      "correlation": 0.3613583403500662
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14633339,
+      "stream_sample": 614633339,
+      "correlation": 0.7252470020715742
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14640884,
+      "stream_sample": 614640884,
+      "correlation": 0.36063925320128914
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14906574,
+      "stream_sample": 614906574,
+      "correlation": 0.4414179220377782
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14914115,
+      "stream_sample": 614914115,
+      "correlation": 0.6827482985285273
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 14979094,
+      "stream_sample": 614979094,
+      "correlation": 0.41640895279618173
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 15379464,
+      "stream_sample": 615379464,
+      "correlation": 0.43839327820707175
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 15779433,
+      "stream_sample": 615779433,
+      "correlation": 0.6331366183968404
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 16179191,
+      "stream_sample": 616179191,
+      "correlation": 0.6601527535690299
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 16579413,
+      "stream_sample": 616579413,
+      "correlation": 0.6405231585198524
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 16979354,
+      "stream_sample": 616979354,
+      "correlation": 0.5423027221318759
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17379179,
+      "stream_sample": 617379179,
+      "correlation": 0.618751476693294
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17393029,
+      "stream_sample": 617393029,
+      "correlation": 0.734618912153435
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17400571,
+      "stream_sample": 617400571,
+      "correlation": 0.6394264113942155
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17413402,
+      "stream_sample": 617413402,
+      "correlation": 0.7300464317823059
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17420893,
+      "stream_sample": 617420893,
+      "correlation": 0.575918835606478
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17455755,
+      "stream_sample": 617455755,
+      "correlation": 0.6709150513449637
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17463298,
+      "stream_sample": 617463298,
+      "correlation": 0.7311939315934975
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17476845,
+      "stream_sample": 617476845,
+      "correlation": 0.6394956413204197
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17484388,
+      "stream_sample": 617484388,
+      "correlation": 0.7260094365891396
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 17779462,
+      "stream_sample": 617779462,
+      "correlation": 0.5668944619419002
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 18179504,
+      "stream_sample": 618179504,
+      "correlation": 0.6016534753142625
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 18579081,
+      "stream_sample": 618579081,
+      "correlation": 0.5817167998564572
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 18979480,
+      "stream_sample": 618979480,
+      "correlation": 0.6158714348106483
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 19379494,
+      "stream_sample": 619379494,
+      "correlation": 0.6518474880895834
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 19779414,
+      "stream_sample": 619779414,
+      "correlation": 0.5991849414540712
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 20179346,
+      "stream_sample": 620179346,
+      "correlation": 0.5856260256997797
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 20579088,
+      "stream_sample": 620579088,
+      "correlation": 0.6368217785588018
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 20979080,
+      "stream_sample": 620979080,
+      "correlation": 0.5614688164559987
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 21379095,
+      "stream_sample": 621379095,
+      "correlation": 0.6284512041046398
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 21779257,
+      "stream_sample": 621779257,
+      "correlation": 0.5559226450638509
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 22179422,
+      "stream_sample": 622179422,
+      "correlation": 0.570580862648584
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 22578933,
+      "stream_sample": 622578933,
+      "correlation": 0.6767741089960839
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 22978924,
+      "stream_sample": 622978924,
+      "correlation": 0.5651105575975981
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 23378938,
+      "stream_sample": 623378938,
+      "correlation": 0.6393468829328786
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 23779025,
+      "stream_sample": 623779025,
+      "correlation": 0.6288621092390277
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 24178906,
+      "stream_sample": 624178906,
+      "correlation": 0.661075332365913
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 24579006,
+      "stream_sample": 624579006,
+      "correlation": 0.6229179174939635
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 24979188,
+      "stream_sample": 624979188,
+      "correlation": 0.5492868696316169
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 25379372,
+      "stream_sample": 625379372,
+      "correlation": 0.6147705347849032
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 25779343,
+      "stream_sample": 625779343,
+      "correlation": 0.6272228834718065
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26179172,
+      "stream_sample": 626179172,
+      "correlation": 0.5809800036702241
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26217153,
+      "stream_sample": 626217153,
+      "correlation": 0.5806024288805594
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26224696,
+      "stream_sample": 626224696,
+      "correlation": 0.618360359627416
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26333767,
+      "stream_sample": 626333767,
+      "correlation": 0.7193459429339373
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26341310,
+      "stream_sample": 626341310,
+      "correlation": 0.5791902162492556
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26406448,
+      "stream_sample": 626406448,
+      "correlation": 0.6428363494510051
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26413939,
+      "stream_sample": 626413939,
+      "correlation": 0.6214034959258705
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26437163,
+      "stream_sample": 626437163,
+      "correlation": 0.5452077464413766
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26444757,
+      "stream_sample": 626444757,
+      "correlation": 0.6984060848775058
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26535141,
+      "stream_sample": 626535141,
+      "correlation": 0.6224279111505039
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26542632,
+      "stream_sample": 626542632,
+      "correlation": 0.5322389785524948
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26578854,
+      "stream_sample": 626578854,
+      "correlation": 0.6625136791218755
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26627748,
+      "stream_sample": 626627748,
+      "correlation": 0.5655442537915765
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26635035,
+      "stream_sample": 626635035,
+      "correlation": 0.22771899916107805
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26635342,
+      "stream_sample": 626635342,
+      "correlation": 0.7095889704367333
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26733328,
+      "stream_sample": 626733328,
+      "correlation": 0.6251315353267239
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26740922,
+      "stream_sample": 626740922,
+      "correlation": 0.638226600306312
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26827379,
+      "stream_sample": 626827379,
+      "correlation": 0.5365111622217532
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26834973,
+      "stream_sample": 626834973,
+      "correlation": 0.7240092517957776
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26933023,
+      "stream_sample": 626933023,
+      "correlation": 0.2109410369061832
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26933330,
+      "stream_sample": 626933330,
+      "correlation": 0.7028700163002131
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26940873,
+      "stream_sample": 626940873,
+      "correlation": 0.5406412353306737
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 26978843,
+      "stream_sample": 626978843,
+      "correlation": 0.6624104980837572
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27027015,
+      "stream_sample": 627027015,
+      "correlation": 0.5760010850929872
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27034609,
+      "stream_sample": 627034609,
+      "correlation": 0.7178556365075593
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27135191,
+      "stream_sample": 627135191,
+      "correlation": 0.6283443318200972
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27142733,
+      "stream_sample": 627142733,
+      "correlation": 0.6159523485278392
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27227474,
+      "stream_sample": 627227474,
+      "correlation": 0.6216184980158931
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27234966,
+      "stream_sample": 627234966,
+      "correlation": 0.6560166857259817
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27334870,
+      "stream_sample": 627334870,
+      "correlation": 0.7172163487937891
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27342361,
+      "stream_sample": 627342361,
+      "correlation": 0.5843626709206796
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27379326,
+      "stream_sample": 627379326,
+      "correlation": 0.6494403341488
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27406420,
+      "stream_sample": 627406420,
+      "correlation": 0.597393344886541
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27413963,
+      "stream_sample": 627413963,
+      "correlation": 0.7204733172722633
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27437187,
+      "stream_sample": 627437187,
+      "correlation": 0.6491753286803837
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27444729,
+      "stream_sample": 627444729,
+      "correlation": 0.7125615472246952
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27534875,
+      "stream_sample": 627534875,
+      "correlation": 0.6303687472984014
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27542366,
+      "stream_sample": 627542366,
+      "correlation": 0.5411436037441218
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27627052,
+      "stream_sample": 627627052,
+      "correlation": 0.5963551458382169
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27634646,
+      "stream_sample": 627634646,
+      "correlation": 0.7098659870057197
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27734064,
+      "stream_sample": 627734064,
+      "correlation": 0.65271085774746
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27741658,
+      "stream_sample": 627741658,
+      "correlation": 0.6365748237854544
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27779305,
+      "stream_sample": 627779305,
+      "correlation": 0.6584476477386219
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27827425,
+      "stream_sample": 627827425,
+      "correlation": 0.6162765650040469
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27834968,
+      "stream_sample": 627834968,
+      "correlation": 0.711102625483468
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27894077,
+      "stream_sample": 627894077,
+      "correlation": 0.6501000164525277
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27901620,
+      "stream_sample": 627901620,
+      "correlation": 0.5988452261185323
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27953941,
+      "stream_sample": 627953941,
+      "correlation": 0.7121786013337813
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 27961484,
+      "stream_sample": 627961484,
+      "correlation": 0.618251780813539
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28037227,
+      "stream_sample": 628037227,
+      "correlation": 0.5809456543346075
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28044769,
+      "stream_sample": 628044769,
+      "correlation": 0.7112198951786101
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28153495,
+      "stream_sample": 628153495,
+      "correlation": 0.7163341521456223
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28161038,
+      "stream_sample": 628161038,
+      "correlation": 0.5904968298533724
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28187235,
+      "stream_sample": 628187235,
+      "correlation": 0.6523296557949286
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28247424,
+      "stream_sample": 628247424,
+      "correlation": 0.6411410887044785
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28254659,
+      "stream_sample": 628254659,
+      "correlation": 0.20510858115515823
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28254966,
+      "stream_sample": 628254966,
+      "correlation": 0.7039901062948678
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28354932,
+      "stream_sample": 628354932,
+      "correlation": 0.7057681059123297
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28362423,
+      "stream_sample": 628362423,
+      "correlation": 0.5883542318928427
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28447122,
+      "stream_sample": 628447122,
+      "correlation": 0.5692321995692604
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28454716,
+      "stream_sample": 628454716,
+      "correlation": 0.6969145072618349
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28555363,
+      "stream_sample": 628555363,
+      "correlation": 0.7204967286762679
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28562854,
+      "stream_sample": 628562854,
+      "correlation": 0.5504676055473408
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28588986,
+      "stream_sample": 628588986,
+      "correlation": 0.6484641337135761
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28606762,
+      "stream_sample": 628606762,
+      "correlation": 0.6365970077752295
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28614305,
+      "stream_sample": 628614305,
+      "correlation": 0.7333704850704377
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28657415,
+      "stream_sample": 628657415,
+      "correlation": 0.6454104171829907
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28664958,
+      "stream_sample": 628664958,
+      "correlation": 0.6703555292362279
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28754114,
+      "stream_sample": 628754114,
+      "correlation": 0.722353138123546
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28761657,
+      "stream_sample": 628761657,
+      "correlation": 0.5886652012287601
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28847660,
+      "stream_sample": 628847660,
+      "correlation": 0.6701797358012407
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28855203,
+      "stream_sample": 628855203,
+      "correlation": 0.7347493499749543
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28953830,
+      "stream_sample": 628953830,
+      "correlation": 0.6978375602083409
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28961373,
+      "stream_sample": 628961373,
+      "correlation": 0.6583244777022811
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 28987454,
+      "stream_sample": 628987454,
+      "correlation": 0.5546528897894885
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29047535,
+      "stream_sample": 629047535,
+      "correlation": 0.592341723642801
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29055026,
+      "stream_sample": 629055026,
+      "correlation": 0.6423584396222237
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29055334,
+      "stream_sample": 629055334,
+      "correlation": 0.20455539399218758
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29154188,
+      "stream_sample": 629154188,
+      "correlation": 0.6358913874958187
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29161782,
+      "stream_sample": 629161782,
+      "correlation": 0.6741626806024402
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29247172,
+      "stream_sample": 629247172,
+      "correlation": 0.6224797745832347
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29254715,
+      "stream_sample": 629254715,
+      "correlation": 0.6530823898995652
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29354644,
+      "stream_sample": 629354644,
+      "correlation": 0.7235801528642598
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29362135,
+      "stream_sample": 629362135,
+      "correlation": 0.6215460459639326
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29362442,
+      "stream_sample": 629362442,
+      "correlation": 0.20349995634857754
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29388384,
+      "stream_sample": 629388384,
+      "correlation": 0.6489412348195217
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29447415,
+      "stream_sample": 629447415,
+      "correlation": 0.6711470177166659
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29454958,
+      "stream_sample": 629454958,
+      "correlation": 0.6983331896706891
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29553306,
+      "stream_sample": 629553306,
+      "correlation": 0.7164138083869822
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29560848,
+      "stream_sample": 629560848,
+      "correlation": 0.6023149265155359
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29647451,
+      "stream_sample": 629647451,
+      "correlation": 0.5320962368980265
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29654942,
+      "stream_sample": 629654942,
+      "correlation": 0.6389214117191636
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29753610,
+      "stream_sample": 629753610,
+      "correlation": 0.6192658624211232
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29761204,
+      "stream_sample": 629761204,
+      "correlation": 0.6316017119867975
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29787402,
+      "stream_sample": 629787402,
+      "correlation": 0.576157447964124
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29847174,
+      "stream_sample": 629847174,
+      "correlation": 0.586047072302693
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29854716,
+      "stream_sample": 629854716,
+      "correlation": 0.7003783661152662
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29914868,
+      "stream_sample": 629914868,
+      "correlation": 0.6674545209576406
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29922410,
+      "stream_sample": 629922410,
+      "correlation": 0.6636660862102479
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29973695,
+      "stream_sample": 629973695,
+      "correlation": 0.6954317884819804
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 29981238,
+      "stream_sample": 629981238,
+      "correlation": 0.6066473469915659
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30067492,
+      "stream_sample": 630067492,
+      "correlation": 0.5186480990673493
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30075086,
+      "stream_sample": 630075086,
+      "correlation": 0.6653822619398296
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30174544,
+      "stream_sample": 630174544,
+      "correlation": 0.7300399053156473
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30182035,
+      "stream_sample": 630182035,
+      "correlation": 0.5817619132442469
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30184725,
+      "stream_sample": 630184725,
+      "correlation": 0.2626319769951531
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30185941,
+      "stream_sample": 630185941,
+      "correlation": 0.662707534169947
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30267012,
+      "stream_sample": 630267012,
+      "correlation": 0.5510713751221173
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30274606,
+      "stream_sample": 630274606,
+      "correlation": 0.7253751909647591
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30334206,
+      "stream_sample": 630334206,
+      "correlation": 0.6836376242082562
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30341749,
+      "stream_sample": 630341749,
+      "correlation": 0.6145008052643179
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30393843,
+      "stream_sample": 630393843,
+      "correlation": 0.7069367418198992
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30401334,
+      "stream_sample": 630401334,
+      "correlation": 0.566399208352208
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30477625,
+      "stream_sample": 630477625,
+      "correlation": 0.6399298818305976
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30485167,
+      "stream_sample": 630485167,
+      "correlation": 0.6705170832762517
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30578887,
+      "stream_sample": 630578887,
+      "correlation": 0.6046605283224022
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30594119,
+      "stream_sample": 630594119,
+      "correlation": 0.6492464281392547
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30594427,
+      "stream_sample": 630594427,
+      "correlation": 0.21402529939955814
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30601713,
+      "stream_sample": 630601713,
+      "correlation": 0.5730514863785697
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30687167,
+      "stream_sample": 630687167,
+      "correlation": 0.5889412186601556
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30694710,
+      "stream_sample": 630694710,
+      "correlation": 0.7258890325676239
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30793516,
+      "stream_sample": 630793516,
+      "correlation": 0.6231832591994965
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30801058,
+      "stream_sample": 630801058,
+      "correlation": 0.636302265810648
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30887420,
+      "stream_sample": 630887420,
+      "correlation": 0.6771753970590321
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30894963,
+      "stream_sample": 630894963,
+      "correlation": 0.7089379714066706
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30978764,
+      "stream_sample": 630978764,
+      "correlation": 0.6094896385960706
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 30994047,
+      "stream_sample": 630994047,
+      "correlation": 0.7052003923406656
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31001590,
+      "stream_sample": 631001590,
+      "correlation": 0.5862291968838299
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31087590,
+      "stream_sample": 631087590,
+      "correlation": 0.6333902260716491
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31095081,
+      "stream_sample": 631095081,
+      "correlation": 0.6428751689820028
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31194301,
+      "stream_sample": 631194301,
+      "correlation": 0.7089634366156685
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31201844,
+      "stream_sample": 631201844,
+      "correlation": 0.655532065590307
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31287061,
+      "stream_sample": 631287061,
+      "correlation": 0.6653958867158267
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31294604,
+      "stream_sample": 631294604,
+      "correlation": 0.7283758306729549
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31379244,
+      "stream_sample": 631379244,
+      "correlation": 0.583335912916672
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31413631,
+      "stream_sample": 631413631,
+      "correlation": 0.7125754389275349
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31421174,
+      "stream_sample": 631421174,
+      "correlation": 0.6513020861350544
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31497091,
+      "stream_sample": 631497091,
+      "correlation": 0.6510705681799492
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31504634,
+      "stream_sample": 631504634,
+      "correlation": 0.715398495832672
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31614607,
+      "stream_sample": 631614607,
+      "correlation": 0.7104291337489478
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31622098,
+      "stream_sample": 631622098,
+      "correlation": 0.6097596429197745
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31707057,
+      "stream_sample": 631707057,
+      "correlation": 0.6306042999563932
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31714600,
+      "stream_sample": 631714600,
+      "correlation": 0.6821656864645519
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31778829,
+      "stream_sample": 631778829,
+      "correlation": 0.5472525201202717
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31814416,
+      "stream_sample": 631814416,
+      "correlation": 0.20099035668937074
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31814723,
+      "stream_sample": 631814723,
+      "correlation": 0.7297363307052155
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31822265,
+      "stream_sample": 631822265,
+      "correlation": 0.6144428318512444
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31906822,
+      "stream_sample": 631906822,
+      "correlation": 0.5405199313885186
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31914365,
+      "stream_sample": 631914365,
+      "correlation": 0.6326224094121214
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31926120,
+      "stream_sample": 631926120,
+      "correlation": 0.539888838829579
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 31933715,
+      "stream_sample": 631933715,
+      "correlation": 0.6166595275346335
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32014390,
+      "stream_sample": 632014390,
+      "correlation": 0.7189779709014885
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32021933,
+      "stream_sample": 632021933,
+      "correlation": 0.6225965287643833
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32107531,
+      "stream_sample": 632107531,
+      "correlation": 0.5521791451215552
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32115074,
+      "stream_sample": 632115074,
+      "correlation": 0.6621716758192756
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32179106,
+      "stream_sample": 632179106,
+      "correlation": 0.6769181422872838
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32214332,
+      "stream_sample": 632214332,
+      "correlation": 0.6675963433882772
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32221874,
+      "stream_sample": 632221874,
+      "correlation": 0.6016261963017617
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32307752,
+      "stream_sample": 632307752,
+      "correlation": 0.6489214312690864
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32315295,
+      "stream_sample": 632315295,
+      "correlation": 0.713590280988599
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32414728,
+      "stream_sample": 632414728,
+      "correlation": 0.668975057176674
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32422271,
+      "stream_sample": 632422271,
+      "correlation": 0.5641923225372683
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32507451,
+      "stream_sample": 632507451,
+      "correlation": 0.6214983902655066
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32514994,
+      "stream_sample": 632514994,
+      "correlation": 0.7371532160361217
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32578736,
+      "stream_sample": 632578736,
+      "correlation": 0.635642742069133
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32613546,
+      "stream_sample": 632613546,
+      "correlation": 0.7176876876500966
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32621089,
+      "stream_sample": 632621089,
+      "correlation": 0.5327504554209465
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32707435,
+      "stream_sample": 632707435,
+      "correlation": 0.6490850866006223
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32714978,
+      "stream_sample": 632714978,
+      "correlation": 0.6597637871003685
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32773545,
+      "stream_sample": 632773545,
+      "correlation": 0.6664074594747035
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32773853,
+      "stream_sample": 632773853,
+      "correlation": 0.21302100674728675
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32781139,
+      "stream_sample": 632781139,
+      "correlation": 0.6070749094711646
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32833969,
+      "stream_sample": 632833969,
+      "correlation": 0.6120137535853459
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32841511,
+      "stream_sample": 632841511,
+      "correlation": 0.6339241191184973
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32906825,
+      "stream_sample": 632906825,
+      "correlation": 0.6029588292558117
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32914367,
+      "stream_sample": 632914367,
+      "correlation": 0.6895008285051709
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32937591,
+      "stream_sample": 632937591,
+      "correlation": 0.6122596309653158
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32945134,
+      "stream_sample": 632945134,
+      "correlation": 0.729464293719325
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 32978840,
+      "stream_sample": 632978840,
+      "correlation": 0.6716887294997049
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33033585,
+      "stream_sample": 633033585,
+      "correlation": 0.7383164212158188
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33041128,
+      "stream_sample": 633041128,
+      "correlation": 0.5381304947355511
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33127043,
+      "stream_sample": 633127043,
+      "correlation": 0.5552817249406462
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33134585,
+      "stream_sample": 633134585,
+      "correlation": 0.663245638802632
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33233670,
+      "stream_sample": 633233670,
+      "correlation": 0.7148968977588389
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33241213,
+      "stream_sample": 633241213,
+      "correlation": 0.5795023835912702
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33317225,
+      "stream_sample": 633317225,
+      "correlation": 0.5979552785084263
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33324767,
+      "stream_sample": 633324767,
+      "correlation": 0.7260596934154604
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33379040,
+      "stream_sample": 633379040,
+      "correlation": 0.5618738403177559
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33454658,
+      "stream_sample": 633454658,
+      "correlation": 0.6199052997780166
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33454966,
+      "stream_sample": 633454966,
+      "correlation": 0.2063891724876814
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33462252,
+      "stream_sample": 633462252,
+      "correlation": 0.6439185130665488
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33537444,
+      "stream_sample": 633537444,
+      "correlation": 0.6424672421734906
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33544987,
+      "stream_sample": 633544987,
+      "correlation": 0.7128907932974796
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33653512,
+      "stream_sample": 633653512,
+      "correlation": 0.7157516809225114
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33661003,
+      "stream_sample": 633661003,
+      "correlation": 0.5646332700134647
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33747403,
+      "stream_sample": 633747403,
+      "correlation": 0.6766752003738559
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33754946,
+      "stream_sample": 633754946,
+      "correlation": 0.7051076783020492
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33780801,
+      "stream_sample": 633780801,
+      "correlation": 0.6503989884785245
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33855139,
+      "stream_sample": 633855139,
+      "correlation": 0.6333741037766327
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33862681,
+      "stream_sample": 633862681,
+      "correlation": 0.6351748899111251
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33906585,
+      "stream_sample": 633906585,
+      "correlation": 0.593426004904954
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33914127,
+      "stream_sample": 633914127,
+      "correlation": 0.6935970600835368
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33957544,
+      "stream_sample": 633957544,
+      "correlation": 0.567305417736553
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 33965086,
+      "stream_sample": 633965086,
+      "correlation": 0.7276536511867442
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34055447,
+      "stream_sample": 634055447,
+      "correlation": 0.7134829218430764
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34062938,
+      "stream_sample": 634062938,
+      "correlation": 0.572653903176269
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34165510,
+      "stream_sample": 634165510,
+      "correlation": 0.5875557628530865
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34172797,
+      "stream_sample": 634172797,
+      "correlation": 0.2204960128624789
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34173104,
+      "stream_sample": 634173104,
+      "correlation": 0.733808568528469
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34199200,
+      "stream_sample": 634199200,
+      "correlation": 0.624647369053664
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34253918,
+      "stream_sample": 634253918,
+      "correlation": 0.6481911449935648
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34261512,
+      "stream_sample": 634261512,
+      "correlation": 0.648016074269927
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34347415,
+      "stream_sample": 634347415,
+      "correlation": 0.6116995282471088
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34354958,
+      "stream_sample": 634354958,
+      "correlation": 0.6980597193661521
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34453674,
+      "stream_sample": 634453674,
+      "correlation": 0.7190005572345525
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34461165,
+      "stream_sample": 634461165,
+      "correlation": 0.5605408665821525
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34547549,
+      "stream_sample": 634547549,
+      "correlation": 0.6449169122465636
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34555092,
+      "stream_sample": 634555092,
+      "correlation": 0.7104811647658535
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34581305,
+      "stream_sample": 634581305,
+      "correlation": 0.6330560916926266
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34655507,
+      "stream_sample": 634655507,
+      "correlation": 0.7392584227605199
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34663050,
+      "stream_sample": 634663050,
+      "correlation": 0.664136304209051
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34747172,
+      "stream_sample": 634747172,
+      "correlation": 0.6700480909873957
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34754715,
+      "stream_sample": 634754715,
+      "correlation": 0.6430287415517074
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34854018,
+      "stream_sample": 634854018,
+      "correlation": 0.6967573512207024
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34861560,
+      "stream_sample": 634861560,
+      "correlation": 0.5796215795905784
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34947497,
+      "stream_sample": 634947497,
+      "correlation": 0.5640652351598638
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34955039,
+      "stream_sample": 634955039,
+      "correlation": 0.722028301249599
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 34980894,
+      "stream_sample": 634980894,
+      "correlation": 0.6274775046362682
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35053716,
+      "stream_sample": 635053716,
+      "correlation": 0.6823950612330543
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35061259,
+      "stream_sample": 635061259,
+      "correlation": 0.559255336626519
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35165013,
+      "stream_sample": 635165013,
+      "correlation": 0.5614163671751708
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35172607,
+      "stream_sample": 635172607,
+      "correlation": 0.7106649663822795
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35233206,
+      "stream_sample": 635233206,
+      "correlation": 0.6921752740606012
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35240748,
+      "stream_sample": 635240748,
+      "correlation": 0.6531204660923348
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35274810,
+      "stream_sample": 635274810,
+      "correlation": 0.72361709412517
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35282301,
+      "stream_sample": 635282301,
+      "correlation": 0.5537618149340177
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35357398,
+      "stream_sample": 635357398,
+      "correlation": 0.6040833878562556
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35364992,
+      "stream_sample": 635364992,
+      "correlation": 0.7394532544925367
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35391154,
+      "stream_sample": 635391154,
+      "correlation": 0.5597163929776998
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35473642,
+      "stream_sample": 635473642,
+      "correlation": 0.6672237068056914
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35481185,
+      "stream_sample": 635481185,
+      "correlation": 0.6554397045477197
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35567102,
+      "stream_sample": 635567102,
+      "correlation": 0.6053355088133828
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35574645,
+      "stream_sample": 635574645,
+      "correlation": 0.7347180576211563
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35674816,
+      "stream_sample": 635674816,
+      "correlation": 0.7288045325419645
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35682358,
+      "stream_sample": 635682358,
+      "correlation": 0.607904583198998
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35767162,
+      "stream_sample": 635767162,
+      "correlation": 0.6342301251646077
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35774704,
+      "stream_sample": 635774704,
+      "correlation": 0.6799844608974327
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35800801,
+      "stream_sample": 635800801,
+      "correlation": 0.5943375057947272
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35873652,
+      "stream_sample": 635873652,
+      "correlation": 0.6124738559005151
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35881246,
+      "stream_sample": 635881246,
+      "correlation": 0.641904528493777
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35967420,
+      "stream_sample": 635967420,
+      "correlation": 0.6429791606220333
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 35974963,
+      "stream_sample": 635974963,
+      "correlation": 0.726720888896047
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36074112,
+      "stream_sample": 636074112,
+      "correlation": 0.7248719709892986
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36081655,
+      "stream_sample": 636081655,
+      "correlation": 0.5587412741236513
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36178891,
+      "stream_sample": 636178891,
+      "correlation": 0.6647391310790303
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36187349,
+      "stream_sample": 636187349,
+      "correlation": 0.6460063802170837
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36194892,
+      "stream_sample": 636194892,
+      "correlation": 0.6251418813973869
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36274516,
+      "stream_sample": 636274516,
+      "correlation": 0.7259618827743836
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36282059,
+      "stream_sample": 636282059,
+      "correlation": 0.6698325438525227
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36367422,
+      "stream_sample": 636367422,
+      "correlation": 0.6501808895573814
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36374965,
+      "stream_sample": 636374965,
+      "correlation": 0.6610014600589149
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36473946,
+      "stream_sample": 636473946,
+      "correlation": 0.625262518864199
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36481540,
+      "stream_sample": 636481540,
+      "correlation": 0.6595944770282542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36567434,
+      "stream_sample": 636567434,
+      "correlation": 0.6204386783412774
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36574977,
+      "stream_sample": 636574977,
+      "correlation": 0.6818576770166349
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36600832,
+      "stream_sample": 636600832,
+      "correlation": 0.5261049744573623
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36674002,
+      "stream_sample": 636674002,
+      "correlation": 0.6169000481039952
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36681596,
+      "stream_sample": 636681596,
+      "correlation": 0.6445340630032215
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36767059,
+      "stream_sample": 636767059,
+      "correlation": 0.6609565782924249
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36774602,
+      "stream_sample": 636774602,
+      "correlation": 0.7055980547405404
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36873408,
+      "stream_sample": 636873408,
+      "correlation": 0.20703869457903354
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36873715,
+      "stream_sample": 636873715,
+      "correlation": 0.716553306210373
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36881258,
+      "stream_sample": 636881258,
+      "correlation": 0.6508667751593255
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36967515,
+      "stream_sample": 636967515,
+      "correlation": 0.6162836393918897
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 36975058,
+      "stream_sample": 636975058,
+      "correlation": 0.7174613126472407
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37001271,
+      "stream_sample": 637001271,
+      "correlation": 0.5851302385180447
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37073873,
+      "stream_sample": 637073873,
+      "correlation": 0.6904729512114608
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37081415,
+      "stream_sample": 637081415,
+      "correlation": 0.622485713057417
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37187041,
+      "stream_sample": 637187041,
+      "correlation": 0.6395130518228251
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37194584,
+      "stream_sample": 637194584,
+      "correlation": 0.7374289468213621
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37274092,
+      "stream_sample": 637274092,
+      "correlation": 0.626439746998031
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37281686,
+      "stream_sample": 637281686,
+      "correlation": 0.6716272628064719
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37366990,
+      "stream_sample": 637366990,
+      "correlation": 0.5430034809150179
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37374277,
+      "stream_sample": 637374277,
+      "correlation": 0.20684204559893268
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37374584,
+      "stream_sample": 637374584,
+      "correlation": 0.6867008106496139
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37400798,
+      "stream_sample": 637400798,
+      "correlation": 0.6725757875745172
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37435233,
+      "stream_sample": 637435233,
+      "correlation": 0.726294855824355
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37442776,
+      "stream_sample": 637442776,
+      "correlation": 0.5349301499152703
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37494881,
+      "stream_sample": 637494881,
+      "correlation": 0.7004355668658693
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37502372,
+      "stream_sample": 637502372,
+      "correlation": 0.5433034260859264
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37577133,
+      "stream_sample": 637577133,
+      "correlation": 0.6237907167078145
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37584676,
+      "stream_sample": 637584676,
+      "correlation": 0.6996807814904732
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37633742,
+      "stream_sample": 637633742,
+      "correlation": 0.7141154290434563
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37641284,
+      "stream_sample": 637641284,
+      "correlation": 0.6217607800758682
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37694529,
+      "stream_sample": 637694529,
+      "correlation": 0.66212378474996
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37702123,
+      "stream_sample": 637702123,
+      "correlation": 0.6471901705435404
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37776775,
+      "stream_sample": 637776775,
+      "correlation": 0.20773477120354794
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37777082,
+      "stream_sample": 637777082,
+      "correlation": 0.6227123648456109
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37784625,
+      "stream_sample": 637784625,
+      "correlation": 0.7301991833609407
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37786972,
+      "stream_sample": 637786972,
+      "correlation": 0.21812607771254758
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37787279,
+      "stream_sample": 637787279,
+      "correlation": 0.2764230931661385
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37788496,
+      "stream_sample": 637788496,
+      "correlation": 0.5759238530048436
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37894565,
+      "stream_sample": 637894565,
+      "correlation": 0.7020033944052401
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37902108,
+      "stream_sample": 637902108,
+      "correlation": 0.617062678435616
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37987173,
+      "stream_sample": 637987173,
+      "correlation": 0.6553305663478965
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37994409,
+      "stream_sample": 637994409,
+      "correlation": 0.20047012323131994
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 37994716,
+      "stream_sample": 637994716,
+      "correlation": 0.7483022026887168
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38094758,
+      "stream_sample": 638094758,
+      "correlation": 0.7276376941558956
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38102249,
+      "stream_sample": 638102249,
+      "correlation": 0.5784100844800841
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38179102,
+      "stream_sample": 638179102,
+      "correlation": 0.5953795417202241
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38207271,
+      "stream_sample": 638207271,
+      "correlation": 0.662915640652057
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38214814,
+      "stream_sample": 638214814,
+      "correlation": 0.7408250696091246
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38294866,
+      "stream_sample": 638294866,
+      "correlation": 0.6173273801303927
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38302408,
+      "stream_sample": 638302408,
+      "correlation": 0.6522737123925583
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38387531,
+      "stream_sample": 638387531,
+      "correlation": 0.5863872698146759
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38395074,
+      "stream_sample": 638395074,
+      "correlation": 0.6219816691993715
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38493705,
+      "stream_sample": 638493705,
+      "correlation": 0.7135853693698507
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38501248,
+      "stream_sample": 638501248,
+      "correlation": 0.6497496861088761
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38578672,
+      "stream_sample": 638578672,
+      "correlation": 0.5448932612326457
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38587181,
+      "stream_sample": 638587181,
+      "correlation": 0.5995509361754867
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38594673,
+      "stream_sample": 638594673,
+      "correlation": 0.6641657675975232
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38694906,
+      "stream_sample": 638694906,
+      "correlation": 0.22328852873716432
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38695213,
+      "stream_sample": 638695213,
+      "correlation": 0.7228932661537654
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38702756,
+      "stream_sample": 638702756,
+      "correlation": 0.637331193243839
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38787171,
+      "stream_sample": 638787171,
+      "correlation": 0.6236981014511662
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38794714,
+      "stream_sample": 638794714,
+      "correlation": 0.7328414857722478
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38893863,
+      "stream_sample": 638893863,
+      "correlation": 0.7144502569682181
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38901406,
+      "stream_sample": 638901406,
+      "correlation": 0.6554930433249582
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38979195,
+      "stream_sample": 638979195,
+      "correlation": 0.5488483849513477
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38987294,
+      "stream_sample": 638987294,
+      "correlation": 0.640284874219513
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 38994837,
+      "stream_sample": 638994837,
+      "correlation": 0.7078963965962409
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39094064,
+      "stream_sample": 639094064,
+      "correlation": 0.640581574313043
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39101606,
+      "stream_sample": 639101606,
+      "correlation": 0.6582797336282844
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39164657,
+      "stream_sample": 639164657,
+      "correlation": 0.6471271239869167
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39172200,
+      "stream_sample": 639172200,
+      "correlation": 0.6097402204839445
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39217173,
+      "stream_sample": 639217173,
+      "correlation": 0.6603205858439937
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39224664,
+      "stream_sample": 639224664,
+      "correlation": 0.6309310260288313
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39295698,
+      "stream_sample": 639295698,
+      "correlation": 0.6140142544711507
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39303240,
+      "stream_sample": 639303240,
+      "correlation": 0.6085431837617408
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39378729,
+      "stream_sample": 639378729,
+      "correlation": 0.6415831725445267
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39387187,
+      "stream_sample": 639387187,
+      "correlation": 0.6419646454824568
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39394423,
+      "stream_sample": 639394423,
+      "correlation": 0.20659324901959858
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39394730,
+      "stream_sample": 639394730,
+      "correlation": 0.7104798981637007
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39471922,
+      "stream_sample": 639471922,
+      "correlation": 0.6659341030152433
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39479465,
+      "stream_sample": 639479465,
+      "correlation": 0.61163266245413
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39484753,
+      "stream_sample": 639484753,
+      "correlation": 0.6426205045958556
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39496494,
+      "stream_sample": 639496494,
+      "correlation": 0.6421951289631631
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39499186,
+      "stream_sample": 639499186,
+      "correlation": 0.2408283963439657
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39499632,
+      "stream_sample": 639499632,
+      "correlation": 0.6658218464291542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39507072,
+      "stream_sample": 639507072,
+      "correlation": 0.5464540136858752
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39507379,
+      "stream_sample": 639507379,
+      "correlation": 0.2253608503761193
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39587563,
+      "stream_sample": 639587563,
+      "correlation": 0.6595352713440611
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39595106,
+      "stream_sample": 639595106,
+      "correlation": 0.6226913358434222
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39693613,
+      "stream_sample": 639693613,
+      "correlation": 0.6520062509862535
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39701207,
+      "stream_sample": 639701207,
+      "correlation": 0.6731085736289959
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39778998,
+      "stream_sample": 639778998,
+      "correlation": 0.6437673663384704
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39787456,
+      "stream_sample": 639787456,
+      "correlation": 0.6454797528304522
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39794999,
+      "stream_sample": 639794999,
+      "correlation": 0.6905781102313396
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39895348,
+      "stream_sample": 639895348,
+      "correlation": 0.6124836886402478
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39902890,
+      "stream_sample": 639902890,
+      "correlation": 0.6451935472614275
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39987408,
+      "stream_sample": 639987408,
+      "correlation": 0.5547172416737758
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 39994950,
+      "stream_sample": 639994950,
+      "correlation": 0.6524814552879576
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40055290,
+      "stream_sample": 640055290,
+      "correlation": 0.7004918088918168
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40062781,
+      "stream_sample": 640062781,
+      "correlation": 0.5840116510608279
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40115217,
+      "stream_sample": 640115217,
+      "correlation": 0.6902104144817689
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40122760,
+      "stream_sample": 640122760,
+      "correlation": 0.6556041432598713
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40179057,
+      "stream_sample": 640179057,
+      "correlation": 0.6098135161001851
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40217548,
+      "stream_sample": 640217548,
+      "correlation": 0.5819389793018421
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40225090,
+      "stream_sample": 640225090,
+      "correlation": 0.6859999304704202
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40314927,
+      "stream_sample": 640314927,
+      "correlation": 0.7328147336578216
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40322418,
+      "stream_sample": 640322418,
+      "correlation": 0.5665008369503984
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40406762,
+      "stream_sample": 640406762,
+      "correlation": 0.6262493968497931
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40414253,
+      "stream_sample": 640414253,
+      "correlation": 0.6256923811066426
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40426060,
+      "stream_sample": 640426060,
+      "correlation": 0.6538978675972419
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40433603,
+      "stream_sample": 640433603,
+      "correlation": 0.620164803252594
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40515110,
+      "stream_sample": 640515110,
+      "correlation": 0.733381469065067
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40522653,
+      "stream_sample": 640522653,
+      "correlation": 0.6476942705597405
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40578572,
+      "stream_sample": 640578572,
+      "correlation": 0.6629550683358978
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40607100,
+      "stream_sample": 640607100,
+      "correlation": 0.6321783749003771
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40614591,
+      "stream_sample": 640614591,
+      "correlation": 0.6304034232594358
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40714227,
+      "stream_sample": 640714227,
+      "correlation": 0.6904088774899095
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40721770,
+      "stream_sample": 640721770,
+      "correlation": 0.6164518996590246
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40807401,
+      "stream_sample": 640807401,
+      "correlation": 0.6474720902158925
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40814944,
+      "stream_sample": 640814944,
+      "correlation": 0.6664332740878826
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40933848,
+      "stream_sample": 640933848,
+      "correlation": 0.6879102725221563
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40941339,
+      "stream_sample": 640941339,
+      "correlation": 0.5558826715702163
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 40978559,
+      "stream_sample": 640978559,
+      "correlation": 0.6202481705306079
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41017549,
+      "stream_sample": 641017549,
+      "correlation": 0.6457703687076854
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41025092,
+      "stream_sample": 641025092,
+      "correlation": 0.7210242209863849
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41135175,
+      "stream_sample": 641135175,
+      "correlation": 0.7155770824736888
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41142718,
+      "stream_sample": 641142718,
+      "correlation": 0.5371845346183396
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41217035,
+      "stream_sample": 641217035,
+      "correlation": 0.6169851935727432
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41224578,
+      "stream_sample": 641224578,
+      "correlation": 0.7208127167524884
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41335731,
+      "stream_sample": 641335731,
+      "correlation": 0.730153935524188
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41343274,
+      "stream_sample": 641343274,
+      "correlation": 0.6446413729542944
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41379043,
+      "stream_sample": 641379043,
+      "correlation": 0.6211072729801708
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41406444,
+      "stream_sample": 641406444,
+      "correlation": 0.5869446499498615
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41414038,
+      "stream_sample": 641414038,
+      "correlation": 0.7387086403193369
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41437262,
+      "stream_sample": 641437262,
+      "correlation": 0.6592979499139244
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41444805,
+      "stream_sample": 641444805,
+      "correlation": 0.704820572551424
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41534317,
+      "stream_sample": 641534317,
+      "correlation": 0.2050839070812878
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41534624,
+      "stream_sample": 641534624,
+      "correlation": 0.716716447545061
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41542167,
+      "stream_sample": 641542167,
+      "correlation": 0.5563037928514197
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41627069,
+      "stream_sample": 641627069,
+      "correlation": 0.6318293162487648
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41634612,
+      "stream_sample": 641634612,
+      "correlation": 0.6706574689410714
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41735115,
+      "stream_sample": 641735115,
+      "correlation": 0.6718534592711349
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41742658,
+      "stream_sample": 641742658,
+      "correlation": 0.5907543960582214
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41779027,
+      "stream_sample": 641779027,
+      "correlation": 0.6788307819427677
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41827155,
+      "stream_sample": 641827155,
+      "correlation": 0.6344293446696472
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41834698,
+      "stream_sample": 641834698,
+      "correlation": 0.6923882352665774
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41934182,
+      "stream_sample": 641934182,
+      "correlation": 0.6860305789365333
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 41941673,
+      "stream_sample": 641941673,
+      "correlation": 0.5649751510039863
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42027391,
+      "stream_sample": 642027391,
+      "correlation": 0.6539443724146958
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42034934,
+      "stream_sample": 642034934,
+      "correlation": 0.6810795021506046
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42135490,
+      "stream_sample": 642135490,
+      "correlation": 0.6946635590191232
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42142981,
+      "stream_sample": 642142981,
+      "correlation": 0.5877135347994936
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42178537,
+      "stream_sample": 642178537,
+      "correlation": 0.6346425611266007
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42227514,
+      "stream_sample": 642227514,
+      "correlation": 0.592494885149821
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42234800,
+      "stream_sample": 642234800,
+      "correlation": 0.2026636129566714
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42235108,
+      "stream_sample": 642235108,
+      "correlation": 0.6774489586453034
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42333958,
+      "stream_sample": 642333958,
+      "correlation": 0.7016849933218007
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42341501,
+      "stream_sample": 642341501,
+      "correlation": 0.5954864558359861
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42406854,
+      "stream_sample": 642406854,
+      "correlation": 0.6339191792433113
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42414397,
+      "stream_sample": 642414397,
+      "correlation": 0.7101726583569331
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42437262,
+      "stream_sample": 642437262,
+      "correlation": 0.6005469826400895
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42444805,
+      "stream_sample": 642444805,
+      "correlation": 0.7074194526627982
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42515339,
+      "stream_sample": 642515339,
+      "correlation": 0.6339876330590074
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42522882,
+      "stream_sample": 642522882,
+      "correlation": 0.588927273257691
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42553587,
+      "stream_sample": 642553587,
+      "correlation": 0.20180845631144542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42553894,
+      "stream_sample": 642553894,
+      "correlation": 0.6930889454352054
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42561437,
+      "stream_sample": 642561437,
+      "correlation": 0.6437279946632809
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42587583,
+      "stream_sample": 642587583,
+      "correlation": 0.5626585681426738
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42637520,
+      "stream_sample": 642637520,
+      "correlation": 0.5692944442492025
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42645114,
+      "stream_sample": 642645114,
+      "correlation": 0.7305422260455248
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42753562,
+      "stream_sample": 642753562,
+      "correlation": 0.20805041825842752
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42753869,
+      "stream_sample": 642753869,
+      "correlation": 0.7395348004558927
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42761412,
+      "stream_sample": 642761412,
+      "correlation": 0.6328917791870786
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42847501,
+      "stream_sample": 642847501,
+      "correlation": 0.6074643648445828
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42855095,
+      "stream_sample": 642855095,
+      "correlation": 0.725013922454005
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42954260,
+      "stream_sample": 642954260,
+      "correlation": 0.6537900392343626
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42961854,
+      "stream_sample": 642961854,
+      "correlation": 0.6633474654382869
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 42987576,
+      "stream_sample": 642987576,
+      "correlation": 0.6322374414945602
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43047143,
+      "stream_sample": 643047143,
+      "correlation": 0.5931931994684827
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43054685,
+      "stream_sample": 643054685,
+      "correlation": 0.7330248950972732
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43153784,
+      "stream_sample": 643153784,
+      "correlation": 0.7172159573147592
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43161326,
+      "stream_sample": 643161326,
+      "correlation": 0.5921077214128863
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43247496,
+      "stream_sample": 643247496,
+      "correlation": 0.631285635151038
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43255039,
+      "stream_sample": 643255039,
+      "correlation": 0.722200481220423
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43355343,
+      "stream_sample": 643355343,
+      "correlation": 0.6723857646782108
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43362885,
+      "stream_sample": 643362885,
+      "correlation": 0.6856530261336298
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43388966,
+      "stream_sample": 643388966,
+      "correlation": 0.6288074286315408
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43447424,
+      "stream_sample": 643447424,
+      "correlation": 0.6500517290467618
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43454967,
+      "stream_sample": 643454967,
+      "correlation": 0.629956648791847
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43555102,
+      "stream_sample": 643555102,
+      "correlation": 0.7106306086413715
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43562645,
+      "stream_sample": 643562645,
+      "correlation": 0.6766453034773362
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43647414,
+      "stream_sample": 643647414,
+      "correlation": 0.5764466024484005
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43654957,
+      "stream_sample": 643654957,
+      "correlation": 0.6277713547700873
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43754134,
+      "stream_sample": 643754134,
+      "correlation": 0.7063527982466786
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43761625,
+      "stream_sample": 643761625,
+      "correlation": 0.5664832447221871
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43787399,
+      "stream_sample": 643787399,
+      "correlation": 0.6227484366981605
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43847018,
+      "stream_sample": 643847018,
+      "correlation": 0.5296639193481592
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43854560,
+      "stream_sample": 643854560,
+      "correlation": 0.6961918732053007
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43954679,
+      "stream_sample": 643954679,
+      "correlation": 0.6252283989208072
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 43962171,
+      "stream_sample": 643962171,
+      "correlation": 0.5966743618046877
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44047493,
+      "stream_sample": 644047493,
+      "correlation": 0.6595707995318956
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44055036,
+      "stream_sample": 644055036,
+      "correlation": 0.7146975538572313
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44154230,
+      "stream_sample": 644154230,
+      "correlation": 0.7081100116445761
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44161772,
+      "stream_sample": 644161772,
+      "correlation": 0.6023458201367069
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44187970,
+      "stream_sample": 644187970,
+      "correlation": 0.6180612699820276
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44247330,
+      "stream_sample": 644247330,
+      "correlation": 0.6088699906291261
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44254924,
+      "stream_sample": 644254924,
+      "correlation": 0.70081241161037
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44353912,
+      "stream_sample": 644353912,
+      "correlation": 0.7186368133671887
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44361454,
+      "stream_sample": 644361454,
+      "correlation": 0.6225776258359788
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44406678,
+      "stream_sample": 644406678,
+      "correlation": 0.6483776312009697
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44414221,
+      "stream_sample": 644414221,
+      "correlation": 0.7191412463088542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44457169,
+      "stream_sample": 644457169,
+      "correlation": 0.5969512119893852
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44464711,
+      "stream_sample": 644464711,
+      "correlation": 0.70951567808126
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44554336,
+      "stream_sample": 644554336,
+      "correlation": 0.7120267378913063
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44561879,
+      "stream_sample": 644561879,
+      "correlation": 0.6608483955574362
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44587601,
+      "stream_sample": 644587601,
+      "correlation": 0.636410234073882
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44647428,
+      "stream_sample": 644647428,
+      "correlation": 0.5623278703222075
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44654970,
+      "stream_sample": 644654970,
+      "correlation": 0.7054137254229454
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44753912,
+      "stream_sample": 644753912,
+      "correlation": 0.7136707402501924
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44761403,
+      "stream_sample": 644761403,
+      "correlation": 0.5711784449317328
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44847018,
+      "stream_sample": 644847018,
+      "correlation": 0.6047221100736807
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44854561,
+      "stream_sample": 644854561,
+      "correlation": 0.7409018282906478
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44914024,
+      "stream_sample": 644914024,
+      "correlation": 0.732582758262274
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44921567,
+      "stream_sample": 644921567,
+      "correlation": 0.6237192351882466
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44975483,
+      "stream_sample": 644975483,
+      "correlation": 0.6586436557872416
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44983025,
+      "stream_sample": 644983025,
+      "correlation": 0.6370239901803365
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44985407,
+      "stream_sample": 644985407,
+      "correlation": 0.23066280938364436
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44985715,
+      "stream_sample": 644985715,
+      "correlation": 0.25855117946034045
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 44987238,
+      "stream_sample": 644987238,
+      "correlation": 0.6262173933669433
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45057542,
+      "stream_sample": 645057542,
+      "correlation": 0.5659557175529415
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45065033,
+      "stream_sample": 645065033,
+      "correlation": 0.6447263794749848
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45065341,
+      "stream_sample": 645065341,
+      "correlation": 0.21309528197916042
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45175110,
+      "stream_sample": 645175110,
+      "correlation": 0.619600066039404
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45182704,
+      "stream_sample": 645182704,
+      "correlation": 0.6144826012810732
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45267495,
+      "stream_sample": 645267495,
+      "correlation": 0.6549047538227659
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45275038,
+      "stream_sample": 645275038,
+      "correlation": 0.729114761481187
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45375891,
+      "stream_sample": 645375891,
+      "correlation": 0.6863485616351104
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45383382,
+      "stream_sample": 645383382,
+      "correlation": 0.5831614820864406
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45385867,
+      "stream_sample": 645385867,
+      "correlation": 0.2730366461535011
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45386225,
+      "stream_sample": 645386225,
+      "correlation": 0.24010563218320474
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45387288,
+      "stream_sample": 645387288,
+      "correlation": 0.6466833033711676
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45467418,
+      "stream_sample": 645467418,
+      "correlation": 0.5747537025700281
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45474960,
+      "stream_sample": 645474960,
+      "correlation": 0.6804077019331801
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45574408,
+      "stream_sample": 645574408,
+      "correlation": 0.6086302905268984
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45574716,
+      "stream_sample": 645574716,
+      "correlation": 0.20598560439673785
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45582002,
+      "stream_sample": 645582002,
+      "correlation": 0.6807336868070021
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45667378,
+      "stream_sample": 645667378,
+      "correlation": 0.574661099285823
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45674920,
+      "stream_sample": 645674920,
+      "correlation": 0.6920761442638664
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45774110,
+      "stream_sample": 645774110,
+      "correlation": 0.21602812167569002
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45774417,
+      "stream_sample": 645774417,
+      "correlation": 0.7176997563290951
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45781960,
+      "stream_sample": 645781960,
+      "correlation": 0.5591426638007099
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45784341,
+      "stream_sample": 645784341,
+      "correlation": 0.20892297280277033
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45784649,
+      "stream_sample": 645784649,
+      "correlation": 0.27969909358891165
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45786173,
+      "stream_sample": 645786173,
+      "correlation": 0.6195739513516028
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45867491,
+      "stream_sample": 645867491,
+      "correlation": 0.64755198798252
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45874982,
+      "stream_sample": 645874982,
+      "correlation": 0.6289262212857679
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45975150,
+      "stream_sample": 645975150,
+      "correlation": 0.730382430751429
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 45982641,
+      "stream_sample": 645982641,
+      "correlation": 0.6013409660825902
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46067497,
+      "stream_sample": 646067497,
+      "correlation": 0.5588048432144949
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46074988,
+      "stream_sample": 646074988,
+      "correlation": 0.6202943147263207
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46173929,
+      "stream_sample": 646173929,
+      "correlation": 0.20021108658996062
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46174236,
+      "stream_sample": 646174236,
+      "correlation": 0.6844102906919279
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46181779,
+      "stream_sample": 646181779,
+      "correlation": 0.6733297273137173
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46184110,
+      "stream_sample": 646184110,
+      "correlation": 0.2196970652251348
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46184418,
+      "stream_sample": 646184418,
+      "correlation": 0.2646845292485353
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46185224,
+      "stream_sample": 646185224,
+      "correlation": 0.6043766594675557
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46267521,
+      "stream_sample": 646267521,
+      "correlation": 0.5557807374340312
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46275064,
+      "stream_sample": 646275064,
+      "correlation": 0.6376705170977861
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46275372,
+      "stream_sample": 646275372,
+      "correlation": 0.20136697008006985
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46375814,
+      "stream_sample": 646375814,
+      "correlation": 0.6239373924026091
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46383408,
+      "stream_sample": 646383408,
+      "correlation": 0.6356508843586234
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46467539,
+      "stream_sample": 646467539,
+      "correlation": 0.6393677940516183
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46475030,
+      "stream_sample": 646475030,
+      "correlation": 0.6234380535859354
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46573997,
+      "stream_sample": 646573997,
+      "correlation": 0.674309629023695
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46581540,
+      "stream_sample": 646581540,
+      "correlation": 0.6057521691210815
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46583923,
+      "stream_sample": 646583923,
+      "correlation": 0.23556906914018944
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46584230,
+      "stream_sample": 646584230,
+      "correlation": 0.26910845320337345
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46585343,
+      "stream_sample": 646585343,
+      "correlation": 0.5930433103174545
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46667086,
+      "stream_sample": 646667086,
+      "correlation": 0.5567650306068637
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46674680,
+      "stream_sample": 646674680,
+      "correlation": 0.6846543891326319
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46775123,
+      "stream_sample": 646775123,
+      "correlation": 0.7220908862884803
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46782666,
+      "stream_sample": 646782666,
+      "correlation": 0.5508304108851328
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46867692,
+      "stream_sample": 646867692,
+      "correlation": 0.6359600483592844
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46875234,
+      "stream_sample": 646875234,
+      "correlation": 0.6832858644039204
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46975517,
+      "stream_sample": 646975517,
+      "correlation": 0.20573285778250772
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46975824,
+      "stream_sample": 646975824,
+      "correlation": 0.6924718817935615
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46983367,
+      "stream_sample": 646983367,
+      "correlation": 0.5841036354653524
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46985749,
+      "stream_sample": 646985749,
+      "correlation": 0.22250280464243946
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46986057,
+      "stream_sample": 646986057,
+      "correlation": 0.23831631764910347
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 46987170,
+      "stream_sample": 646987170,
+      "correlation": 0.5966827549496266
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47067321,
+      "stream_sample": 647067321,
+      "correlation": 0.5388665836939148
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47074864,
+      "stream_sample": 647074864,
+      "correlation": 0.6286889555611805
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47175446,
+      "stream_sample": 647175446,
+      "correlation": 0.7177784327248221
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47182989,
+      "stream_sample": 647182989,
+      "correlation": 0.5592688043947911
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47257146,
+      "stream_sample": 647257146,
+      "correlation": 0.6077408306126187
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47264382,
+      "stream_sample": 647264382,
+      "correlation": 0.20408446492254903
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47264689,
+      "stream_sample": 647264689,
+      "correlation": 0.6810421230701561
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47334845,
+      "stream_sample": 647334845,
+      "correlation": 0.6154713777776706
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47342387,
+      "stream_sample": 647342387,
+      "correlation": 0.6555774832652221
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47378802,
+      "stream_sample": 647378802,
+      "correlation": 0.6244864648771054
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47394802,
+      "stream_sample": 647394802,
+      "correlation": 0.7232649414012136
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47402293,
+      "stream_sample": 647402293,
+      "correlation": 0.5401284848758127
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47477098,
+      "stream_sample": 647477098,
+      "correlation": 0.6346083202841092
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47484641,
+      "stream_sample": 647484641,
+      "correlation": 0.6147928625668628
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47594339,
+      "stream_sample": 647594339,
+      "correlation": 0.7063752208470933
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47601881,
+      "stream_sample": 647601881,
+      "correlation": 0.6033607185833362
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47687133,
+      "stream_sample": 647687133,
+      "correlation": 0.6121478896636986
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47694675,
+      "stream_sample": 647694675,
+      "correlation": 0.7311563153924187
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47778537,
+      "stream_sample": 647778537,
+      "correlation": 0.6271199454601645
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47794896,
+      "stream_sample": 647794896,
+      "correlation": 0.6192525698468263
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47802438,
+      "stream_sample": 647802438,
+      "correlation": 0.5939557842936433
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47887367,
+      "stream_sample": 647887367,
+      "correlation": 0.6605742172537276
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47894910,
+      "stream_sample": 647894910,
+      "correlation": 0.7268367436541249
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 47994434,
+      "stream_sample": 647994434,
+      "correlation": 0.739730940131431
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48001977,
+      "stream_sample": 648001977,
+      "correlation": 0.5800457416821562
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48087371,
+      "stream_sample": 648087371,
+      "correlation": 0.6465042621049228
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48094914,
+      "stream_sample": 648094914,
+      "correlation": 0.6147605728801376
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48178417,
+      "stream_sample": 648178417,
+      "correlation": 0.6786455362171842
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48215130,
+      "stream_sample": 648215130,
+      "correlation": 0.7296440504171743
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48222673,
+      "stream_sample": 648222673,
+      "correlation": 0.5565244805525593
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48307127,
+      "stream_sample": 648307127,
+      "correlation": 0.6417200937557094
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48314670,
+      "stream_sample": 648314670,
+      "correlation": 0.6813812705886869
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48414540,
+      "stream_sample": 648414540,
+      "correlation": 0.6700736998858177
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48422082,
+      "stream_sample": 648422082,
+      "correlation": 0.648990814727368
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48507051,
+      "stream_sample": 648507051,
+      "correlation": 0.6301129846629552
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48514594,
+      "stream_sample": 648514594,
+      "correlation": 0.6792233721362166
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48578401,
+      "stream_sample": 648578401,
+      "correlation": 0.6726339472780248
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48615022,
+      "stream_sample": 648615022,
+      "correlation": 0.6741056112207038
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48622513,
+      "stream_sample": 648622513,
+      "correlation": 0.5871454000050847
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48707365,
+      "stream_sample": 648707365,
+      "correlation": 0.6699089797002956
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48714908,
+      "stream_sample": 648714908,
+      "correlation": 0.7239787287546542
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48815217,
+      "stream_sample": 648815217,
+      "correlation": 0.20345786563868448
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48815524,
+      "stream_sample": 648815524,
+      "correlation": 0.7411920729681639
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48823067,
+      "stream_sample": 648823067,
+      "correlation": 0.5971358024947528
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48906956,
+      "stream_sample": 648906956,
+      "correlation": 0.6414837515729718
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48914192,
+      "stream_sample": 648914192,
+      "correlation": 0.20356373307518186
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48914499,
+      "stream_sample": 648914499,
+      "correlation": 0.722167694808479
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48926254,
+      "stream_sample": 648926254,
+      "correlation": 0.6525514956480577
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48933797,
+      "stream_sample": 648933797,
+      "correlation": 0.7377739755074723
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 48978509,
+      "stream_sample": 648978509,
+      "correlation": 0.6646200928888468
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49014406,
+      "stream_sample": 649014406,
+      "correlation": 0.20451757747842303
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49014713,
+      "stream_sample": 649014713,
+      "correlation": 0.677211194513127
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49022256,
+      "stream_sample": 649022256,
+      "correlation": 0.6127426990260081
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49106951,
+      "stream_sample": 649106951,
+      "correlation": 0.5480506634970724
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49114545,
+      "stream_sample": 649114545,
+      "correlation": 0.6862829356587233
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49215077,
+      "stream_sample": 649215077,
+      "correlation": 0.705057384977721
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49222568,
+      "stream_sample": 649222568,
+      "correlation": 0.6024384935746308
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49307486,
+      "stream_sample": 649307486,
+      "correlation": 0.6590734091520195
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49314977,
+      "stream_sample": 649314977,
+      "correlation": 0.6425851901504445
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49315285,
+      "stream_sample": 649315285,
+      "correlation": 0.20006160738684217
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49378403,
+      "stream_sample": 649378403,
+      "correlation": 0.6457601499452037
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49415138,
+      "stream_sample": 649415138,
+      "correlation": 0.2093794735282673
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49415446,
+      "stream_sample": 649415446,
+      "correlation": 0.6755274657725635
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49422988,
+      "stream_sample": 649422988,
+      "correlation": 0.6657672458576008
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49507045,
+      "stream_sample": 649507045,
+      "correlation": 0.6286956134646563
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49514588,
+      "stream_sample": 649514588,
+      "correlation": 0.6740099686046805
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49614214,
+      "stream_sample": 649614214,
+      "correlation": 0.6772588425985754
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49621705,
+      "stream_sample": 649621705,
+      "correlation": 0.5598154110152148
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49666472,
+      "stream_sample": 649666472,
+      "correlation": 0.6252003179759178
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49674015,
+      "stream_sample": 649674015,
+      "correlation": 0.7286575852991397
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49716990,
+      "stream_sample": 649716990,
+      "correlation": 0.6608968685751145
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49724532,
+      "stream_sample": 649724532,
+      "correlation": 0.6790838717109309
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49778857,
+      "stream_sample": 649778857,
+      "correlation": 0.6308292462786161
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49794447,
+      "stream_sample": 649794447,
+      "correlation": 0.6436704112189062
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49802041,
+      "stream_sample": 649802041,
+      "correlation": 0.5901451350137471
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49834236,
+      "stream_sample": 649834236,
+      "correlation": 0.6870583871155912
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49841779,
+      "stream_sample": 649841779,
+      "correlation": 0.6030948001475086
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49906417,
+      "stream_sample": 649906417,
+      "correlation": 0.5539970646106857
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49913652,
+      "stream_sample": 649913652,
+      "correlation": 0.22064297496524002
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49913959,
+      "stream_sample": 649913959,
+      "correlation": 0.6911866931981333
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49937183,
+      "stream_sample": 649937183,
+      "correlation": 0.6670435355799853
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 49944726,
+      "stream_sample": 649944726,
+      "correlation": 0.7357355798180136
+    }
+  ],
+  "elapsed_seconds": 24.828,
+  "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions."
+}

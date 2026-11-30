@@ -1,0 +1,177 @@
+{
+  "schema": "plc-phy-lab.template-candidates.v1",
+  "selection": "All 24 CRC-validated unencrypted SOF candidates from expanded 55-65 s header search",
+  "sample_semantics": "preamble_template_start",
+  "selection_is_exhaustive": false,
+  "requested_sample_interval": [
+    599000000,
+    604000000
+  ],
+  "sample_rate_hz": 10000000,
+  "center_frequency_hz": 14000000,
+  "threshold": 0.2,
+  "prominence": 0.05,
+  "distance_us": 30.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "scan_complete": true,
+  "sources": [
+    {
+      "file": "segment-000011.cs8",
+      "sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "source_hash_verified": true
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "source_hash_verified": true
+    }
+  ],
+  "candidates": [
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49666574,
+      "stream_sample": 599666574,
+      "correlation": 0.7352421124462837
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 268176,
+      "stream_sample": 600268176,
+      "correlation": 0.6623526680933066
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 291587,
+      "stream_sample": 600291587,
+      "correlation": 0.7488870767451121
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 547203,
+      "stream_sample": 600547203,
+      "correlation": 0.6274860176949184
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 569129,
+      "stream_sample": 600569129,
+      "correlation": 0.6554447485811401
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 807275,
+      "stream_sample": 600807275,
+      "correlation": 0.6619181163410679
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 833238,
+      "stream_sample": 600833238,
+      "correlation": 0.4277886344272502
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1066855,
+      "stream_sample": 601066855,
+      "correlation": 0.7551598459572618
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1093124,
+      "stream_sample": 601093124,
+      "correlation": 0.42246728812876894
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1327372,
+      "stream_sample": 601327372,
+      "correlation": 0.6756121449128322
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1353283,
+      "stream_sample": 601353283,
+      "correlation": 0.42334880947517106
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1586431,
+      "stream_sample": 601586431,
+      "correlation": 0.7262410454411087
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1612342,
+      "stream_sample": 601612342,
+      "correlation": 0.445023032501644
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1662686,
+      "stream_sample": 601662686,
+      "correlation": 0.7577050485686375
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1688598,
+      "stream_sample": 601688598,
+      "correlation": 0.4337426358975472
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1924336,
+      "stream_sample": 601924336,
+      "correlation": 0.7224841818079791
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1950247,
+      "stream_sample": 601950247,
+      "correlation": 0.445813255583062
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1999023,
+      "stream_sample": 601999023,
+      "correlation": 0.42727645051431806
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2071552,
+      "stream_sample": 602071552,
+      "correlation": 0.7471269538591095
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2093120,
+      "stream_sample": 602093120,
+      "correlation": 0.6264287228545551
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3495494,
+      "stream_sample": 603495494,
+      "correlation": 0.6801278173853718
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3534828,
+      "stream_sample": 603534828,
+      "correlation": 0.4331985768511943
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3550440,
+      "stream_sample": 603550440,
+      "correlation": 0.747750681656577
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3588418,
+      "stream_sample": 603588418,
+      "correlation": 0.4211335881245718
+    }
+  ],
+  "elapsed_seconds": 24.828,
+  "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions."
+}

@@ -57,14 +57,70 @@ def store(path,value):
         stream.write('\n')
 
 
+class FrameDeduplicator:
+    """Collapse overlapping decodes, while retaining later retransmissions."""
+    def __init__(self, tolerance_samples):
+        self.tolerance = tolerance_samples
+        self.seen = {}
+
+    def accept(self, digest, sample, event):
+        if sample is None:
+            return True, None
+        for previous, previous_event in self.seen.get(digest, []):
+            if abs(previous-sample) <= self.tolerance:
+                return False, previous_event
+        self.seen.setdefault(digest, []).append((sample, event))
+        return True, None
+
+
+def constrained_preamble_start(values, template, predicted, radius):
+    """Use correlation magnitude near ONE detected preamble, not a later frame."""
+    import numpy as np
+    from scipy import signal
+    correlation = signal.fftconvolve(values, template[::-1], mode='full')
+    expected_peak = round(predicted) + len(template)-1
+    low, high = max(0, expected_peak-radius), min(len(correlation), expected_peak+radius+1)
+    if low >= high:
+        raise ValueError('Preamble search outside candidate')
+    peak = low + int(np.argmax(np.abs(correlation[low:high])))
+    # Preserve the pinned receiver's hybrid-preamble alignment convention.
+    return peak-3072
+
+
+def qpsk_common_phase(values, weights, previous=0.0):
+    """Blind QPSK common phase estimate, unwrapped modulo pi/2 over symbols.
+
+    Assumes diagonal QPSK, initial phase within pi/4, and inter-symbol drift
+    smaller than pi/4. CRC validation remains mandatory; no bits are supplied.
+    """
+    import numpy as np
+    amplitude=np.abs(values)
+    valid=np.isfinite(values)&(amplitude>1e-9)&np.isfinite(weights)&(weights>0)
+    if np.count_nonzero(valid)<4:
+        raise ValueError('Too few usable tones for QPSK phase estimation')
+    fourth=np.sum(weights[valid]*(values[valid]/amplitude[valid])**4)
+    total=float(np.sum(weights[valid]))
+    coherence=float(abs(fourth)/total)
+    if coherence < 1e-6:
+        raise ValueError('QPSK phase is indeterminate')
+    phase=float(np.angle(-fourth)/4)
+    phase+=round((previous-phase)/(np.pi/2))*(np.pi/2)
+    return phase,coherence
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--session',type=Path,required=True)
     parser.add_argument('--output-dir',type=Path,required=True)
     parser.add_argument('--upstream',type=Path,default=ROOT/'.cache/hpgp-emis-rx')
     parser.add_argument('--candidates-json',type=Path)
+    parser.add_argument('--preamble-radius-us',type=float,help='Restrict synchronization around a template-detected candidate')
+    parser.add_argument('--header-only',action='store_true',help='Classify headers without expensive payload decoding')
     parser.add_argument('--check-encrypted-payload',action='store_true',help='Check PHY CRC only; never send encrypted payload to MAC')
     parser.add_argument('--cpo-mode', choices=['upstream', 'direct', 'fc-cp'], default='upstream')
+    parser.add_argument('--payload-cp-refine',action='store_true',help='Refine common CFO using CRC-validated symbol layout and all available cyclic prefixes')
+    parser.add_argument('--qpsk-phase-track',action='store_true',help='Experimental payload-only common phase tracking from fourth-order QPSK symmetry')
+    parser.add_argument('--keep-symbol-tail',action='store_true',help='Use the received FFT symbol tail instead of replacing it with the cyclic prefix')
     parser.add_argument('--fc-cp-adjust-hz',type=float,default=0.0,help='Offline frequency-offset sensitivity check')
     parser.add_argument('--erasure-band-hz', nargs=2, type=float, metavar=('LOW', 'HIGH'))
     parser.add_argument('--first-segment',type=int,default=0)
@@ -74,6 +130,10 @@ def main():
     parser.add_argument('--post-ms',type=float,default=2.2)
     parser.add_argument('--seconds-limit',type=int,default=300)
     args=parser.parse_args()
+    if args.payload_cp_refine and args.cpo_mode != 'fc-cp':
+        parser.error('Payload CP refinement requires fc-cp mode')
+    if args.preamble_radius_us is not None and not (0 < args.preamble_radius_us <= 100):
+        parser.error('Preamble radius must be >0 and <=100 us')
     if not (0 <= args.pre_ms <= 10 and 0 < args.post_ms <= 20):
         parser.error('Invalid candidate crop; pre-ms 0..10 and post-ms >0..20 required')
     if args.first_segment < 0 or min(args.max_segments,args.per_segment,args.seconds_limit) < 1:
@@ -83,6 +143,7 @@ def main():
         raise ValueError('Unreviewed receiver revision')
     if subprocess.check_output(['git','-C',str(args.upstream),'status','--porcelain','--untracked-files=no'],text=True).strip():
         raise ValueError('Receiver tracked files have local modifications')
+    decoder_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     output=args.output_dir.resolve()
     output.mkdir(parents=True,exist_ok=False)
     session=args.session.resolve()
@@ -100,6 +161,19 @@ def main():
         from hpgprx.RXEnv import RXEnv
         from hpgprx.SignalSources import SignalSource
         from hpgprx.HPAVrxmac import HPAVRXMAC
+    original_correlator = HPAVrxphy.PreambleCorrelator
+    class LocatedCorrelator(original_correlator):
+        def findPreamble(self, values):
+            if args.preamble_radius_us is not None:
+                position = constrained_preamble_start(values, self.template,
+                    active['predicted_template_start_75mhz'], round(args.preamble_radius_us*75))
+            else:
+                position = super().findPreamble(values)
+            if position is not None:
+                active['preamble_stream_sample'] = active['stream_sample_start'] + round(position*rate/75_000_000)
+                active['preamble_position_75mhz'] = int(position)
+            return position
+    HPAVrxphy.PreambleCorrelator = LocatedCorrelator
     if args.cpo_mode == 'direct':
         def direct_cpo(self, value):
             self.cpoestimate = value
@@ -116,6 +190,32 @@ def main():
             pairs[unavailable] = 0.0
             return list(map(tuple, pairs))
         HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel = masked_soft
+    if args.qpsk_phase_track:
+        original_demod = HPAVrxphy.Demodulator.demodulateSymbol
+        original_qpsk_soft = HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel
+        tone_indices=np.flatnonzero(HPAVrxphy.MAIN_TONE_MASK)
+        tone_hz=tone_indices*75_000_000/3072
+        usable=tone_indices[(tone_hz>=center-0.35*rate)&(tone_hz<=center+0.35*rate)]
+        def tracking_demod(self, symbol, env, section):
+            self._track_payload=section==self.SECTION_PAYLOAD
+            if not self._track_payload:
+                self._previous_phase=0.0
+            return original_demod(self,symbol,env,section)
+        def tracking_soft(self, frequencies, noisevar, channel):
+            if getattr(self,'_track_payload',False):
+                z=frequencies[usable]
+                weights=np.abs(channel[usable])**2
+                previous=getattr(self,'_previous_phase',0.0)
+                phase,coherence=qpsk_common_phase(z,weights,previous)
+                self._previous_phase=float(phase)
+                active.setdefault('payload_common_phase_radians',[]).append(float(phase))
+                active.setdefault('payload_phase_coherence',[]).append(coherence)
+                frequencies=frequencies*np.exp(-1j*phase)
+            return original_qpsk_soft(self,frequencies,noisevar,channel)
+        HPAVrxphy.Demodulator.demodulateSymbol=tracking_demod
+        HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel=tracking_soft
+    if args.keep_symbol_tail:
+        HPAVrxphy.CyclicPrefixHandler.restoreCyclicPrefix = lambda self, prefix, remainder: remainder
     if args.cpo_mode == 'fc-cp':
         # Estimate the common frequency offset from the known FC cyclic prefix.
         # Apply it once to the entire candidate. Disable upstream's smoothed
@@ -137,6 +237,42 @@ def main():
                 cpo = np.angle(np.vdot(prefix, repeat))/3072 + args.fc_cp_adjust_hz*2*np.pi/75e6
                 active['fc_cp_frequency_offset_hz'] = float(cpo*75e6/(2*np.pi))
                 src.values = (values*np.exp(-1j*cpo*np.arange(len(values)))).astype(np.complex64)
+                if args.payload_cp_refine and not args.header_only:
+                    active['frequency_probe'] = True
+                    try:
+                        super().rx(src)
+                    except HeaderOnly as exc:
+                        if str(exc) != 'frequency_probe':
+                            raise
+                    finally:
+                        active.pop('frequency_probe',None)
+                    layout_start = active['preamble_position_75mhz'] + self.preamblelen + self.hp1fclen
+                    offsets=[(layout_start,self.fcguard)]
+                    symbol_start=layout_start+self.hpavfclen
+                    for index in range(active['symbol_count']):
+                        guard=self.getGuardInterval(active['robo_mode'],index)
+                        offsets.append((symbol_start,guard))
+                        symbol_start+=self.paySymLen(index,guard)
+                    cross=0j;energy_a=0.0;energy_b=0.0;used=0
+                    for offset,guard in offsets:
+                        if offset < 0 or offset+3072+guard > len(values):
+                            continue
+                        # Exclude the start of the prefix, which can contain
+                        # transients from the preceding OFDM symbol.
+                        trim=guard//4
+                        prefix=values[offset+trim:offset+guard]
+                        repeat=values[offset+3072+trim:offset+3072+guard]
+                        cross+=complex(np.vdot(prefix,repeat))
+                        energy_a+=float(np.vdot(prefix,prefix).real)
+                        energy_b+=float(np.vdot(repeat,repeat).real)
+                        used+=1
+                    if used < 2 or energy_a*energy_b <= 0:
+                        raise ValueError('Insufficient cyclic prefixes for refinement')
+                    cpo=np.angle(cross)/3072+args.fc_cp_adjust_hz*2*np.pi/75e6
+                    active['burst_cp_frequency_offset_hz']=float(cpo*75e6/(2*np.pi))
+                    active['burst_cp_coherence']=float(abs(cross)/np.sqrt(energy_a*energy_b))
+                    active['burst_cp_symbols']=used
+                    src.values=(values*np.exp(-1j*cpo*np.arange(len(values)))).astype(np.complex64)
                 return super().rx(src)
         HPAVrxphy.HPAVRXPHY = FrameCPCorrected
     config.resultsdir=str(output)
@@ -148,14 +284,23 @@ def main():
     class CheckedFC(original_fc):
         def getSymbolCount(self):
             bits=list(map(int,self.rawbits))
+            for field in ('source_terminal_id', 'destination_terminal_id', 'encryption_key_select',
+                          'symbol_count', 'robo_mode', 'delimiter_type', 'frame_control_bits_sha256'):
+                active.pop(field, None)
+            active['unencrypted_SOF']=False
             valid=len(bits)==128 and len(set(bits))==2 and self.isChecksumOk() and replay.crc24_register(bits[:104])==bits[104:]
             if not valid:
+                active['frame_control_crc24_ok']=False
+                active['unencrypted_SOF']=False
+                active.pop('encryption_key_select',None)
                 raise HeaderOnly('invalid_frame_control')
             active.update(frame_control_crc24_ok=True,delimiter_type=int(self.delimtype))
             active['frame_control_bits_sha256']=hashlib.sha256(bytes(bits)).hexdigest()
             store(output/(f'event-{len(rows):05d}.fc-bits.local.json'),bits)
             if self.delimtype!=self.DT_SOF:
                 raise HeaderOnly('non_SOF')
+            active['source_terminal_id']=int.from_bytes(self.variant.fields['stei'],'little')
+            active['destination_terminal_id']=int.from_bytes(self.variant.fields['dtei'],'little')
             eks=int.from_bytes(self.variant.fields['eks'],'little')
             active['encryption_key_select']=eks
             active['unencrypted_SOF']=eks==15
@@ -164,8 +309,12 @@ def main():
             count=super().getSymbolCount()
             active['symbol_count']=int(count)
             active['robo_mode']=int(self.getRoboMode())
+            if args.header_only:
+                raise HeaderOnly('header_only_requested')
             if count<1 or count>40:
                 raise HeaderOnly('unsupported_symbol_count')
+            if active.get('frequency_probe'):
+                raise HeaderOnly('frequency_probe')
             return count
     HPAVrxphy.AVFrameControl=CheckedFC
     class ArraySource(SignalSource):
@@ -186,25 +335,39 @@ def main():
             files.append((native,info))
     files=files[args.first_segment:args.first_segment+args.max_segments]
     candidate_manifest=json.loads(args.candidates_json.read_text()) if args.candidates_json else None
+    if args.preamble_radius_us is not None and (not candidate_manifest or candidate_manifest.get('sample_semantics') != 'preamble_template_start'):
+        raise ValueError('Restricted synchronization requires template-start candidate metadata')
+    from tools.find_slac_candidates import IQStream
+    stream = IQStream(session)
+    dedup = FrameDeduplicator(max(1, round(rate*10e-6)))
+    verified_sources={}
     rows=[];stats=[];started=time.monotonic();stopped=False
     receiver_mac=HPAVRXMAC('decoded-from-waveforms')
     clean_pcap=(output/'validated-management.local.pcap').open('xb')
     clean_pcap.write(struct.pack('<IHHIIII',0xa1b2c3d4,2,4,0,0,65535,1))
-    def save():
-        counts=Counter(row.get('skip_reason') or ('payload_valid' if row.get('payload_crc32_ok') else 'payload_invalid_or_error') for row in rows)
-        summary={'schema':'plc-phy-lab.slac-stream-search.v1','source':'local_hackrf_iq','upstream_commit':PIN,'cpo_mode':args.cpo_mode,'fc_cp_adjust_hz':args.fc_cp_adjust_hz,'candidate_crop_ms':[-args.pre_ms,args.post_ms],'erasure_band_hz':args.erasure_band_hz,'encrypted_payload_crc_attempted':args.check_encrypted_payload,
+    def save(complete=False):
+        counts=Counter(row['decode_stage'] for row in rows)
+        summary={'schema':'plc-phy-lab.slac-stream-search.v1','source':'local_hackrf_iq','upstream_commit':PIN,'decoder_source_sha256':decoder_source_sha256,'cpo_mode':args.cpo_mode,'preamble_radius_us':args.preamble_radius_us,'header_only':args.header_only,'payload_cp_refine':args.payload_cp_refine,'keep_symbol_tail':args.keep_symbol_tail,'qpsk_phase_track':args.qpsk_phase_track,'fc_cp_adjust_hz':args.fc_cp_adjust_hz,'candidate_crop_ms':[-args.pre_ms,args.post_ms],'erasure_band_hz':args.erasure_band_hz,'encrypted_payload_crc_attempted':args.check_encrypted_payload,
             'sample_rate_hz':rate,'center_frequency_hz':center,'candidate_detector':candidate_manifest['selection'] if candidate_manifest else '51.2 us energy bins above twice per-second median, merge gaps <0.3ms; strongest N per segment',
+            'candidate_manifest_sha256':hashlib.sha256(args.candidates_json.read_bytes()).hexdigest() if args.candidates_json else None,
+            'candidate_manifest_sample_interval':candidate_manifest.get('requested_sample_interval') if candidate_manifest else None,
+            'candidate_manifest_sample_semantics':candidate_manifest.get('sample_semantics') if candidate_manifest else None,
             'counts_unit':'candidate_windows_not_unique_frames','selection_is_exhaustive':False,'stream_continuity_independently_verified':False,
             'elapsed_seconds':round(time.monotonic()-started,3),'time_limit_reached':stopped,
+            'run_complete':complete,'completion_reason':('time_limit' if stopped else 'selected_scope_processed') if complete else None,
             'segments_scanned':stats,'candidates_processed':len(rows),'stage_counts':dict(counts),
             'valid_frame_controls':sum(row.get('frame_control_crc24_ok',False) for row in rows),
             'unencrypted_SOF':sum(row.get('unencrypted_SOF',False) for row in rows),
             'valid_phy_payloads':sum(row.get('payload_crc32_ok',False) for row in rows),
             'valid_unencrypted_payloads':sum(row.get('payload_crc32_ok',False) and row.get('unencrypted_SOF',False) for row in rows),
             'slac_management_frames':sum(row.get('slac_message',False) for row in rows),
+            'exported_management_frames':sum(row.get('exported',False) for row in rows),
+            'overlapping_duplicate_decodes':sum(row.get('duplicate_of') is not None for row in rows),
+            'distinct_ethernet_contents':len({row['ethernet_sha256'] for row in rows if row.get('ethernet_sha256')}),
             'nmk_available_in_memory':receiver_mac.NMK is not None,'nek_available_in_memory':receiver_mac.NEK is not None,
             'v2gtp_reconstruction_attempted':False,'validated_pcap_timestamps':'zero; exact RF timestamps unavailable','results':rows}
-        store(output/'summary.json',summary)
+        store(output/'summary.tmp.json',summary)
+        (output/'summary.tmp.json').replace(output/'summary.json')
         return summary
     try:
         for path,info in files:
@@ -213,7 +376,7 @@ def main():
                 continue
             events=[]
             binsize=512 if rate==10_000_000 else round(rate*51.2e-6)
-            for first in range(0,len(raw),rate):
+            for first in ([] if candidate_manifest is not None else range(0,len(raw),rate)):
                 if time.monotonic()-started > args.seconds_limit:
                     stopped=True
                     break
@@ -243,13 +406,29 @@ def main():
             for score,event in chosen:
                 if time.monotonic()-started>args.seconds_limit:
                     stopped=True;break
-                begin=max(0,event-int(rate*args.pre_ms/1000));end=min(len(raw),event+int(rate*args.post_ms/1000))
-                iq=(raw[begin:end,0].astype(np.float32)+1j*raw[begin:end,1].astype(np.float32))/128
+                absolute_event=info['stream_byte_start']//2+event
+                absolute_begin=max(0,absolute_event-int(rate*args.pre_ms/1000))
+                absolute_end=min(stream.samples,absolute_event+int(rate*args.post_ms/1000))
+                begin=absolute_begin-info['stream_byte_start']//2
+                end=absolute_end-info['stream_byte_start']//2
+                source_segments=[]
+                for source_first,source_last,source_path,source_info in stream.parts:
+                    if source_last<=absolute_begin or source_first>=absolute_end:
+                        continue
+                    if source_path.name not in verified_sources:
+                        with source_path.open('rb') as handle:
+                            verified_sources[source_path.name]=hashlib.file_digest(handle,'sha256').hexdigest()
+                    if verified_sources[source_path.name]!=source_info['sha256']:
+                        raise ValueError('Source IQ hash mismatch: '+source_path.name)
+                    source_segments.append({'file':source_path.name,'sha256':verified_sources[source_path.name]})
+                iq=stream.read(absolute_begin,absolute_end)
                 fraction=Fraction(75_000_000,rate)
                 restored=signal.resample_poly(iq,fraction.numerator,fraction.denominator)
                 restored=(restored*np.exp(2j*np.pi*center/75e6*np.arange(len(restored)))).astype(np.complex64)
                 active.clear()
-                active.update(file=path.name,input_interval_samples=[begin,end],stream_sample_start=info['stream_byte_start']//2+begin,
+                active.update(file=path.name,source_segments=source_segments,input_interval_samples=[begin,end],stream_sample_start=absolute_begin,
+                              candidate_sample=event, candidate_stream_sample=absolute_event,
+                              predicted_template_start_75mhz=(absolute_event-absolute_begin)*75_000_000/rate,
                               candidate_score=score,frame_control_crc24_ok=False,payload_crc32_ok=False,slac_message=False)
                 name=f'event-{len(rows):05d}'
                 with (output/(name+'.local.log')).open('w',encoding='utf-8') as log,contextlib.redirect_stdout(log),contextlib.redirect_stderr(log):
@@ -275,14 +454,25 @@ def main():
                                         raise ValueError('Management type mismatch')
                                     active['ethernet_length']=len(ethernet)
                                     active['ethernet_sha256']=hashlib.sha256(ethernet).hexdigest()
-                                    clean_pcap.write(struct.pack('<IIII',0,0,len(ethernet),len(ethernet))+ethernet)
-                                    clean_pcap.flush()
+                                    accepted, duplicate=dedup.accept(active['ethernet_sha256'],active.get('preamble_stream_sample'),name)
+                                    active['exported']=accepted
+                                    active['duplicate_of']=duplicate
+                                    if accepted:
+                                        clean_pcap.write(struct.pack('<IIII',0,0,len(ethernet),len(ethernet))+ethernet)
+                                        clean_pcap.flush()
                             # Decoded bytes and any keys remain in private local logs/PCAP.
                     except HeaderOnly as exc:
                         active['skip_reason']=str(exc)
                     except Exception as exc:
                         active['error_class']=type(exc).__name__
                         print('Decode error:',exc)
+                active['decode_stage'] = (active.get('skip_reason') or
+                    ('mac_parse_error' if active.get('error_class') and active.get('payload_crc32_ok') else
+                     'phy_decode_error' if active.get('error_class') else
+                     'payload_crc_failure' if active.get('frame_control_crc24_ok') and not active.get('payload_crc32_ok') else
+                     'overlapping_duplicate' if active.get('duplicate_of') is not None else
+                     'management_exported' if active.get('exported') else
+                     'payload_valid_other'))
                 rows.append(active.copy())
                 if active.get('slac_message'):
                     print(json.dumps({'SLAC':active['management_type'],'file':path.name,'interval':[begin,end]}),flush=True)
@@ -292,7 +482,7 @@ def main():
     finally:
         receiver_mac.pcap.close()
         clean_pcap.close()
-    summary=save()
+    summary=save(complete=True)
     print(json.dumps({k:summary[k] for k in ['candidates_processed','valid_frame_controls','unencrypted_SOF','valid_phy_payloads','valid_unencrypted_payloads','slac_management_frames','time_limit_reached']},indent=2),flush=True)
     return 0
 

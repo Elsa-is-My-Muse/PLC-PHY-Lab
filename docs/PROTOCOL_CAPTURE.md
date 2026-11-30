@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | PSD | 对已有 IQ 做 Welch 分频带功率谱密度分析 | 绝对 dBm/Hz 需要完整接收链标定；当前全频段扫频 GUI 显示相对 FFT-bin dB，并非 PSD 密度 |
 | SNR | 一个 16–24 MHz 突发的条件性信号／背景比约 8.3 dB | 需要确认信号身份、背景代表性和接收线性；尚无 PLC 芯片 SNR 或全频段 SNR |
-| SLAC | EXP-0010 已从现场 IQ 解出参数请求、Sound 和匹配请求 | 4 份不同 Ethernet 内容通过 CRC／TShark 复核；匹配确认及整套流程仍未完整解出 |
+| SLAC | EXP-0011 从现场 IQ 验证 13 条、5 类、11 份不同内容 | 全部车辆侧；另 9 个候选仅帧头通过，完整双向流程仍缺失 |
 | V2GTP | 已确认本机 Wireshark 存在 V2GTP 与 V2G 消息解析器 | 需要协议侧会话数据；TLS 会话还需对应解密材料或端点明文，EXI 内容需匹配解析支持 |
 
 ## 已有 PSD 和条件性 SNR 的范围
@@ -97,3 +97,9 @@ python -m tools.analyze_pcap C:/path/to/session.pcap --tshark D:/000_soft/Wiresh
 输出 `summary.json`、`protocols.png` 和自包含 `report.html`。使用 `--source-kind published_example` 或 `--source-kind synthetic` 可明确第三方示例／合成来源；默认已有本地抓包来源待核实。命令只读取指定文件，不开始网络抓包，不访问 HackRF，不导出完整 XML、原始报文、NMK 或 TLS 密钥。按帧保留重复字段，分开计算数据包数量与字段出现次数，不自行假定 TCP 包和消息一一对应。输出目录已存在时拒绝覆盖；超出包数上限则拒绝生成残缺报告。
 
 用户随后明确要求继续 **HackRF 实测**，已经完成 [EXP-0008](../experiments/EXP-0008-hackrf-psd-snr-recheck/README.md) 的五段新 IQ、PSD、量程检查与约 8.8／10.6 dB 条件性信号／背景比。新 IQ 没有解码出 SLAC 或 V2GTP，旧 PCAP 也没有用于确认新突发的身份。两条路线的证据保持分别记录。
+
+## 后续进展：车辆侧 SLAC 已解码，充电桩方向仍未完整恢复
+
+[EXP-0011](../experiments/EXP-0011-expanded-slac-decoding/README.md) 的最终回放、独立 CRC 和 TShark 复核得到 13 条车辆侧 SLAC。角色来自 Ethernet 地址与 MATCH.REQ 内嵌 PEV／EVSE 地址比较，未使用消息名称猜方向。9 个其他源终端标识的候选帧头 CRC 通过，但载荷 CRC 全部失败，不能命名为具体应答。
+
+缺少 CM_SLAC_PARM.CNF、CM_ATTEN_CHAR.IND、CM_SLAC_MATCH.CNF，尚无有效 NMK／NEK 或本机射频恢复的 V2GTP。失败候选是未加密 SOF，密钥缺失不能解释这一阶段的 CRC 失败。另一组信号的前导相关和相位一致性较差，但这些指标不是 SNR；目前未隔离采集带宽、耦合条件和解码器误差各自的影响。

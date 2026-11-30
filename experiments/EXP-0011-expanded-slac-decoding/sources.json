@@ -1,0 +1,10 @@
+{
+  "checked_on": "2026-11-30",
+  "references": [
+    {
+      "name": "Pinned receiver preamble, FC/PHY, QPSK and MAC implementations; reviewed local clone",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/tree/bb808003ed110eb63ddc5a9695dd117604ff811f/hpgprx",
+      "commit": "bb808003ed110eb63ddc5a9695dd117604ff811f"
+    }
+  ]
+}

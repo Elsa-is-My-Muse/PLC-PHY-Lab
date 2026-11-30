@@ -61,3 +61,12 @@ HackRF 适合先研究分频段信号与接收链。完整 Green PHY 帧的宽�
 - [x] [EXP-0010](../experiments/EXP-0010-slac-continuous-capture/README.md)：修复 Windows stdout 样本字节展开，用 FC 循环前缀频偏校正从现场 IQ 解出 3 类 SLAC，独立 CRC／TShark 复核。
 - [ ] 继续恢复响应方向匹配确认与 NEK 分发，排查高采样率 USB 溢出；不要把已解的请求当作整个会话已恢复。
 - [ ] 有效 MAC 与适用解密条件满足后，验证自己的会话 IPv6／TCP／V2GTP；TLS 与 EXI 条件单独核验。
+
+## 补充阶段：扩大候选搜索与方向核验
+
+- [x] [EXP-0011](../experiments/EXP-0011-expanded-slac-decoding/README.md)：搜索保存样本的 55–65 秒，完成 894 个候选的帧头分类。
+- [x] 限制前导同步并加入 QPSK 相位跟踪，24 个未加密候选得到 15 个管理载荷，其中 13 条 SLAC。
+- [x] 保留不同位置的三条相同 START_ATTEN_CHAR，将记录数、不同内容数和重叠解码分开统计。
+- [x] 根据 MATCH.REQ 地址比较确认 13 条均来自车辆侧；记录另 9 个 STEI=1 候选的载荷失败。
+- [x] 报告拒绝解码中的进度快照，独立重验所有有效帧头与导出载荷。
+- [ ] 区分接收频带、夹环处信号质量、同步和信道估计的影响；通过 CRC 恢复充电桩应答后再声称双向完整。

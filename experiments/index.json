@@ -90,6 +90,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0010-slac-continuous-capture/README.md"
+    },
+    {
+      "id": "EXP-0011",
+      "slug": "expanded-slac-decoding",
+      "title": "扩大 SLAC 候选搜索并核对接收方向",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0011-expanded-slac-decoding/README.md"
     }
   ]
 }

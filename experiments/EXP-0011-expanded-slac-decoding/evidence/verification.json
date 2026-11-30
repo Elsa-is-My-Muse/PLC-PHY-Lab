@@ -1,0 +1,357 @@
+{
+  "schema": "plc-phy-lab.local-slac-verification.v1",
+  "source": "local_recovered_HackRF_IQ",
+  "status": "passed",
+  "input_source": "waveforms; no old PCAP input",
+  "verified_candidate_windows": 15,
+  "distinct_ethernet_contents": 13,
+  "types": [
+    "0x0030",
+    "0x6006",
+    "0x6064",
+    "0x606a",
+    "0x606f",
+    "0x6076",
+    "0x607c"
+  ],
+  "frames": [
+    {
+      "candidate": "event-00000",
+      "source_file": "segment-000011.cs8",
+      "input_interval_samples": [
+        49665774,
+        49681574
+      ],
+      "source_sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "2612307b4dde70286e556d65aa457371795acaff2f9b062b062466c96ae1ecc2",
+      "ethernet_bytes": 60,
+      "management_type": "0x6064"
+    },
+    {
+      "candidate": "event-00001",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        267376,
+        283176
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_bytes": 60,
+      "management_type": "0x606a"
+    },
+    {
+      "candidate": "event-00002",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        290787,
+        306587
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_bytes": 60,
+      "management_type": "0x606a"
+    },
+    {
+      "candidate": "event-00003",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        546403,
+        562203
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_bytes": 60,
+      "management_type": "0x606a"
+    },
+    {
+      "candidate": "event-00004",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        568329,
+        584129
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "9b2763d3c436481e3a4da66bf8d01151e6c001ba55f9a1cbcc42e519e32b6cd2",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00005",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        806475,
+        822275
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "c6b63fd50f07c199b5fea71899c9e34657e1c9c20e8b74e77892bf182bd6a649",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00007",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1066055,
+        1081855
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "b2ab70b3b0de8254f4e63412f499f4b8661059ca142304ab775439f5cf938636",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00009",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1326572,
+        1342372
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "78039ca039f41d64faead13dea29a7ca5ef3d607c7e8a0620388e90dc704251e",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00011",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1585631,
+        1601431
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "a1a902c35f1543807cdb565408483aa337fbbf70c7d0eefb8ca3cde1729ed0aa",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00013",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1661886,
+        1677686
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "fe2dcb5e1ea8e0e2e8992634b0302447e25f64abba9fcb82e1cc2bb15a35c10c",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00015",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1923536,
+        1939336
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "c42e037d0a005edb049de0d4e7099a62cc8cfdd519740dd248e138b9bf1b436c",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00018",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        2070752,
+        2086552
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "cf9fea8132284ede8e6a9ea0daa8cbf34d9d81f61d1d60b7c12b095e5a904c05",
+      "ethernet_bytes": 70,
+      "management_type": "0x606f"
+    },
+    {
+      "candidate": "event-00019",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        2092320,
+        2108120
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "4e621ea42e545b716c4dedcb3f30de43a9f73c5d4b9db81c8d785f2a8594ec27",
+      "ethernet_bytes": 85,
+      "management_type": "0x607c"
+    },
+    {
+      "candidate": "event-00020",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        3494694,
+        3510494
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "16f3848755d628ca2d18c85a73096e642a34a0fadf7c6d998cd400e3a0992975",
+      "ethernet_bytes": 60,
+      "management_type": "0x0030"
+    },
+    {
+      "candidate": "event-00022",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        3549640,
+        3565440
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "b7a38a4e116a902585514194cb304db8dfed9716775b2451002dda4d21bb0c4c",
+      "ethernet_bytes": 491,
+      "management_type": "0x6006"
+    }
+  ],
+  "tshark": [
+    {
+      "frame.number": "1",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6064",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "2",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x606a",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "3",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x606a",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "4",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x606a",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "5",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "6",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "7",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "8",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "9",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "10",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "11",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "12",
+      "frame.len": "70",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x606f",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "13",
+      "frame.len": "85",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x607c",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "14",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x0030",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "15",
+      "frame.len": "491",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6006",
+      "_ws.malformed": ""
+    }
+  ],
+  "pcap_timestamps": "zero; precise RF times unavailable",
+  "stream_continuity_verified": false,
+  "v2gtp_decoded": false,
+  "nmk_obtained": false,
+  "nek_obtained": false,
+  "decoder_script_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0"
+}

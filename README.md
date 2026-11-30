@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> 2026-11-30 新进展：[EXP-0009](experiments/EXP-0009-rf-phy-decoder-replay/README.md) 已复现开源软件接收器，从作者采样波形解出一条 SLAC；对自己的 HackRF IQ，三个所选片段已解出通过 CRC 的 HomePlug 帧控制头，载荷仍未通过，现场 SLAC／V2GTP 尚未解出。两类输入分开记录，原始 IQ、PCAP 和密钥留在本地。
+> 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。原始 IQ、PCAP、地址和密钥留在本地。
 
 2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
@@ -40,7 +40,7 @@
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |
 | 全频段实时频谱／瀑布图 | 已实测并启动 | 分时扫频显示 2–30／2–40 MHz；不能同时捕获整频段同一帧，未解码协议 |
 | SLAC 射频接收器复现 | 作者波形已解出 CM_SLAC_MATCH.CNF | EXP-0009，从波形生成 PCAP；不是本机现场成功 |
-| 现场 HackRF 射频解码 | EXP-0010 已解出 3 类 SLAC、4 份不同 Ethernet 内容 | 独立头／负载 CRC 与 TShark 复核通过；尚无有效 NMK／NEK 和 V2GTP 明文 |
+| 现场 HackRF 射频解码 | EXP-0011：13 条 SLAC、5 类、11 份不同内容 | 全部车辆侧；9 个其他终端候选载荷失败；无完整双向会话或 V2GTP |
 | 连续采集与 Windows 格式修复 | 20 分钟实测，恢复受 stdout 文本转换影响的 IQ | 原始数据保留；55 次 USB 溢出不能靠格式修复补回；后续已改原生二进制文件输出 |
 | 旧 PCAP 解析工具 | 已有离线解析验证 | 与本次 IQ 无同步关系，不作为 RF 解调证据 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
@@ -48,7 +48,7 @@
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
-最新实测见 [EXP-0010：现场 SLAC 射频解码与采集修复](experiments/EXP-0010-slac-continuous-capture/README.md)。
+最新离线解码见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
 
 ## 五分钟离线运行
 

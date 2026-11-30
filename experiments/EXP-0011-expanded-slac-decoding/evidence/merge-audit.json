@@ -1,0 +1,1404 @@
+{
+  "schema": "plc-phy-lab.expanded-slac-search.v1",
+  "source": "local_recovered_HackRF_IQ",
+  "sample_rate_hz": 10000000,
+  "runs": [
+    {
+      "name": "slac-expanded-final-replay-20261130",
+      "candidates_processed": 24,
+      "stage_counts": {
+        "management_exported": 15,
+        "payload_crc_failure": 9
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": 0.0,
+      "decoder_source_sha256": "3cb2c958290ae768c149815e71d4cff8e384e8e75db3e88b4aeb3bdd77d5b7e0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "slac-final-replay-20261130",
+      "candidates_processed": 18,
+      "stage_counts": {
+        "payload_valid": 5,
+        "payload_invalid_or_error": 11,
+        "non_SOF": 2
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": null,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": 0.0,
+      "decoder_source_sha256": null,
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": false,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "slac-locked-pilot-20261130",
+      "candidates_processed": 77,
+      "stage_counts": {
+        "non_SOF": 30,
+        "management_exported": 7,
+        "invalid_frame_control": 22,
+        "payload_crc_failure": 17,
+        "encrypted_SOF_skipped_for_SLAC_search": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": 0.0,
+      "decoder_source_sha256": null,
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": false,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    }
+  ],
+  "candidate_attempts": 119,
+  "verified_management_decodes": 27,
+  "overlapping_decodes_removed": 12,
+  "exported_management_records": 15,
+  "exported_slac_records": 13,
+  "distinct_ethernet_contents": 13,
+  "distinct_slac_contents": 11,
+  "by_type": [
+    {
+      "message_name": "CC_ASSOC.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_ATTEN_CHAR.RSP",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_ENCRYPTED_PAYLOAD.IND",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_MNBC_SOUND.IND",
+      "rf_event_records": 7,
+      "distinct_contents": 7
+    },
+    {
+      "message_name": "CM_SLAC_MATCH.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_SLAC_PARM.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "rf_event_records": 3,
+      "distinct_contents": 1
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00000",
+      "source_file": "segment-000011.cs8",
+      "source_sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "preamble_stream_sample": 599666625,
+      "saved_sample_seconds": 59.9666625,
+      "management_type": "0x6064",
+      "message_name": "CM_SLAC_PARM.REQ",
+      "is_slac": true,
+      "ethernet_sha256": "2612307b4dde70286e556d65aa457371795acaff2f9b062b062466c96ae1ecc2",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00001",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 600268279,
+      "saved_sample_seconds": 60.0268279,
+      "management_type": "0x606a",
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "is_slac": true,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00002",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 600291638,
+      "saved_sample_seconds": 60.0291638,
+      "management_type": "0x606a",
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "is_slac": true,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00003",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 600547254,
+      "saved_sample_seconds": 60.0547254,
+      "management_type": "0x606a",
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "is_slac": true,
+      "ethernet_sha256": "e0e7ad4bc48e3384871064aa16ecabf0e353cc97678c1c98f7d0afec1046ac99",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00004",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 600569180,
+      "saved_sample_seconds": 60.056918,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "9b2763d3c436481e3a4da66bf8d01151e6c001ba55f9a1cbcc42e519e32b6cd2",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00005",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 600807378,
+      "saved_sample_seconds": 60.0807378,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "c6b63fd50f07c199b5fea71899c9e34657e1c9c20e8b74e77892bf182bd6a649",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00007",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601066906,
+      "saved_sample_seconds": 60.1066906,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "b2ab70b3b0de8254f4e63412f499f4b8661059ca142304ab775439f5cf938636",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00009",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601327423,
+      "saved_sample_seconds": 60.1327423,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "78039ca039f41d64faead13dea29a7ca5ef3d607c7e8a0620388e90dc704251e",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00011",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601586482,
+      "saved_sample_seconds": 60.1586482,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "a1a902c35f1543807cdb565408483aa337fbbf70c7d0eefb8ca3cde1729ed0aa",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00013",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601662737,
+      "saved_sample_seconds": 60.1662737,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "fe2dcb5e1ea8e0e2e8992634b0302447e25f64abba9fcb82e1cc2bb15a35c10c",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00015",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601924387,
+      "saved_sample_seconds": 60.1924387,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "c42e037d0a005edb049de0d4e7099a62cc8cfdd519740dd248e138b9bf1b436c",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00018",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 602071603,
+      "saved_sample_seconds": 60.2071603,
+      "management_type": "0x606f",
+      "message_name": "CM_ATTEN_CHAR.RSP",
+      "is_slac": true,
+      "ethernet_sha256": "cf9fea8132284ede8e6a9ea0daa8cbf34d9d81f61d1d60b7c12b095e5a904c05",
+      "ethernet_length": 70,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00016",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 602093170,
+      "saved_sample_seconds": 60.209317,
+      "management_type": "0x607c",
+      "message_name": "CM_SLAC_MATCH.REQ",
+      "is_slac": true,
+      "ethernet_sha256": "4e621ea42e545b716c4dedcb3f30de43a9f73c5d4b9db81c8d785f2a8594ec27",
+      "ethernet_length": 85,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00020",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 603495545,
+      "saved_sample_seconds": 60.3495545,
+      "management_type": "0x0030",
+      "message_name": "CC_ASSOC.REQ",
+      "is_slac": false,
+      "ethernet_sha256": "16f3848755d628ca2d18c85a73096e642a34a0fadf7c6d998cd400e3a0992975",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00022",
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 603550491,
+      "saved_sample_seconds": 60.3550491,
+      "management_type": "0x6006",
+      "message_name": "CM_ENCRYPTED_PAYLOAD.IND",
+      "is_slac": false,
+      "ethernet_sha256": "b7a38a4e116a902585514194cb304db8dfed9716775b2451002dda4d21bb0c4c",
+      "ethernet_length": 491,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    }
+  ],
+  "attempts": [
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00000",
+      "preamble_stream_sample": 599666625,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00001",
+      "preamble_stream_sample": 600268279,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00002",
+      "preamble_stream_sample": 600291638,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00003",
+      "preamble_stream_sample": 600547254,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00004",
+      "preamble_stream_sample": 600569180,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00005",
+      "preamble_stream_sample": 600807378,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00006",
+      "preamble_stream_sample": 600833289,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00007",
+      "preamble_stream_sample": 601066906,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00008",
+      "preamble_stream_sample": 601093175,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00009",
+      "preamble_stream_sample": 601327423,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00010",
+      "preamble_stream_sample": 601353334,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00011",
+      "preamble_stream_sample": 601586482,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00012",
+      "preamble_stream_sample": 601612393,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00013",
+      "preamble_stream_sample": 601662737,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00014",
+      "preamble_stream_sample": 601688649,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00015",
+      "preamble_stream_sample": 601924387,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00016",
+      "preamble_stream_sample": 601950298,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00017",
+      "preamble_stream_sample": 601999074,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00018",
+      "preamble_stream_sample": 602071603,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00019",
+      "preamble_stream_sample": 602093171,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00020",
+      "preamble_stream_sample": 603495545,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00021",
+      "preamble_stream_sample": 603534879,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00022",
+      "preamble_stream_sample": 603550491,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-expanded-final-replay-20261130/event-00023",
+      "preamble_stream_sample": 603588469,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00000",
+      "preamble_stream_sample": 599666625,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00001",
+      "preamble_stream_sample": 600291638,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00002",
+      "preamble_stream_sample": 600291638,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00003",
+      "preamble_stream_sample": 600541975,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00004",
+      "preamble_stream_sample": 600569179,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00005",
+      "preamble_stream_sample": 600807378,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00006",
+      "preamble_stream_sample": 600807377,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00007",
+      "preamble_stream_sample": 600833289,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00008",
+      "preamble_stream_sample": 601066906,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00009",
+      "preamble_stream_sample": 601066906,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00010",
+      "preamble_stream_sample": 601327423,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00011",
+      "preamble_stream_sample": 601586482,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00012",
+      "preamble_stream_sample": 601662737,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00013",
+      "preamble_stream_sample": 601662737,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00014",
+      "preamble_stream_sample": 601924387,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00015",
+      "preamble_stream_sample": 602087892,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00016",
+      "preamble_stream_sample": 602093170,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-final-replay-20261130/event-00017",
+      "preamble_stream_sample": 603495545,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "legacy_payload_attempt",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00000",
+      "preamble_stream_sample": 599143902,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00001",
+      "preamble_stream_sample": 599543536,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00002",
+      "preamble_stream_sample": 599661347,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00003",
+      "preamble_stream_sample": 599666625,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00004",
+      "preamble_stream_sample": 599714222,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00005",
+      "preamble_stream_sample": 599719501,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00006",
+      "preamble_stream_sample": 599943647,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00007",
+      "preamble_stream_sample": 600263000,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00008",
+      "preamble_stream_sample": 600268279,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00009",
+      "preamble_stream_sample": 600286360,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00010",
+      "preamble_stream_sample": 600291638,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00011",
+      "preamble_stream_sample": 600343896,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00012",
+      "preamble_stream_sample": 600541975,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00013",
+      "preamble_stream_sample": 600547254,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00014",
+      "preamble_stream_sample": 600563645,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00015",
+      "preamble_stream_sample": 600563901,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00016",
+      "preamble_stream_sample": 600569180,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00017",
+      "preamble_stream_sample": 600589813,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00018",
+      "preamble_stream_sample": 600595091,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00019",
+      "preamble_stream_sample": 600743881,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00020",
+      "preamble_stream_sample": 600802099,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00021",
+      "preamble_stream_sample": 600807378,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00022",
+      "preamble_stream_sample": 600828011,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00023",
+      "preamble_stream_sample": 600833289,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00024",
+      "preamble_stream_sample": 601061628,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00025",
+      "preamble_stream_sample": 601066650,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00026",
+      "preamble_stream_sample": 601066906,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00027",
+      "preamble_stream_sample": 601087897,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00028",
+      "preamble_stream_sample": 601093175,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00029",
+      "preamble_stream_sample": 601143509,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00030",
+      "preamble_stream_sample": 601322144,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00031",
+      "preamble_stream_sample": 601327423,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00032",
+      "preamble_stream_sample": 601348055,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00033",
+      "preamble_stream_sample": 601353334,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00034",
+      "preamble_stream_sample": 601543863,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00035",
+      "preamble_stream_sample": 601581204,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00036",
+      "preamble_stream_sample": 601586482,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00037",
+      "preamble_stream_sample": 601607115,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00038",
+      "preamble_stream_sample": 601612393,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00039",
+      "preamble_stream_sample": 601657459,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00040",
+      "preamble_stream_sample": 601662737,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00041",
+      "preamble_stream_sample": 601683370,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00042",
+      "preamble_stream_sample": 601688649,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00043",
+      "preamble_stream_sample": 601779535,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00044",
+      "preamble_stream_sample": 601919109,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00045",
+      "preamble_stream_sample": 601924387,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00046",
+      "preamble_stream_sample": 601945021,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00047",
+      "preamble_stream_sample": 601950298,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00048",
+      "preamble_stream_sample": 601993797,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00049",
+      "preamble_stream_sample": 601999074,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00050",
+      "preamble_stream_sample": 602066325,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00051",
+      "preamble_stream_sample": 602071603,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00052",
+      "preamble_stream_sample": 602087636,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00053",
+      "preamble_stream_sample": 602087892,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00054",
+      "preamble_stream_sample": 602093171,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00055",
+      "preamble_stream_sample": 602140697,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00056",
+      "preamble_stream_sample": 602145975,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00057",
+      "preamble_stream_sample": 602183890,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00058",
+      "preamble_stream_sample": 602579874,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00059",
+      "preamble_stream_sample": 602979744,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00060",
+      "preamble_stream_sample": 603379403,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00061",
+      "preamble_stream_sample": 603490267,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00062",
+      "preamble_stream_sample": 603495289,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00063",
+      "preamble_stream_sample": 603495545,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00064",
+      "preamble_stream_sample": 603514386,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00065",
+      "preamble_stream_sample": 603519665,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00066",
+      "preamble_stream_sample": 603533814,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00067",
+      "preamble_stream_sample": 603534879,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00068",
+      "preamble_stream_sample": 603549069,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00069",
+      "preamble_stream_sample": 603550491,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00070",
+      "preamble_stream_sample": 603562234,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00071",
+      "preamble_stream_sample": 603572898,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "encrypted_SOF_skipped_for_SLAC_search",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00072",
+      "preamble_stream_sample": 603587042,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00073",
+      "preamble_stream_sample": 603588469,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00074",
+      "preamble_stream_sample": 603599953,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00075",
+      "preamble_stream_sample": 603600209,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "non_SOF",
+      "error_class": null
+    },
+    {
+      "candidate": "slac-locked-pilot-20261130/event-00076",
+      "preamble_stream_sample": 603779455,
+      "frame_control_crc24_ok": false,
+      "unencrypted_SOF": false,
+      "payload_crc32_ok": false,
+      "stage": "invalid_frame_control",
+      "error_class": null
+    }
+  ],
+  "tshark_validated": true,
+  "selection_is_exhaustive": false,
+  "stream_continuity_verified": false,
+  "pcap_timestamps": "zero; sample positions in sidecar are not exact RF times",
+  "v2gtp_decoded": false,
+  "code_sha256": {
+    "tools\\decode_slac_stream.py": "3cb2c958290ae768c149815e71d4cff8e384e8e75db3e88b4aeb3bdd77d5b7e0",
+    "tools\\find_slac_candidates.py": "823725cab095d692a8ceef2f6167a576652ad2aab40a7f37b93829b0b8acd36f",
+    "tools\\report_slac_search.py": "9b285bc6a32d5cf6d6070375a9ea3f9a210a6833387e57bc20df2c7dca101d51"
+  }
+}
