@@ -31,6 +31,14 @@ python -m tools.analyze_iq data/raw/your_capture.cf32 --metadata data/raw/your_c
 - 文件大小和 SHA-256 能核对数据完整性；它们不能证明 USB 采集中没有丢样。应同时保存接收端错误日志和实验条件。
 - `.metadata.json` 是本项目自有格式，不宣称符合 SigMF。以后迁移标准格式时应单独验证。
 
+## 同一 IQ 内的分频带 SNR
+
+`tools.estimate_snr` 使用元数据与手选时间区间，在相同 RF 频率掩码内积分 Welch PSD，然后计算 `10 log10((P_on - P_noise) / P_noise)`。它读取指定区间，不受 `analyze_iq` 的“文件开头最多样本数”设置影响；默认每区间最多 2,000,000 个样本，超限时报错。
+
+用法、时间和频带选择条件见 [测量指南](PSD_SNR_GUIDE.md)。输出为 `plc-phy-lab.band-snr.v1` JSON，包括信号／空闲样本范围、RF 频带与中心排除范围、有效积分带宽、线性功率、表观 SNR、接收设置及输入散列。无正的超额功率或噪声为零时保留 `snr_db: null`，状态为 `inconclusive`；不覆盖已有文件。
+
+该估计不需要先标定绝对 dBm，但要求前端线性、增益固定、空闲段噪声具有代表性；接收机噪声和现场干扰仍影响结果，不能还原为 CP–PE 的绝对 SNR 或芯片逐子载波 SNR。
+
 ## 仓库与数据分工
 
 原始采集保存 `data/raw/`，处理结果默认保存在 `data/processed/`，均被 Git 忽略。可审阅的小型图表、摘要和脱敏元数据放到对应实验目录后再提交。`examples/synthetic/` 只发布合成数据的分析结果，原始波形可通过固定随机种子重建。
