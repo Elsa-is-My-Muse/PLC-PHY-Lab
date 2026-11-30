@@ -46,6 +46,20 @@
         "page_model_heading": "MICU 300A",
         "owned_model_mapping": "User identifies this as the bundled manual for their MICU300A-S",
         "reading_note": "docs/reading/MICU300A_S_MANUAL.md"
+      },
+      "sampling_geometry": {
+        "status": "user_reported",
+        "reported_on": "2026-11-30",
+        "configuration": "whole_charging_cable_through_clamp",
+        "confirmed_enclosed_conductors": [
+          "CP",
+          "PE"
+        ],
+        "other_enclosed_conductors_and_shield": "not_individually_verified",
+        "clamp_closure_and_position": "not_independently_verified",
+        "prior_capture_applicability": "retrospective_context_not_time_synchronized",
+        "evidence": "experiments/EXP-0004-active-plc-reception/setup_confirmation.json",
+        "reading_note": "docs/reading/WHOLE_CABLE_COUPLING.md"
       }
     },
     {

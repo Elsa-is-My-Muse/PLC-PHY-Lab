@@ -21,6 +21,8 @@
 
 ## 硬件资料
 
+- [整缆感应监听与接法边界](reading/WHOLE_CABLE_COUPLING.md)：Vector VH5110A 官方手册的整缆示例（-S/LF）与 Fluke／Tekbox 的多导体电流取样原理；本项目实物为 -S。
+
 - [MICU300A-S 随件说明书照片阅读](reading/MICU300A_S_MANUAL.md)：用户于 2026-11-30 提供，设备描述标注 2–40 MHz；该页页眉为 MICU 300A，与 -S 实物的对应由用户确认。
 
 - [HackRF One 官方规格与最大输入](https://hackrf.readthedocs.io/en/stable/hackrf_one.html)

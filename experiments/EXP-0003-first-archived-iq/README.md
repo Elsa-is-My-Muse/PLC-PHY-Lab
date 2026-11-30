@@ -13,6 +13,8 @@
 
 用户报告已接好设备。现有器材为 HackRF One、MICU300A-S（明确为 -S）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。RF 链按此前讨论的耦合器 → 限幅器 → 30 dB → 10 dB → HackRF 记录，外接衰减为用户报告配置下的标称 40 dB；没有独立核验实物端口、夹环内导线、台架隔离或整链保护。
 
+采集后用户补充当前接法为整根充电电缆含 CP／PE 一起穿环，见 [后续接法确认](../EXP-0004-active-plc-reception/setup_confirmation.json) 与 [取样笔记](../../docs/reading/WHOLE_CABLE_COUPLING.md)。该信息作为复盘线索，不能替代本次采样时安装状态的同步验证；原始采集元数据未改写。
+
 Windows 枚举与 `hackrf_info` 成功，设备为 HackRF One；工具、库与固件报告 2024.02.1。开始前未发现占用该设备的接收进程。采集时是否存在车辆／充电桩 PLC 通信未知，不能把文件名中的 `homeplug` 当作信号身份。
 
 本次使用 `hackrf_transfer` 的有界接收，输出 signed int8 交错 IQ（`cs8`），每复样本 2 字节。原计划的 GNU Radio `cf32_le` 流程没有用于这两次实测；不能套用浮点格式的 40,000,000 字节预期。

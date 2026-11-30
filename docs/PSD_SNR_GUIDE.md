@@ -25,7 +25,9 @@ HackRF One：ANTENNA（SMA 母）
 
 核对实物接口、限幅器方向和线缆；器件串用柔性线连接并承托，避免整个串联件的重量压在 HackRF 接头上。两只衰减器合计标称 40 dB，实际总插损还包含限幅器和线缆。
 
-线路侧先在**断开充电高压、适用的低压隔离台架**规划与核对：感应取样的目标是 CP 导线中的高频电流，需让 CP 的绝缘单根导线经过夹环，PE 留在夹环之外且保持原有保护连接。先验证这一接法对该 -S 型号及台架适用，再接入工作中的 CP 通信；不得把此说明直接用于现场带高压的枪线改造。不要把整个多芯充电线或 CP 与 PE 一起夹入当作等效测量，正反向电流的磁通可能抵消。无需为夹环取样剥开 CP 绝缘，也不把 RF 同轴芯线直接接到 CP。
+2026-11-30 用户补充：当前是**整根充电电缆连同 CP、PE 一起穿过 MICU300A-S 夹环**。整缆感应是可用的非接触监听思路，不能直接判为接错；夹环主要响应孔内各导体的净高频电流，理想的 CP–PE 差模往返电流会相互抵消，实际仍可能有共模或孔外回流对应的可耦合分量。它不等同于单 CP 电流取样，也不直接测量 CP–PE 差分电压。此前“必须只穿 CP”的通用要求已修正，原理、官方示例与 -S 型号边界见 [整缆取样笔记](reading/WHOLE_CABLE_COUPLING.md)。
+
+先保持完整电缆及现有保护链，核对夹环闭合、安装位置、BNC 连接与 RF 端口方向。未来如需单 CP 对照实验，应在适用的断电隔离台架使用专用接入硬件，并保持 PE 原有保护连接。
 
 随件说明书的安装对象是中压电缆；它不单独证明 CP–PE 接法、隔离条件及输出量程。HackRF 官方最大 RF 输入为 **−5 dBm**；现有串联顺序仍需依据耦合器输出和瞬态验证，不能只凭标称 40 dB 就判断已满足输入限制。软件增益设低不代替该验证，限幅器也不代替隔离。详见 [测量链路](MEASUREMENT_CHAIN.md)。
 
@@ -126,7 +128,7 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 
 ## 5. 如何解释结果
 
-- 这是 HackRF 接收记录中的**表观分频带 SNR 估计**，包含接收机本底、现场干扰和耦合链影响；不是 QCA 芯片给出的逐子载波 SNR，也不是已还原的 CP–PE 发射端 SNR。有干扰时可把空闲段视作噪声加干扰参考。
+- 这是 HackRF 接收记录中的**表观分频带 SNR 估计**，包含接收机本底、现场干扰和耦合链影响。当前整缆穿环时，它只对应该安装位置与接收链中的所选频带，不能自动代表调制解调器输入端的 CP–PE SNR，也不是 QCA 芯片的逐子载波 SNR。有干扰时可把空闲段视作噪声加干扰参考。
 - 限幅器导通、ADC／模拟前端过载，或信号段和空闲段间增益变化，会使该方法失效；本工具不自动验证这些条件。
 - 台架从未通信切换到通信时，如果电源噪声也同时变化，功率差不能全部归因于 PLC。优先使用同一次记录内、工作状态相同的邻近空闲段。
 - 使用两只衰减器是候选起步配置；40 dB 也会降低接收机前的信号，使接收机本底对结果更显著。是否调整需同时考虑输入保护与灵敏度。
@@ -139,5 +141,5 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 - [VLM-33W-2W-S+ 厂家数据表与端口方向](https://www.minicircuits.com/pdfs/VLM-33W-2W-S%2B.pdf)
 - [SciPy Welch PSD 的 density 归一化](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html)
 - [MathWorks SNR 的功率比定义](https://www.mathworks.com/help/signal/ref/snr.html)
-- [Fluke 电流钳的单导线取样与正反向电流抵消原理](https://www.fluke.com/en/learn/blog/clamps/using-accessory-current-clamps-with-fluke-dmms)
+- [整缆取样原理、Vector 官方监听示例及 Fluke／Tekbox 原理来源](reading/WHOLE_CABLE_COUPLING.md)
 - [用户随件说明书照片阅读](reading/MICU300A_S_MANUAL.md)

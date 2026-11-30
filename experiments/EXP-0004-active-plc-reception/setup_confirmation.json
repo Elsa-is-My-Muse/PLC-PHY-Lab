@@ -1,0 +1,30 @@
+{
+  "schema": "plc-phy-lab.setup-confirmation.v1",
+  "recorded_on": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "source": "user_report",
+  "reported_after_capture": true,
+  "user_statement": "整根充电电缆／CP 和 PE 一起穿",
+  "coupler_model": "MICU300A-S",
+  "coupler_variant": "-S",
+  "excluded_variant": "-S/LF",
+  "sampling_configuration": "whole_charging_cable_through_clamp",
+  "confirmed_enclosed_conductors": [
+    "CP",
+    "PE"
+  ],
+  "other_enclosed_conductors_and_shield": "not_individually_verified",
+  "clamp_closure_and_position": "not_independently_verified",
+  "applies_to": "user_reported_current_setup",
+  "prior_capture_applicability": "retrospective_context_only_not_time_synchronized_or_independently_verified",
+  "original_capture_metadata_modified": false,
+  "new_capture_performed": false,
+  "interpretation": {
+    "ideal_magnetic_model": "net_enclosed_high_frequency_current",
+    "whole_cable_listening": "commercially_documented_with_other_variant_not_a_performance_validation_of_this_unit",
+    "plc_identity_confirmed": false,
+    "cause_of_inconclusive_reception": "not_determined",
+    "plc_snr_db": null
+  },
+  "reading_note": "../../docs/reading/WHOLE_CABLE_COUPLING.md"
+}
