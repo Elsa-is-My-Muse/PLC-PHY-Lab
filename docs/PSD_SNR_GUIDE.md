@@ -134,10 +134,41 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 - 使用两只衰减器是候选起步配置；40 dB 也会降低接收机前的信号，使接收机本底对结果更显著。是否调整需同时考虑输入保护与灵敏度。
 - 整段文件的 PSD 会混合空闲和突发，不能当作仅发射时的 PSD。工具的 SNR 针对手选区间重新计算 PSD。
 
+## 6. 是否被衰减器或限幅器压低了信号
+
+2026-11-30 用户提出这一排查问题。**当前假设是标称 40 dB 衰减可能不利于整缆弱信号接收，尚未证实它导致本次未识别 PLC；没有证据判定器件损坏。** 接法仍为 MICU300A-S 整缆穿环，不能将 -S/LF 的频响、耦合损耗或输出电平填入预算。
+
+| 器件／配置 | 已核对的资料 | 当前解释 |
+| --- | --- | --- |
+| VAT-30A+ 串 VAT-10A+ | 分别标称 30 dB、10 dB，频段 DC–6000 MHz，50 Ω | 合计标称 40 dB：匹配条件下信号功率约降为 1/10000；实际插损待测 |
+| VLM-33W-2W-S+ | 频段 0.2–3000 MHz；输入小于 +4 dBm 的线性区插损典型 0.2 dB、最大 0.7 dB；典型数据在 10 MHz 为 0.01 dB | 正常、正确连接并处于线性区时，其弱信号损耗远小于 40 dB；不能仅凭型号认为它阻断了 PLC |
+| 限幅器端口／实物状态 | 厂家建议 SMA 母 INPUT、SMA 公 OUTPUT；反接需咨询厂家 | 实物方向、接头接触及器件完好仍需核对，现有 IQ 不能排除故障 |
+
+例如，**假设**耦合器输出的某目标信号为 −50 dBm，经过理想 40 dB 衰减后到接收口约为 −90 dBm，尚未计线缆与限幅器插损。这只是电平计算示例，不是对当前耦合器输出或 HackRF 检测门限的测量。
+
+衰减会同时降低上游信号和噪声，但接收机自身的噪声不会随外接衰减同比降低，还需考虑无源器件热噪声。因此前置衰减可能恶化接收链灵敏度；不能把 40 dB 固定解释为现场 SNR 必定减少 40 dB。若已经被接收机噪声淹没，后续增加内部增益也不能恢复原有 SNR。Mini-Circuits 的 AN70-001 说明了前置衰减与接收机噪声系数的关系。
+
+### 把正常插损、接线故障和现场耦合分别验证
+
+1. 有合适的已知电平 RF 源时，先将待测 RF 器件从充电线路耦合器断开，在 50 Ω 台架测量。可从已核对的 8 MHz、−50 dBm 连续单音起步，HackRF 以 10 MHz 为中心避开 DC 伪迹；这是一项拟议测试，没有使用 HackRF 发射。
+2. 以同一线缆接收该低电平源为基线，先选择基线不过载的接收增益，再固定采样率、带宽、增益和分析频带。逐项插入限幅器、30 dB、10 dB、两只衰减器，使用线性功率积分比较同一单音；弱到不可分辨时只记录“未分辨”，不硬算插损。
+3. 正常限幅器在线性区应只产生很小损耗；30／10 dB 器件应分别接近各自标称值。偏差明显时检查普通 SMA 中心触点、端口方向、接触和器件状态；单一频点不能代替全频带检验。
+4. 回到现场之前，确认计划接法在实际启动／通信条件下的峰值和瞬态满足 HackRF 输入限制并留有余量。若可支持减少衰减，第一次仅移除 VAT-10A+，保留限幅器和 VAT-30A+，以固定设置比较 40／30／40 dB；记录夹环位置和通信事件。现有输出未知，暂不将“仅留 10 dB”或“仅留限幅器”列为可直接执行的接法。
+
+减少 10 dB 衰减时，输入目标功率在理想线性条件下增加约 10 dB；现场总噪声底和目标 SNR 不一定同步增加 10 dB。应比较可确认的目标突发与代表性空闲段，并记录是否存在过载。不能把两个不同时间的任意峰值变化直接当成衰减测量或 PLC 身份证明。
+
+**保护边界：** 该限幅器限幅区输出为典型 +13 dBm，最大值栏未给保证值；HackRF 官方最大 RF 输入为 −5 dBm。仅留限幅器不能据此保证输入保护。例如按典型值计算，+13 dBm 减 10 dB 仍为 +3 dBm，超过 −5 dBm；按典型值或平均功率也无法保证瞬态条件。
+
+本次只补充资料、假设与对照步骤，没有改变 RF 接线或新增采集。EXP-0004 保持 `inconclusive`，PLC SNR 保持 null。
+
 ## 方法依据
 
 - [HackRF One 规格与最大输入](https://hackrf.readthedocs.io/en/latest/hackrf_one.html)
 - [HackRF 增益设置](https://hackrf.readthedocs.io/en/latest/setting_gain.html)
+- [VAT-30A+ 厂家型号页](https://www.minicircuits.com/WebStore/dashboard.html?model=VAT-30A%2B)
+- [VAT-10A+ 厂家数据表](https://www.minicircuits.com/pdfs/VAT-10A%2B.pdf)
+- [VLM-33W-2W-S+ 典型性能数据](https://www.minicircuits.com/pages/s-params/VLM-33W-2W%2B_VIEW.pdf)
+- [Mini-Circuits AN70-001：衰减与接收机噪声系数](https://www.minicircuits.com/appdoc/AN70-001.html)
 - [VLM-33W-2W-S+ 厂家数据表与端口方向](https://www.minicircuits.com/pdfs/VLM-33W-2W-S%2B.pdf)
 - [SciPy Welch PSD 的 density 归一化](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html)
 - [MathWorks SNR 的功率比定义](https://www.mathworks.com/help/signal/ref/snr.html)
