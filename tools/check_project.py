@@ -14,7 +14,7 @@ STATUSES = {"reported_prior_session", "planned", "in_progress", "completed", "in
 
 def main() -> int:
     errors = []
-    documents = [path for path in ROOT.rglob("*.md") if not any(part in {".git", ".venv", "build", "__pycache__"} for part in path.parts)]
+    documents = [path for path in ROOT.rglob("*.md") if not any(part in {".git", ".venv", ".cache", "build", "__pycache__"} for part in path.parts)]
     for path in documents:
         text = path.read_text(encoding="utf-8")
         if "\ufffd" in text:

@@ -1,0 +1,15 @@
+{
+  "schema": "plc-phy-lab.phy-replay-verification.v1",
+  "status": "passed",
+  "independently_checked_headers": 4,
+  "single_bit_corruptions_rejected": 512,
+  "local_input_hashes_rechecked": 3,
+  "negative_noise_controls_rejected": 3,
+  "filtered_reference_ethernet_bytes_match": true,
+  "reference_slac_message_type": "0x607d",
+  "local_slac_decoded_from_rf": false,
+  "local_v2gtp_decoded_from_rf": false,
+  "summary_sha256": "4aacc4482e60eae1925dbf92f993c359180bd99bf665d9b7475d06321a0c284d",
+  "replay_script_sha256": "03e5bd3a7723377f8300bfe6ec2b7cd3cf6d924d6faf87b4618b4a04040c862b",
+  "verification_script_sha256": "61fa8ee79dfd9b790be1fcd39a7f197f9f3bb3aafdaa58230013a5a425b1c2a9"
+}

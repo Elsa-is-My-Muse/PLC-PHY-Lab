@@ -1,0 +1,76 @@
+{
+  "accessed_date": "2026-11-30",
+  "retrieval": "Git clone and direct HTTPS; web search tool returned no content.",
+  "sources": [
+    {
+      "name": "gr-plc-readme",
+      "url": "https://raw.githubusercontent.com/roeebar/gr-plc/master/README.md",
+      "final_url": "https://raw.githubusercontent.com/roeebar/gr-plc/master/README.md",
+      "bytes": 2100,
+      "sha256": "5a9a7c2a1a950b7b89bf0febc0b7ed0f1bba3a3026eb34791bc820c4e255e372"
+    },
+    {
+      "name": "oxford-project",
+      "url": "https://www.cs.ox.ac.uk/teaching/studentprojects/750.html",
+      "final_url": "https://www.cs.ox.ac.uk/teaching/studentprojects/750.html",
+      "bytes": 25040,
+      "sha256": "b7f73e1bfccda6f13bbd9fc70d69fcf83bc6e035ca73cfe13b22fd7a5bb1d7ad"
+    },
+    {
+      "name": "wireshark-tls",
+      "url": "https://wiki.wireshark.org/TLS",
+      "final_url": "https://wiki.wireshark.org/TLS",
+      "bytes": 26608,
+      "sha256": "a2f7d175c339012cb0ecda59b48bfe9d93622a360dce3cddf75c400c3975a3fb"
+    },
+    {
+      "name": "usenix-paper",
+      "url": "https://www.usenix.org/system/files/sec19-baker.pdf",
+      "final_url": "https://files.usenix.org/s3fs-public/cdn/sec19-baker.pdf",
+      "bytes": 3088067,
+      "sha256": "8d1c1fdd5594e0a2a24d60301425503377324e1417a16cc6c35122ef6ac9715e"
+    },
+    {
+      "name": "hackrf-spec.rst",
+      "url": "https://raw.githubusercontent.com/greatscottgadgets/hackrf/main/docs/source/hackrf_one.rst",
+      "bytes": 4124,
+      "sha256": "5e91e332535f50752cccec06bdad7fe30513dce833df4c7915b31e5700359d70"
+    },
+    {
+      "name": "wireshark-homeplug.c",
+      "url": "https://raw.githubusercontent.com/wireshark/wireshark/master/epan/dissectors/packet-homeplug-av.c",
+      "bytes": 368784,
+      "sha256": "ba4864fd5d8b74ea3a396b31bb763999ab0f0eb94a870dca0b26f5fa4c0835e4"
+    },
+    {
+      "name": "README.md",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/blob/bb808003ed110eb63ddc5a9695dd117604ff811f/README.md",
+      "bytes": 6288,
+      "sha256": "213a5ac4a9c91d33e986ed85eb90e8ddfabc13a35806e0b067a3fd911301b988"
+    },
+    {
+      "name": "gnuradio/README.md",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/blob/bb808003ed110eb63ddc5a9695dd117604ff811f/gnuradio/README.md",
+      "bytes": 3490,
+      "sha256": "4533a9239d01b2bd085fa9ba0b50eb3c589515a5c37f70f90d67de329fe7d1cc"
+    },
+    {
+      "name": "hpgprx/HPAVrxphy.py",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/blob/bb808003ed110eb63ddc5a9695dd117604ff811f/hpgprx/HPAVrxphy.py",
+      "bytes": 46368,
+      "sha256": "58a294b33ac5b3901f9f86f6b13ef73a63008770b2f0d733840f6dcbb17e0515"
+    },
+    {
+      "name": "hpgprx/HPAVrxmac.py",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/blob/bb808003ed110eb63ddc5a9695dd117604ff811f/hpgprx/HPAVrxmac.py",
+      "bytes": 10147,
+      "sha256": "ba20659ed7177c0e6ac748f9a14634512fc3ebf527e2806c0b656b02f04baaba"
+    },
+    {
+      "name": "hpgprx/PPDU.py",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/blob/bb808003ed110eb63ddc5a9695dd117604ff811f/hpgprx/PPDU.py",
+      "bytes": 42816,
+      "sha256": "eeec73775d91d0f7775a8d0756364159168b654525275dc827f134abfd4836c3"
+    }
+  ]
+}

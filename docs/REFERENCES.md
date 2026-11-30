@@ -7,6 +7,7 @@
 | [uhi22/foccci](https://github.com/uhi22/foccci) | `pcb/qca7000.kicad_sch`、`pdf/foccci_schematic_v5.2p7.pdf`、版本历史 | 高频信号如何耦合到 CP–PE？保护件的寄生参数放在哪里？ |
 | [Millisman/QCA7000](https://github.com/Millisman/QCA7000) | 原始 KiCad 设计、README 的验证状态 | 哪些设计已实测？与后续 foccci 有何变化？ |
 | [GNU Radio OFDM 示例](https://github.com/gnuradio/gnuradio/blob/v3.10.12.0/gr-digital/examples/ofdm/ofdm_loopback.grc) | 发射、信道模型、接收 | 频偏、多径和噪声分别影响哪一步？ |
+| [rbaker/hpgp-emis-rx](https://gitlab.com/rbaker/hpgp-emis-rx) | 真实 HomePlug Green PHY 软件接收器；[阅读与复现](reading/HPGP_SDR_RECEIVER.md) | 如何从波形得到有效 PHY／MAC？为什么头 CRC 通过而载荷仍失败？ |
 | [roeebar/gr-plc](https://github.com/roeebar/gr-plc) | `lib/phy_rx_impl.cc`、`lib/lightplc/phy_service.cc` | 前导相关、同步、信道估计如何实现？与标准互通还差什么？ |
 | [greatscottgadgets/hackrf](https://github.com/greatscottgadgets/hackrf) | `hardware/`、`firmware/`、`host/libhackrf/` | 软件设置怎样作用于接收链？动态范围受什么限制？ |
 | [scikit-rf](https://github.com/scikit-rf/scikit-rf) | Network、S 参数、级联、去嵌入教程 | 测量参考面和端接改变后，解释是否仍成立？ |
@@ -18,6 +19,8 @@
 | [ssloxford/current-affairs](https://github.com/ssloxford/current-affairs) | `code/interface/slac_hw.py`、`code/pcap_wrapper.py`、作者 PLC 子模块；[阅读笔记](reading/CURRENT_AFFAIRS.md) | 真正的 SLAC 结果从哪里取得？AAG、PCAP 与 IQ 如何建立证据关联？ |
 
 `gr-plc` 作者说明其实现不与标准 HomePlug 互通，且安装示例基于较老环境；将其作为算法教材，不能标记为现成 Green PHY 解码器。`open-plc-utils` 是管理／查询工具和相关协议实现，不是芯片内部 PHY／AFE 源码。
+
+2026-11-30 补充：已实际复现 `hpgp-emis-rx` 作者 SLAC 波形；自己的 HackRF IQ 已有通过校验的帧控制头，详见 [EXP-0009](../experiments/EXP-0009-rf-phy-decoder-replay/README.md)。此前关于 `gr-plc` 不能互通的说明只适用于该项目，不表示不存在开源 Green PHY 接收器。
 
 ## 硬件资料
 

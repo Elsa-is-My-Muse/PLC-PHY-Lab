@@ -72,6 +72,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0008-hackrf-psd-snr-recheck/README.md"
+    },
+    {
+      "id": "EXP-0009",
+      "slug": "rf-phy-decoder-replay",
+      "title": "射频波形接收器复现与现场帧控制解码",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0009-rf-phy-decoder-replay/README.md"
     }
   ]
 }

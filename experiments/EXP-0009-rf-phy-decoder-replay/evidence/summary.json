@@ -1,0 +1,219 @@
+{
+  "python": "3.12.9",
+  "numpy": "2.2.3",
+  "scipy": "1.15.2",
+  "reference_sequential": [
+    {
+      "input": "HPAV-Beacon-Devon2018_0_0.000000.dat",
+      "completed": true,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    },
+    {
+      "input": "HPGP-EVCharge-SLAC-Marden2019_736_0.42945175.dat",
+      "completed": true,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true
+    }
+  ],
+  "probes": [
+    {
+      "id": "reference-cold",
+      "source_kind": "upstream_published_waveform",
+      "input_sha256": "2f8873ac2e13dd10f75147619ee9060f9d4725057f7f658c0a1335dd7f6f60bc",
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "frame_control_crc24_ok": false,
+      "independent_crc24_ok": false,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "b9ecb4f989cf7bc2ed03a38d7d4f707c76ee13dd912349ecc8681fce2a09a86a"
+    },
+    {
+      "id": "reference-20MSps",
+      "source_kind": "filtered_resampled_published_waveform",
+      "input_sha256": "2f8873ac2e13dd10f75147619ee9060f9d4725057f7f658c0a1335dd7f6f60bc",
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "center_frequency_hz": 15000000,
+      "sample_rate_hz": 20000000,
+      "nominal_fir_bandwidth_hz": 18000000,
+      "filter": "257-tap Hamming FIR; resample_poly defaults; no ADC, noise or clock error model",
+      "frame_control_crc24_ok": true,
+      "independent_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "accepted_phy_payload": true,
+      "mac_exported": true,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "5a01a5457c167f7db5092faef9468bbf1ae83906422b4ed273bf9f80ede421e8",
+      "delimiter_type": 1,
+      "symbol_count": 6,
+      "robo_mode": 2
+    },
+    {
+      "id": "reference-10MSps",
+      "source_kind": "filtered_resampled_published_waveform",
+      "input_sha256": "2f8873ac2e13dd10f75147619ee9060f9d4725057f7f658c0a1335dd7f6f60bc",
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "center_frequency_hz": 20000000,
+      "sample_rate_hz": 10000000,
+      "nominal_fir_bandwidth_hz": 8000000,
+      "filter": "257-tap Hamming FIR; resample_poly defaults; no ADC, noise or clock error model",
+      "frame_control_crc24_ok": false,
+      "independent_crc24_ok": false,
+      "payload_crc32_ok": true,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "714e916b7331f2210bd2493acccc9a10977451e7df41f11db8cbeddf0a9be57e"
+    },
+    {
+      "id": "local-20MHz",
+      "source_kind": "local_hackrf_iq",
+      "input_basename": "homeplug_20MHz_10MSps_att30_if32_vga32_20261130_160941_858253.cs8",
+      "input_sha256": "b5c8730a703f80d0d5740bcc04cf229c2a6d71765ecd031b3eb2e7582e4a0ef0",
+      "input_interval_samples": [
+        5606008,
+        5620008
+      ],
+      "sample_rate_hz": 10000000,
+      "center_frequency_hz": 20000000,
+      "nominal_analog_bandwidth_hz": 8000000,
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "selection": "EXP-0008 strongest energy candidate, 0.4 ms before to 1 ms after",
+      "frame_control_crc24_ok": true,
+      "independent_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "7ad515036cf55f2506739780b815587de694651966933e100b2927d110154b13",
+      "delimiter_type": 0,
+      "symbol_count": 6,
+      "robo_mode": 2
+    },
+    {
+      "id": "local-14MHz",
+      "source_kind": "local_hackrf_iq",
+      "input_basename": "homeplug_14MHz_10MSps_att30_if32_vga32_20261130_160946_021338.cs8",
+      "input_sha256": "4cad78f0ec3482aeda453ffd7d42e2577382d8b889ac65e263d538726bfbbaa0",
+      "input_interval_samples": [
+        7745656,
+        7759656
+      ],
+      "sample_rate_hz": 10000000,
+      "center_frequency_hz": 14000000,
+      "nominal_analog_bandwidth_hz": 8000000,
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "selection": "EXP-0008 strongest energy candidate, 0.4 ms before to 1 ms after",
+      "frame_control_crc24_ok": true,
+      "independent_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "70280aef1f233a48a023db493bd98c485ea0bb23dcb94d718e145db9da2dcc20",
+      "delimiter_type": 1,
+      "symbol_count": 10,
+      "robo_mode": 1
+    },
+    {
+      "id": "local-26MHz",
+      "source_kind": "local_hackrf_iq",
+      "input_basename": "homeplug_26MHz_10MSps_att30_if32_vga32_20261130_160948_104407.cs8",
+      "input_sha256": "bbd8f1d1e44181ee2e9b816f3b2f13d8bd26b871280af77bf0324df9a48de204",
+      "input_interval_samples": [
+        17753720,
+        17767720
+      ],
+      "sample_rate_hz": 10000000,
+      "center_frequency_hz": 26000000,
+      "nominal_analog_bandwidth_hz": 8000000,
+      "receiver_state": "fresh_RXEnv_per_probe",
+      "selection": "EXP-0008 strongest energy candidate, 0.4 ms before to 1 ms after",
+      "frame_control_crc24_ok": true,
+      "independent_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": null,
+      "frame_control_nonconstant": true,
+      "frame_control_bits_sha256": "db0c6be21f707cc1b897e96ef9c9e074cba85b95df7366112eaecc5b585e22c0",
+      "delimiter_type": 1,
+      "symbol_count": 10,
+      "robo_mode": 1
+    },
+    {
+      "id": "negative-noise-0",
+      "source_kind": "synthetic_noise",
+      "seed": 20261130,
+      "sequence_index": 0,
+      "frame_control_crc24_ok": false,
+      "independent_crc24_ok": false,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": "ValueError"
+    },
+    {
+      "id": "negative-noise-1",
+      "source_kind": "synthetic_noise",
+      "seed": 20261130,
+      "sequence_index": 1,
+      "frame_control_crc24_ok": false,
+      "independent_crc24_ok": false,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": "ValueError"
+    },
+    {
+      "id": "negative-noise-2",
+      "source_kind": "synthetic_noise",
+      "seed": 20261130,
+      "sequence_index": 2,
+      "frame_control_crc24_ok": false,
+      "independent_crc24_ok": false,
+      "payload_crc32_ok": false,
+      "accepted_phy_payload": false,
+      "mac_exported": false,
+      "error_class": "ValueError"
+    }
+  ],
+  "filtered_20MSps_packet_identical_to_sequential_reference": true,
+  "schema": "plc-phy-lab.phy-receiver-replay.v1",
+  "upstream_commit": "bb808003ed110eb63ddc5a9695dd117604ff811f",
+  "upstream": "https://gitlab.com/rbaker/hpgp-emis-rx",
+  "script_sha256": "03e5bd3a7723377f8300bfe6ec2b7cd3cf6d924d6faf87b4618b4a04040c862b",
+  "reference_inputs": [
+    {
+      "file": "HPAV-Beacon-Devon2018_0_0.000000.dat",
+      "bytes": 327296,
+      "sha256": "f4ea210d453e61404570b55cc42dd66e3c20971f1fc11c1de2839818affab458"
+    },
+    {
+      "file": "HPGP-EVCharge-SLAC-Marden2019_736_0.42945175.dat",
+      "bytes": 354408,
+      "sha256": "2f8873ac2e13dd10f75147619ee9060f9d4725057f7f658c0a1335dd7f6f60bc"
+    }
+  ],
+  "local_rf_probes_performed": true,
+  "new_hardware_capture": false,
+  "generated_pcap_timestamps": "decoder processing time; not RF arrival time",
+  "local_ethernet_frame_exported": false,
+  "local_slac_decoded_from_rf": false,
+  "local_v2gtp_decoded_from_rf": false,
+  "reference_tshark_packets": [
+    {
+      "frame.number": "1",
+      "frame.len": "122",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x607d"
+    }
+  ]
+}
