@@ -12,7 +12,7 @@
 | [HackRF 官方规格源码](https://github.com/greatscottgadgets/hackrf/blob/main/docs/source/hackrf_one.rst) | HackRF One 的采样率／8 位采样边界；具体资料以官方版本为准 |
 | [Wireshark TLS 文档](https://wiki.wireshark.org/TLS) | TLS 明文需要相应会话材料；PLC 密钥不等同于 TLS 密钥 |
 
-本机复现与精简证据见 [EXP-0009](../../experiments/EXP-0009-rf-phy-decoder-replay/README.md)：作者波形已解出一条 SLAC；现有 HackRF IQ 已解出三个通过 CRC-24 的帧控制头，现场载荷均未通过。
+初始复现见 [EXP-0009](../../experiments/EXP-0009-rf-phy-decoder-replay/README.md)：作者波形 SLAC 成功，三段现场仅头 CRC 通过。后续 [EXP-0010](../../experiments/EXP-0010-slac-continuous-capture/README.md) 修复 Windows stdout 字节展开并调整频偏估计，已从现场 10 MS/s IQ 恢复 3 类 SLAC，独立负载 CRC 与 TShark 通过。
 
 ```mermaid
 flowchart TD
@@ -32,4 +32,4 @@ flowchart TD
 
 HackRF 20 MS/s 无法同时保留约 2–30 MHz 的全部频谱。**这不等于任何 HomePlug 帧都不可能解码。** ROBO 冗余可在满足信号与解码条件时帮助部分频带恢复；本机有一条人工缩窄到 20 MS/s 的作者 SLAC 样本成功证据。这不是现场 HackRF 成功，也不是所有 ROBO 模式都有效的证明。
 
-上游要求的 75 MS/s 是进入算法时的采样表示；从 20 MS/s 升采样不能创造丢失的频带。不同时间的扫频数据不能拼成一条真实宽带帧。下一步应以现场完整帧的 CRC 与协议字段验证推进，而不是只看瀑布图、重复周期或随意解出的字节。
+上游要求的 75 MS/s 是进入算法时的采样表示；从 20 MS/s 升采样不能创造丢失的频带。不同时间的扫频数据不能拼成一条真实宽带帧。现场部分 SLAC 已达到完整 PHY CRC 与协议字段验证；下一步恢复匹配确认、密钥分发并完成数据重组。

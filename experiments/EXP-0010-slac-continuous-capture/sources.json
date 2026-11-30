@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-11-30",
+  "references": [
+    {
+      "name": "HPGP receiver PHY and MAC, pinned",
+      "url": "https://gitlab.com/rbaker/hpgp-emis-rx/-/tree/bb808003ed110eb63ddc5a9695dd117604ff811f/hpgprx"
+    },
+    {
+      "name": "HackRF transfer native-file and stdout handling",
+      "url": "https://raw.githubusercontent.com/greatscottgadgets/hackrf/master/host/hackrf-tools/src/hackrf_transfer.c",
+      "download_sha256": "0cff8b5e037ec6f95e4b307719271650dfed76bcc3c242be51ed5b82b058d642"
+    },
+    {
+      "name": "Wireshark TLS decryption",
+      "url": "https://wiki.wireshark.org/TLS"
+    }
+  ]
+}

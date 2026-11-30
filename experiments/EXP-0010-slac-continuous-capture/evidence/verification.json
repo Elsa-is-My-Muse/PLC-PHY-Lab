@@ -1,0 +1,133 @@
+{
+  "schema": "plc-phy-lab.local-slac-verification.v1",
+  "source": "local_recovered_HackRF_IQ",
+  "status": "passed",
+  "input_source": "waveforms; no old PCAP input",
+  "verified_candidate_windows": 5,
+  "distinct_ethernet_contents": 4,
+  "types": [
+    "0x6064",
+    "0x6076",
+    "0x607c"
+  ],
+  "frames": [
+    {
+      "candidate": "event-00000",
+      "source_file": "segment-000011.cs8",
+      "input_interval_samples": [
+        49664060,
+        49688560
+      ],
+      "source_sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "2612307b4dde70286e556d65aa457371795acaff2f9b062b062466c96ae1ecc2",
+      "ethernet_bytes": 60,
+      "management_type": "0x6064"
+    },
+    {
+      "candidate": "event-00008",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1058876,
+        1083376
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "b2ab70b3b0de8254f4e63412f499f4b8661059ca142304ab775439f5cf938636",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00009",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1064508,
+        1089008
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "b2ab70b3b0de8254f4e63412f499f4b8661059ca142304ab775439f5cf938636",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00014",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        1921596,
+        1946096
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "c42e037d0a005edb049de0d4e7099a62cc8cfdd519740dd248e138b9bf1b436c",
+      "ethernet_bytes": 72,
+      "management_type": "0x6076"
+    },
+    {
+      "candidate": "event-00016",
+      "source_file": "segment-000012.cs8",
+      "input_interval_samples": [
+        2090556,
+        2115056
+      ],
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "payload_single_bit_mutations_rejected": 4160,
+      "ethernet_sha256": "4e621ea42e545b716c4dedcb3f30de43a9f73c5d4b9db81c8d785f2a8594ec27",
+      "ethernet_bytes": 85,
+      "management_type": "0x607c"
+    }
+  ],
+  "tshark": [
+    {
+      "frame.number": "1",
+      "frame.len": "60",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6064",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "2",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "3",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "4",
+      "frame.len": "72",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x6076",
+      "_ws.malformed": ""
+    },
+    {
+      "frame.number": "5",
+      "frame.len": "85",
+      "eth.type": "0x88e1",
+      "homeplug_av.mmhdr.mmtype": "0x607c",
+      "_ws.malformed": ""
+    }
+  ],
+  "pcap_timestamps": "zero; precise RF times unavailable",
+  "stream_continuity_verified": false,
+  "v2gtp_decoded": false,
+  "nmk_obtained": false,
+  "nek_obtained": false,
+  "decoder_script_sha256": "7279717f691883f46180f108a0eeb0fd9d6198aa0afe72fff93af8fa89f5ca37"
+}

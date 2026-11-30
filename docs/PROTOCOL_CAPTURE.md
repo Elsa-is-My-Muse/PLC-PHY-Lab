@@ -2,7 +2,7 @@
 
 核查日期：2026-11-30。此页区分已完成的射频分析、本机解析软件能力与尚未取得的实际报文。当前设备为 HackRF One、MICU300A-S（明确为 -S）、VLM-33W-2W-S+ 和 VAT-30A+；VAT-10A+ 已移除。整根充电电缆含 CP、PE 一起穿环。
 
-最新 RF 进展见 [EXP-0009](../experiments/EXP-0009-rf-phy-decoder-replay/README.md)：从作者采样波形解出一条 SLAC，现场三段 HackRF IQ 解出通过 CRC 的物理层头，现场载荷仍失败。以下旧实验与既有 PCAP 的来源分别保留。
+最新 RF 进展见 [EXP-0010](../experiments/EXP-0010-slac-continuous-capture/README.md)：从本机 HackRF IQ 解出 CM_SLAC_PARM.REQ、CM_MNBC_SOUND.IND、CM_SLAC_MATCH.REQ，独立 PHY CRC 与 TShark 验证通过；尚未获得有效 NMK／NEK 或现场 V2GTP 明文。以下旧实验与既有 PCAP 的来源分别保留。
 
 ## 当前能得到什么
 
@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | PSD | 对已有 IQ 做 Welch 分频带功率谱密度分析 | 绝对 dBm/Hz 需要完整接收链标定；当前全频段扫频 GUI 显示相对 FFT-bin dB，并非 PSD 密度 |
 | SNR | 一个 16–24 MHz 突发的条件性信号／背景比约 8.3 dB | 需要确认信号身份、背景代表性和接收线性；尚无 PLC 芯片 SNR 或全频段 SNR |
-| SLAC | EXP-0009 作者波形已完整解出匹配确认帧；现场 IQ 仅头 CRC 通过 | 需要现场完整 PHY／MAC 校验与管理帧类型，尚未现场解出 SLAC |
+| SLAC | EXP-0010 已从现场 IQ 解出参数请求、Sound 和匹配请求 | 4 份不同 Ethernet 内容通过 CRC／TShark 复核；匹配确认及整套流程仍未完整解出 |
 | V2GTP | 已确认本机 Wireshark 存在 V2GTP 与 V2G 消息解析器 | 需要协议侧会话数据；TLS 会话还需对应解密材料或端点明文，EXI 内容需匹配解析支持 |
 
 ## 已有 PSD 和条件性 SNR 的范围
@@ -28,7 +28,7 @@ ratio_dB = 10 log10(P_signal_estimate / P_background)
 
 ![已有突发的 PSD 与功率比较](../experiments/EXP-0006-preamble-and-burst-power/evidence/burst_psd_and_power.png)
 
-[全频段窗口](../sdr/live/README.md) 是分时扫频和峰值瀑布图，不保留同一报文的完整全带宽 IQ。HackRF One 官方采样率范围为 2–20 MS/s；一台设备不能同时连续采集整个 2–30 MHz 的 28 MHz 跨度。现已接入离线研究接收器并复现作者 SLAC 波形；自己的 IQ 只解出了有效头，未得到有效载荷。20 MS/s 的带宽限制不排除部分频带下借助冗余恢复帧，但分时扫频无法补回同一帧的缺失频带。
+[全频段窗口](../sdr/live/README.md) 是分时扫频和峰值瀑布图，不保留同一报文的完整全带宽 IQ。HackRF One 官方采样率范围为 2–20 MS/s；一台设备不能同时连续采集整个 2–30 MHz 的 28 MHz 跨度。现已接入离线研究接收器并复现作者 SLAC 波形；自己的 IQ 现已解出部分通过 CRC 的 SLAC 载荷。20 MS/s 的带宽限制不排除部分频带下借助冗余恢复帧，但分时扫频无法补回同一帧的缺失频带。
 
 ## 本机解析软件核查
 
@@ -66,7 +66,7 @@ ratio_dB = 10 log10(P_signal_estimate / P_background)
 
 V2GTP 的包头与上层充电消息应分开验证：得到协议版本、负载类型、长度之后，充电请求／响应内容还涉及 EXI 解码。若 TCP 会话使用 TLS，外部 PCAP 中的应用数据需要相应会话密钥才能解密，或在自己的端点导出解密后的内容；单有 PCAP 不保证能读出消息字段。
 
-本次没有取得协议侧 PCAP，没有运行 SLAC 主动会话或 RF 发射。下一步只需确认参与通信的 PLC 模块到控制器之间是以太网、SPI 还是已有报文导出接口，再选择具体采集方法。原始 IQ 和 PCAP 按项目约定仅保存在本地。
+本页早期核查没有取得协议侧 PCAP，没有运行 SLAC 主动会话或 RF 发射。后续 EXP-0010 已从 RF 波形新生成 SLAC PCAP；若需要与端点对照，再确认参与通信的 PLC 模块到控制器之间是以太网、SPI 还是已有报文导出接口。原始 IQ 和 PCAP 按项目约定仅保存在本地。
 
 ## 一手资料
 

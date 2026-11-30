@@ -81,6 +81,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0009-rf-phy-decoder-replay/README.md"
+    },
+    {
+      "id": "EXP-0010",
+      "slug": "slac-continuous-capture",
+      "title": "连续射频采集、Windows IQ 格式修复与现场 SLAC 解码",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0010-slac-continuous-capture/README.md"
     }
   ]
 }

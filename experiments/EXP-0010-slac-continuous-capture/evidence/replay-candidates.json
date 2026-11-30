@@ -1,0 +1,95 @@
+{
+  "selection": "All previously selected valid unencrypted SOF windows; overlaps allowed",
+  "candidates": [
+    {
+      "file": "segment-000011.cs8",
+      "sample": 49666560,
+      "correlation": 4.927888870239258
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 286208,
+      "correlation": 5.159823417663574
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 291328,
+      "correlation": 4.753053188323975
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 541696,
+      "correlation": 4.839944362640381
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 568832,
+      "correlation": 4.703384876251221
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 801792,
+      "correlation": 4.88088846206665
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 807424,
+      "correlation": 5.182040214538574
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 833536,
+      "correlation": 2.4207282066345215
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1061376,
+      "correlation": 5.008723735809326
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1067008,
+      "correlation": 4.830406188964844
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1327104,
+      "correlation": 4.576828956604004
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1586176,
+      "correlation": 4.614051342010498
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1657344,
+      "correlation": 5.053739547729492
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1662464,
+      "correlation": 4.835058689117432
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 1924096,
+      "correlation": 4.810399055480957
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2087936,
+      "correlation": 5.142375469207764
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 2093056,
+      "correlation": 5.311852931976318
+    },
+    {
+      "file": "segment-000012.cs8",
+      "sample": 3495424,
+      "correlation": 5.377108097076416
+    }
+  ]
+}

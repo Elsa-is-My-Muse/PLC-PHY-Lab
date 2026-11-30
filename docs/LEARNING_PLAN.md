@@ -39,7 +39,7 @@ HackRF 适合先研究分频段信号与接收链。完整 Green PHY 帧的宽�
 - [x] 完成 [EXP-0006](../experiments/EXP-0006-preamble-and-burst-power/README.md)：15 个强事件的 5.12 µs 延迟相关、原始采样栅格交叉检查、相邻和合成对照。
 - [x] 为最清楚事件归档前后背景 PSD 与有条件的信号／背景比约 8.3 dB，区分 `(S+N)/N`、背景扣除、芯片 SNR 和未标定功率。
 - [ ] 在独立采集上验证相关检测，测量漏检／虚警，核对 Green PHY 专用前导结构。
-- [ ] 将一次真实 SLAC／调制解调器日志事件与 IQ 对齐；目前没有解出报文或确认发送设备。
+- [ ] 将一次真实 SLAC／调制解调器日志事件与 IQ 对齐；EXP-0010 已解出部分现场 SLAC，仍缺同步端点日志。
 
 ## 全频段观察工具
 
@@ -51,12 +51,13 @@ HackRF 适合先研究分频段信号与接收链。完整 Green PHY 帧的宽�
 - [x] [EXP-0008](../experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)：实际识别低频数字饱和，降低软件增益后重采；不同增益的数字 PSD 不直接当作输入端功率比较。
 - [x] 从新的高频分带记录计算约 8.8／10.6 dB 条件性比值；前后背景不一致时拒绝给出 SNR。
 - [ ] 确认突发身份、目标空闲背景和模拟线性；将结果与同一次会话的协议日志对齐。
-- [ ] 评估完整 Green PHY 射频解码所需的同时带宽和解调算法；目前仍未实现 SLAC／V2GTP 的 IQ 解码。
+- [ ] 评估完整 Green PHY 射频解码所需的同时带宽和解调算法；EXP-0010 已实现部分 SLAC 的现场 IQ 解码，V2GTP 仍待实现。
 
 ## 射频解码路线已取得实证
 
 - [x] [EXP-0009](../experiments/EXP-0009-rf-phy-decoder-replay/README.md)：复现 `rbaker/hpgp-emis-rx`，从作者波形得到 CRC 通过的 SLAC 匹配确认帧。
 - [x] 用三段现场 HackRF IQ 解出通过独立 CRC 复算的 HomePlug 帧控制头；载荷失败明确保留。
 - [x] 同一作者样本人工缩窄到 20 MS/s 后仍能解出相同帧；记录它不是现场成功或完整射频前端仿真。
-- [ ] 改进接收器初始频偏、包检测、缺失子载波软信息及载荷纠错，现场取得一条完整 SLAC 后再标为完成。
+- [x] [EXP-0010](../experiments/EXP-0010-slac-continuous-capture/README.md)：修复 Windows stdout 样本字节展开，用 FC 循环前缀频偏校正从现场 IQ 解出 3 类 SLAC，独立 CRC／TShark 复核。
+- [ ] 继续恢复响应方向匹配确认与 NEK 分发，排查高采样率 USB 溢出；不要把已解的请求当作整个会话已恢复。
 - [ ] 有效 MAC 与适用解密条件满足后，验证自己的会话 IPv6／TCP／V2GTP；TLS 与 EXI 条件单独核验。

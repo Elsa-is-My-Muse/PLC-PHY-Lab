@@ -40,16 +40,19 @@
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |
 | 全频段实时频谱／瀑布图 | 已实测并启动 | 分时扫频显示 2–30／2–40 MHz；不能同时捕获整频段同一帧，未解码协议 |
 | SLAC 射频接收器复现 | 作者波形已解出 CM_SLAC_MATCH.CNF | EXP-0009，从波形生成 PCAP；不是本机现场成功 |
-| 现场 HackRF 物理层解码 | 三段 IQ 帧控制 CRC 通过 | 载荷 CRC 未通过，尚无现场 SLAC／V2GTP |
+| 现场 HackRF 射频解码 | EXP-0010 已解出 3 类 SLAC、4 份不同 Ethernet 内容 | 独立头／负载 CRC 与 TShark 复核通过；尚无有效 NMK／NEK 和 V2GTP 明文 |
+| 连续采集与 Windows 格式修复 | 20 分钟实测，恢复受 stdout 文本转换影响的 IQ | 原始数据保留；55 次 USB 溢出不能靠格式修复补回；后续已改原生二进制文件输出 |
 | 旧 PCAP 解析工具 | 已有离线解析验证 | 与本次 IQ 无同步关系，不作为 RF 解调证据 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
-| 绝对功率标定与完整 PHY 解码 | 待实验 | 有效 HomePlug 帧控制已经取得；完整载荷、PLC SNR 和绝对功率仍待验证 |
+| 绝对功率标定与完整 PHY 解码 | 待实验 | 现场部分 SLAC 完整负载已验证；PLC SNR、绝对功率和 V2GTP 仍待验证 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
+最新实测见 [EXP-0010：现场 SLAC 射频解码与采集修复](experiments/EXP-0010-slac-continuous-capture/README.md)。
+
 ## 五分钟离线运行
 
-需要 Python 3.10 或以上。离线工具不要求连接 SDR。
+需要 Python 3.11 或以上。离线工具不要求连接 SDR。
 
 ```powershell
 python -m venv .venv
