@@ -13,7 +13,7 @@
       "calibration_status": "unknown",
       "user_confirmed_on": "2026-11-30",
       "last_device_check_on": "2026-11-30",
-      "latest_capture_evidence": "experiments/EXP-0003-first-archived-iq/README.md"
+      "latest_capture_evidence": "experiments/EXP-0005-attenuation-30db-reception/README.md"
     },
     {
       "id": "coupler-01",
@@ -113,5 +113,23 @@
       "connection_reported_on": "2026-11-30",
       "details_status": "not_individually_inventoried_or_verified"
     }
-  ]
+  ],
+  "current_receive_setup": {
+    "reported_on": "2026-11-30",
+    "source": "user_reports_10db_attenuator_removed",
+    "coupler_id": "coupler-01",
+    "sampling_geometry": "whole_charging_cable_including_CP_and_PE",
+    "rf_chain_item_ids": [
+      "limiter-01",
+      "attenuator-01",
+      "sdr-01"
+    ],
+    "removed_from_chain_item_ids": [
+      "attenuator-02"
+    ],
+    "external_attenuation_db_nominal": 30,
+    "independently_verified_connections": false,
+    "input_protection_validation": "not_independently_verified",
+    "capture_evidence": "experiments/EXP-0005-attenuation-30db-reception/README.md"
+  }
 }

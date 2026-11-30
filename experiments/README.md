@@ -14,5 +14,6 @@
 | EXP-0002 | [防尘帽状态下观察频谱](EXP-0002-capped-input-spectrum/README.md) | 会话导入 |
 | EXP-0003 | [首次带元数据的定时 IQ 归档](EXP-0003-first-archived-iq/README.md) | 已完成 IQ 归档；PLC／SNR 待确认 |
 | EXP-0004 | [PLC 通信期间的增益与分频段接收](EXP-0004-active-plc-reception/README.md) | 已采集分析；目标 PLC／SNR 证据不足 |
+| EXP-0005 | [移除 10 dB 衰减后的接收与对照](EXP-0005-attenuation-30db-reception/README.md) | 宽带突发可见；PLC 身份、SNR 与因果关系待确认 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

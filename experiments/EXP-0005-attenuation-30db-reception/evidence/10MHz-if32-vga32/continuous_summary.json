@@ -1,0 +1,201 @@
+{
+  "schema": "plc-phy-lab.continuous-diagnostic.v1",
+  "source": "hardware",
+  "iq_file": "homeplug_10MHz_10MSps_att30_if32_vga32_20261130_142359_050117.cs8",
+  "input_sha256": "47b6185799e35efc172fab218a3246d499cba0d5482943b9ba37453bca3bbddc",
+  "input_hash_verified": true,
+  "sample_rate_hz": 10000000.0,
+  "center_frequency_hz": 10000000.0,
+  "nfft": 1024,
+  "window": "periodic Hann",
+  "overlap_samples": 0,
+  "fft_frame_count": 19531,
+  "analyzed_complete_frame_samples": 19999744,
+  "trailing_unanalyzed_samples": 256,
+  "frame_duration_seconds": 0.0001024,
+  "display_frames_per_average": 10,
+  "last_display_average_frames": 1,
+  "rf_band_hz": [
+    6000000.0,
+    14000000.0
+  ],
+  "exclude_center_hz": 50000,
+  "integrated_fft_bin_bandwidth_hz": 7890625.0,
+  "band_power_db_re_unit_squared_percentiles": {
+    "p0": -32.346363227999404,
+    "p1": -31.89685430304083,
+    "p10": -31.64204758797384,
+    "p50": -31.311180331822644,
+    "p90": -29.689149808620332,
+    "p99": -25.25436893818944,
+    "p100": -20.713322502717453
+  },
+  "display_density_unit": "dB re 1 sample-unit squared per Hz; uncalibrated",
+  "display_density_color_limits": [
+    -104.01275451660156,
+    -92.983646774292
+  ],
+  "capture_quality_from_metadata": {
+    "overruns_reported": 3,
+    "longest_overrun_bytes": 1440,
+    "sample_continuity_independently_verified": false,
+    "status": "overruns_reported"
+  },
+  "traffic_state_from_metadata": "previously_reported_active_not_reconfirmed_at_this_capture",
+  "snr_db": null,
+  "energy_candidates": {
+    "threshold_above_record_median_db": 3.0,
+    "above_threshold_frame_count": 1854,
+    "above_threshold_run_count": 492,
+    "strongest_candidates_maximum_15": [
+      {
+        "start_sample": 0,
+        "stop_sample_exclusive": 2048,
+        "start_ms": 0.0,
+        "stop_ms": 0.20479999999999998,
+        "fft_frames": 2,
+        "peak_db_re_unit_squared": -20.713322502717453,
+        "peak_above_record_median_db": 10.597857829105191
+      },
+      {
+        "start_sample": 7154688,
+        "stop_sample_exclusive": 7160832,
+        "start_ms": 715.4688,
+        "stop_ms": 716.0832,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.66003051889619,
+        "peak_above_record_median_db": 6.651149812926455
+      },
+      {
+        "start_sample": 2024448,
+        "stop_sample_exclusive": 2026496,
+        "start_ms": 202.44480000000001,
+        "stop_ms": 202.64960000000002,
+        "fft_frames": 2,
+        "peak_db_re_unit_squared": -24.679190154614115,
+        "peak_above_record_median_db": 6.631990177208529
+      },
+      {
+        "start_sample": 10572800,
+        "stop_sample_exclusive": 10578944,
+        "start_ms": 1057.28,
+        "stop_ms": 1057.8944,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.702373274434226,
+        "peak_above_record_median_db": 6.608807057388418
+      },
+      {
+        "start_sample": 2314240,
+        "stop_sample_exclusive": 2320384,
+        "start_ms": 231.42399999999998,
+        "stop_ms": 232.0384,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.732307701129127,
+        "peak_above_record_median_db": 6.5788726306935175
+      },
+      {
+        "start_sample": 14234624,
+        "stop_sample_exclusive": 14240768,
+        "start_ms": 1423.4624000000001,
+        "stop_ms": 1424.0767999999998,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.744912815558394,
+        "peak_above_record_median_db": 6.566267516264251
+      },
+      {
+        "start_sample": 984064,
+        "stop_sample_exclusive": 986112,
+        "start_ms": 98.4064,
+        "stop_ms": 98.6112,
+        "fft_frames": 2,
+        "peak_db_re_unit_squared": -24.74641373857084,
+        "peak_above_record_median_db": 6.564766593251804
+      },
+      {
+        "start_sample": 7773184,
+        "stop_sample_exclusive": 7779328,
+        "start_ms": 777.3184,
+        "stop_ms": 777.9327999999999,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.76223040762617,
+        "peak_above_record_median_db": 6.548949924196474
+      },
+      {
+        "start_sample": 4827136,
+        "stop_sample_exclusive": 4833280,
+        "start_ms": 482.71360000000004,
+        "stop_ms": 483.328,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.769775098652474,
+        "peak_above_record_median_db": 6.54140523317017
+      },
+      {
+        "start_sample": 3272704,
+        "stop_sample_exclusive": 3278848,
+        "start_ms": 327.2704,
+        "stop_ms": 327.8848,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.784274041479346,
+        "peak_above_record_median_db": 6.526906290343298
+      },
+      {
+        "start_sample": 18693120,
+        "stop_sample_exclusive": 18699264,
+        "start_ms": 1869.3120000000001,
+        "stop_ms": 1869.9264,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.815307401308925,
+        "peak_above_record_median_db": 6.49587293051372
+      },
+      {
+        "start_sample": 15335424,
+        "stop_sample_exclusive": 15337472,
+        "start_ms": 1533.5424,
+        "stop_ms": 1533.7472,
+        "fft_frames": 2,
+        "peak_db_re_unit_squared": -24.816601106217576,
+        "peak_above_record_median_db": 6.494579225605069
+      },
+      {
+        "start_sample": 1113088,
+        "stop_sample_exclusive": 1119232,
+        "start_ms": 111.3088,
+        "stop_ms": 111.9232,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.819463276432096,
+        "peak_above_record_median_db": 6.4917170553905486
+      },
+      {
+        "start_sample": 19853312,
+        "stop_sample_exclusive": 19859456,
+        "start_ms": 1985.3312,
+        "stop_ms": 1985.9456,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.821352286960156,
+        "peak_above_record_median_db": 6.489828044862488
+      },
+      {
+        "start_sample": 9594880,
+        "stop_sample_exclusive": 9601024,
+        "start_ms": 959.488,
+        "stop_ms": 960.1024,
+        "fft_frames": 6,
+        "peak_db_re_unit_squared": -24.850359824433866,
+        "peak_above_record_median_db": 6.460820507388778
+      }
+    ],
+    "post_startup_start_ms": 5.0,
+    "post_startup_frame_count": 19482,
+    "post_startup_median_db_re_unit_squared": -31.31097674293091,
+    "post_startup_maximum_db_re_unit_squared": -24.66003051889619,
+    "post_startup_frames_above_own_median_plus_3db": 1851,
+    "note": "Diagnostic energy threshold only; weak or shorter bursts can be missed; not a PLC detector or SNR."
+  },
+  "limitations": [
+    "Power percentiles and max/min changes are not SNR.",
+    "No modem event correlation or PLC protocol identification.",
+    "Time is derived from sample indices; capture overruns break correspondence to wall time.",
+    "Trailing samples fewer than one FFT frame are explicitly omitted.",
+    "Color limits adapt to each recording; colors cannot directly compare recordings."
+  ]
+}

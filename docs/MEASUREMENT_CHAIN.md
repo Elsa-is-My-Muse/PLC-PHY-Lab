@@ -12,12 +12,13 @@ MICU300A-S（-S，随件说明书标注 2–40 MHz）RF 输出
   → BNC 公／SMA 公同轴线（说明书写 BNC 母接口，仍核对实物）
   → VLM-33W-2W-S+ INPUT（SMA 母）→ OUTPUT（SMA 公）
   → VAT-30A+（标称 30 dB）
-  → VAT-10A+（标称 10 dB，是否使用按验证结果决定）
   → SMA 母／SMA 公软线
   → HackRF ANTENNA
 ```
 
 器件型号于 2026-11-30 由用户确认；[随件说明书](reading/MICU300A_S_MANUAL.md)的安装章节面向中压电缆，不能直接照搬为 CP–PE 接线；图中整缆穿环方式来自用户补充，RF 端口顺序仍待实物核验；该 -S 型号在线路上的安装条件还需按对应版本说明书核对。整链输入保护尚未验证。不要将器件串直接悬挂在 HackRF 接头上。普通 SMA 与 RP-SMA 的中心触点不同，订货时应明确普通 SMA、50 Ω。
+
+用户随后报告已取下 VAT-10A+；上图按 [EXP-0005](../experiments/EXP-0005-attenuation-30db-reception/README.md) 的当前配置更新为标称 30 dB。此前 EXP-0003／0004 使用标称 40 dB；各次元数据保留其实际报告配置，不追改为新值。本次接收未触及数字轨值，不等于完成整链保护验证。
 
 ## 电平预算如何填写
 

@@ -1,6 +1,6 @@
 # 用现有硬件测 PSD 与分频带 SNR
 
-日期：2026-11-30。设备为 HackRF One、MICU300A-S（-S，随件说明书标注 2–40 MHz）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。下面提供操作方法；已归档真实 HackRF IQ 与 PSD，见 [首次实验](../experiments/EXP-0003-first-archived-iq/README.md)，其中 PLC 身份尚未确认，也没有实测 PLC SNR。
+日期：2026-11-30。设备为 HackRF One、MICU300A-S（-S，随件说明书标注 2–40 MHz）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。下面提供操作方法；最新 [30 dB 配置接收](../experiments/EXP-0005-attenuation-30db-reception/README.md) 已看到明显宽带突发，但 PLC 身份尚未确认，也没有实测 PLC SNR。
 
 ## 1. 电脑与接收链连接
 
@@ -13,8 +13,6 @@ MICU300A-S 的 BNC RF 输出
 VLM-33W-2W-S+：INPUT（SMA 母）→ OUTPUT（SMA 公）
   ▼
 VAT-30A+：SMA 母 → SMA 公，标称 30 dB
-  ▼
-VAT-10A+：SMA 母 → SMA 公，标称 10 dB
   │  50 Ω，普通 SMA 母 → SMA 公柔性同轴线
   ▼
 HackRF One：ANTENNA（SMA 母）
@@ -23,13 +21,13 @@ HackRF One：ANTENNA（SMA 母）
 电脑：GNU Radio Companion
 ```
 
-核对实物接口、限幅器方向和线缆；器件串用柔性线连接并承托，避免整个串联件的重量压在 HackRF 接头上。两只衰减器合计标称 40 dB，实际总插损还包含限幅器和线缆。
+核对实物接口、限幅器方向和线缆；器件串用柔性线连接并承托，避免整个串联件的重量压在 HackRF 接头上。用户已报告移除 VAT-10A+，当前图示为标称 30 dB；之前两只串联为标称 40 dB。实际总插损还包含限幅器和线缆，元数据必须按对应采样时的配置填写。
 
 2026-11-30 用户补充：当前是**整根充电电缆连同 CP、PE 一起穿过 MICU300A-S 夹环**。整缆感应是可用的非接触监听思路，不能直接判为接错；夹环主要响应孔内各导体的净高频电流，理想的 CP–PE 差模往返电流会相互抵消，实际仍可能有共模或孔外回流对应的可耦合分量。它不等同于单 CP 电流取样，也不直接测量 CP–PE 差分电压。此前“必须只穿 CP”的通用要求已修正，原理、官方示例与 -S 型号边界见 [整缆取样笔记](reading/WHOLE_CABLE_COUPLING.md)。
 
 先保持完整电缆及现有保护链，核对夹环闭合、安装位置、BNC 连接与 RF 端口方向。未来如需单 CP 对照实验，应在适用的断电隔离台架使用专用接入硬件，并保持 PE 原有保护连接。
 
-随件说明书的安装对象是中压电缆；它不单独证明 CP–PE 接法、隔离条件及输出量程。HackRF 官方最大 RF 输入为 **−5 dBm**；现有串联顺序仍需依据耦合器输出和瞬态验证，不能只凭标称 40 dB 就判断已满足输入限制。软件增益设低不代替该验证，限幅器也不代替隔离。详见 [测量链路](MEASUREMENT_CHAIN.md)。
+随件说明书的安装对象是中压电缆；它不单独证明 CP–PE 接法、隔离条件及输出量程。HackRF 官方最大 RF 输入为 **−5 dBm**；现有串联顺序仍需依据耦合器输出和瞬态验证，不能只凭标称衰减或数字采样未触轨就判断已满足输入限制。软件增益设低不代替该验证，限幅器也不代替隔离。详见 [测量链路](MEASUREMENT_CHAIN.md)。
 
 ## 2. 在 GNU Radio 中先看到突发
 
@@ -68,7 +66,7 @@ $iq = 'C:\Users\21925\PLC-PHY-Lab-data\实际采集文件.cf32'
 $meta = [System.IO.Path]::ChangeExtension($iq, '.metadata.json')
 $out = Join-Path 'data/processed' ([System.IO.Path]::GetFileNameWithoutExtension($iq))
 
-& $py -m tools.capture_metadata "$iq" --source hardware --format cf32_le --sample-rate 20000000 --center-frequency 10000000 --if-gain 0 --vga-gain 0 --rf-amplifier off --analog-bandwidth 20000000 --external-attenuation-db 40
+& $py -m tools.capture_metadata "$iq" --source hardware --format cf32_le --sample-rate 20000000 --center-frequency 10000000 --if-gain 0 --vga-gain 0 --rf-amplifier off --analog-bandwidth 20000000 --external-attenuation-db 30
 & $py -m tools.analyze_iq "$iq" --metadata "$meta" --output-dir "$out" --max-samples 5000000 --nfft 4096 --verify-hash
 ```
 
@@ -159,7 +157,7 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 
 **保护边界：** 该限幅器限幅区输出为典型 +13 dBm，最大值栏未给保证值；HackRF 官方最大 RF 输入为 −5 dBm。仅留限幅器不能据此保证输入保护。例如按典型值计算，+13 dBm 减 10 dB 仍为 +3 dBm，超过 −5 dBm；按典型值或平均功率也无法保证瞬态条件。
 
-本次只补充资料、假设与对照步骤，没有改变 RF 接线或新增采集。EXP-0004 保持 `inconclusive`，PLC SNR 保持 null。
+上述计划建立时尚未改变接线或新增采集。随后用户报告移除 10 dB 衰减器，已执行 [EXP-0005](../experiments/EXP-0005-attenuation-30db-reception/README.md)：标称 30 dB、相同 IF32／VGA32 下看到反复宽带突发，10／20 MHz 最大窗分别高于记录功率中位数约 6.65／9.79 dB。这些是能量描述，不是 SNR；新旧记录不同步，尚未完成受控 40／30／40 dB 对照。PLC SNR 仍为 null，原始历史元数据保持不变。
 
 ## 方法依据
 

@@ -1,0 +1,70 @@
+{
+  "schema": "plc-phy-lab.attenuation-comparison-inputs.v1",
+  "source": "hardware",
+  "raw_iq_directory": "data/raw",
+  "records": [
+    {
+      "id": "10MHz-if0-vga0",
+      "label": "10 MHz / IF0 VGA0 / 30 dB",
+      "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if0-vga0/homeplug_10MHz_10MSps_att30_if0_vga0_20261130_142325_573697.metadata.json",
+      "continuous_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if0-vga0/continuous_summary.json",
+      "role": "current_30db"
+    },
+    {
+      "id": "10MHz-if16-vga16",
+      "label": "10 MHz / IF16 VGA16 / 30 dB",
+      "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if16-vga16/homeplug_10MHz_10MSps_att30_if16_vga16_20261130_142342_663597.metadata.json",
+      "continuous_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if16-vga16/continuous_summary.json",
+      "role": "current_30db"
+    },
+    {
+      "id": "10MHz-if32-vga32",
+      "label": "10 MHz / IF32 VGA32 / 30 dB / first",
+      "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if32-vga32/homeplug_10MHz_10MSps_att30_if32_vga32_20261130_142359_050117.metadata.json",
+      "continuous_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if32-vga32/continuous_summary.json",
+      "role": "current_30db"
+    },
+    {
+      "id": "10MHz-if32-vga32-repeat",
+      "label": "10 MHz / IF32 VGA32 / 30 dB / repeat",
+      "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if32-vga32-repeat/homeplug_10MHz_10MSps_att30_if32_vga32_20261130_142423_471635.metadata.json",
+      "continuous_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/10MHz-if32-vga32-repeat/continuous_summary.json",
+      "role": "current_30db"
+    },
+    {
+      "id": "20MHz-if32-vga32",
+      "label": "20 MHz / IF32 VGA32 / 30 dB",
+      "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/20MHz-if32-vga32/homeplug_20MHz_10MSps_att30_if32_vga32_20261130_142426_161545.metadata.json",
+      "continuous_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/20MHz-if32-vga32/continuous_summary.json",
+      "role": "current_30db"
+    },
+    {
+      "id": "10MHz-before-40db",
+      "label": "10 MHz / IF32 VGA32 / earlier 40 dB",
+      "metadata": "experiments/EXP-0004-active-plc-reception/evidence/10MHz-if32-vga32/homeplug_10MHz_10MSps_if32_vga32_20261130_124542_299391.metadata.json",
+      "continuous_summary": "experiments/EXP-0004-active-plc-reception/evidence/10MHz-if32-vga32/continuous_summary.json",
+      "role": "earlier_40db"
+    },
+    {
+      "id": "20MHz-before-40db",
+      "label": "20 MHz / IF32 VGA32 / earlier 40 dB",
+      "metadata": "experiments/EXP-0004-active-plc-reception/evidence/20MHz-if32-vga32/homeplug_20MHz_10MSps_if32_vga32_20261130_124804_944199.metadata.json",
+      "continuous_summary": "experiments/EXP-0004-active-plc-reception/evidence/20MHz-if32-vga32/continuous_summary.json",
+      "role": "earlier_40db"
+    }
+  ],
+  "comparisons": [
+    {
+      "before": "10MHz-before-40db",
+      "after": "10MHz-if32-vga32"
+    },
+    {
+      "before": "10MHz-before-40db",
+      "after": "10MHz-if32-vga32-repeat"
+    },
+    {
+      "before": "20MHz-before-40db",
+      "after": "20MHz-if32-vga32"
+    }
+  ]
+}

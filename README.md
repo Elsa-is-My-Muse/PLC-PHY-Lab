@@ -4,9 +4,9 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> 当前没有实现标准 HomePlug Green PHY 解码。2026-11-30 已完成 [首次 IQ 归档](experiments/EXP-0003-first-archived-iq/README.md)，并在用户确认正在 PLC 通信后 [调整接收增益、补采两个频段](experiments/EXP-0004-active-plc-reception/README.md)。共六段真实 HackRF IQ 留在本地，PSD、元数据、日志及分析脚本可公开复核；尚未确认其中的目标 PLC／SLAC 突发，未给出实测 PLC SNR。离线示例另使用明确标注的合成信号。
+> 当前没有实现标准 HomePlug Green PHY 解码。2026-11-30 已归档十一段真实 HackRF IQ；最新 [移除 10 dB 衰减后的接收](experiments/EXP-0005-attenuation-30db-reception/README.md) 在 6–14 MHz 和 16–24 MHz 观察到更清楚的宽带突发，尚未确认 PLC／SLAC 身份或给出 PLC SNR。原始 IQ 留在本地，PSD、元数据、日志及分析脚本可公开复核；离线示例另使用明确标注的合成信号。
 
-2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；耦合器 -S 型号已确认、随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
+2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
 ## 从这里开始
 
@@ -16,7 +16,7 @@
 - [接电脑测 PSD 与分频带 SNR](docs/PSD_SNR_GUIDE.md)
 - [整根充电电缆穿环：取样原理与接法确认](docs/reading/WHOLE_CABLE_COUPLING.md)
 - [实验目录与状态](experiments/README.md)
-- [最新日志：设备确认与首次 IQ 归档](journal/2026-11-30.md)
+- [最新日志：设备确认、IQ 归档与衰减对照](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
 - [参考项目与阅读入口](docs/REFERENCES.md)
@@ -29,7 +29,8 @@
 | --- | --- | --- |
 | 五件现有器材型号 | 2026-11-30 用户确认 | 耦合器明确为 -S，说明书标注 2–40 MHz；实测频响与电平待核验 |
 | 夹环取样方式 | 2026-11-30 用户补充确认 | 整根充电电缆含 CP／PE 一起穿环；闭合、位置及每次采集时状态尚未独立核验 |
-| Windows 识别 HackRF One，定时 IQ 接收 | 2026-11-30 已实测归档 | 共六段 cs8，保留全部质量日志；其中 10 MS/s、10 MHz、IF32／VGA32 的 2 s 记录未报告溢出，其他记录须逐项检查 |
+| Windows 识别 HackRF One，定时 IQ 接收 | 2026-11-30 已实测归档 | 共十一段 cs8；最新 30 dB 配置下，20 MHz／IF32／VGA32 的 2 s 记录未报告溢出，10 MHz 对照记录有溢出，须逐项检查 |
+| 外部衰减变化与突发可见性 | 已观察，原因未完全确定 | 30 dB 新记录中宽带突发明显；与旧 40 dB 记录相隔约 1.5 小时，不能当作受控插损或 SNR 测量 |
 | 频谱／瀑布界面观察 | 会话记录导入 | 当时 ANTENNA 仍盖防尘帽，不能据此认定接收到 PLC |
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |
 | PLC 信号确认、绝对功率标定、PHY 解码 | 待实验 | 已有硬件 IQ；整缆接法与通信状态来自用户报告，尚无独立射频身份验证 |
