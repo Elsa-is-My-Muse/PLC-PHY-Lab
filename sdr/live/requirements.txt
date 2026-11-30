@@ -1,0 +1,3 @@
+# Optional GUI dependencies; the base project remains usable without Qt.
+PyQt5>=5.15,<6
+pyqtgraph>=0.13,<0.15

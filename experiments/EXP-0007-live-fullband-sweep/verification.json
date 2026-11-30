@@ -1,0 +1,35 @@
+{
+  "schema": "plc-phy-lab.live-sweep-verification.v1",
+  "verified_date": "2026-11-30",
+  "source": "hardware_swept_spectrum",
+  "hardware": "HackRF One",
+  "firmware": "2024.02.1",
+  "coupler": "MICU300A-S",
+  "external_attenuation_db_nominal": 30,
+  "physical_setup": "previously_user_reported_not_independently_reconfirmed",
+  "versions": {
+    "numpy": "2.2.3",
+    "PyQt5": "5.15.9",
+    "pyqtgraph": "0.13.7"
+  },
+  "snapshot_note": "Screenshot saved about 3 seconds after live start; observed_live_status was sampled later, not the same display frame",
+  "sources": [
+    {
+      "name": "hackrf_one.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "hackrf_sweep.c",
+      "url": "https://raw.githubusercontent.com/greatscottgadgets/hackrf/v2024.02.1/host/hackrf-tools/src/hackrf_sweep.c",
+      "sha256": "7ba9eaa9c73e991ae7ac40ed7ce3af01cf2e83095d8ce22566d0c49184cfe7ba",
+      "bytes": 23990
+    }
+  ],
+  "code_sha256": {
+    "sdr/live/homeplug_sweep.py": "79021ed74a80489ed8307af1de8f943bf923eb2bc77b676e09093aec527df745",
+    "tools/sweep_data.py": "4f1524cb7b2f6baedf05040da497ef2573deb52a65ec30e75411d5bf43559005",
+    "scripts/start_live_sweep.ps1": "4b8188ae2bad7fe186643a266902f35cd9bdcdd764c750b1ee3463bf7b2fddcb"
+  },
+  "slac_decoded": false,
+  "simultaneous_full_band_iq": false
+}

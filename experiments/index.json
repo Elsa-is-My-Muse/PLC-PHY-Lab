@@ -54,6 +54,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0006-preamble-and-burst-power/README.md"
+    },
+    {
+      "id": "EXP-0007",
+      "slug": "live-fullband-sweep",
+      "title": "全频段实时扫频显示",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0007-live-fullband-sweep/README.md"
     }
   ]
 }

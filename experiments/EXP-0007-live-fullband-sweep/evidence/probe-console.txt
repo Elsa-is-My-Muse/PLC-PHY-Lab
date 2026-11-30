@@ -1,0 +1,14 @@
+
+call hackrf_sample_rate_set(20.000 MHz)
+call hackrf_baseband_filter_bandwidth_set(15.000 MHz)
+Sweeping from 2 MHz to 42 MHz
+call hackrf_set_amp_enable(0)
+call hackrf_set_antenna_enable(0)
+Stop with Ctrl-C
+
+Exiting...
+Total sweeps: 3 in 0.05277 seconds (56.85 sweeps/second)
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit

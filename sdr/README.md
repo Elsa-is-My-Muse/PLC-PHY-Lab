@@ -31,3 +31,7 @@ $env:PLC_PHY_DATA_DIR = Join-Path (Get-Location).Path 'data/raw'
 ```
 
 编译结果进入 `build/gnuradio/`，不提交生成文件。
+
+## 全频段实时扫频窗口
+
+新增 [实时扫频指南](live/README.md) 和 `scripts/start_live_sweep.ps1`，默认显示 2–30 MHz，也可停止后切换 2–40 MHz。使用 HackRF 原生扫频工具与独立 Qt 窗口；GNU Radio 流程继续用于单个子频带实时观察和 IQ 采集。打开其中一个接收程序前先停止其他占用同一设备的程序。

@@ -14,6 +14,7 @@
 - [现有设备与待确认参数](docs/INVENTORY.md)
 - [测量链路与输入保护](docs/MEASUREMENT_CHAIN.md)
 - [接电脑测 PSD 与分频带 SNR](docs/PSD_SNR_GUIDE.md)
+- [实时查看 2–30／2–40 MHz 全频段扫频](sdr/live/README.md)
 - [整根充电电缆穿环：取样原理与接法确认](docs/reading/WHOLE_CABLE_COUPLING.md)
 - [实验目录与状态](experiments/README.md)
 - [最新实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
@@ -34,6 +35,7 @@
 | 外部衰减变化与突发可见性 | 已观察，原因未完全确定 | 30 dB 新记录中宽带突发明显；与旧 40 dB 记录相隔约 1.5 小时，不能当作受控插损或 SNR 测量 |
 | 频谱／瀑布界面观察 | 会话记录导入 | 当时 ANTENNA 仍盖防尘帽，不能据此认定接收到 PLC |
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |
+| 全频段实时频谱／瀑布图 | 已实测并启动 | 分时扫频显示 2–30／2–40 MHz；不能同时捕获整频段同一帧，未解码协议 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
 | PLC 信号确认、绝对功率标定、PHY 解码 | 待实验 | 已有候选重复结构；尚无模板／帧控制／协议解码或同步日志验证 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |

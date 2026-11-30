@@ -1,0 +1,58 @@
+{
+  "schema": "plc-phy-lab.live-sweep-session.v1",
+  "source": "hardware_swept_spectrum",
+  "updated_at_utc": "2026-11-30T07:29:22.852064+00:00",
+  "running": false,
+  "command": [
+    "hackrf_sweep.exe",
+    "-f",
+    "2:30",
+    "-w",
+    "50000",
+    "-l",
+    "32",
+    "-g",
+    "32",
+    "-a",
+    "0",
+    "-p",
+    "0",
+    "-P",
+    "estimate",
+    "-n"
+  ],
+  "display_band_hz": [
+    2000000.0,
+    30000000.0
+  ],
+  "actual_output_range_hz": [
+    2000000.0,
+    42000000.0
+  ],
+  "complete_sweeps": 1169,
+  "incomplete_sweeps": 0,
+  "duplicate_rows": 0,
+  "malformed_rows": 0,
+  "elapsed_seconds": 5.797000000020489,
+  "last_frame_age_seconds": 0.0,
+  "display_updates": 44,
+  "actual_bin_width_hz": 49504.9504950495,
+  "display_unit": "uncalibrated hackrf_sweep FFT-bin dB; not dBm or PSD density",
+  "waterfall": "Per-bin maximum across sweeps received between GUI refreshes; not simultaneous",
+  "sample_continuity_verified": false,
+  "traffic_identity_confirmed": false,
+  "slac_decoded": false,
+  "recent_console_lines": [
+    "call hackrf_sample_rate_set(20.000 MHz)",
+    "call hackrf_baseband_filter_bandwidth_set(15.000 MHz)",
+    "Sweeping from 2 MHz to 42 MHz",
+    "call hackrf_set_amp_enable(0)",
+    "call hackrf_set_antenna_enable(0)",
+    "Stop with Ctrl-C",
+    "203 total sweeps completed, 199.26 sweeps/second",
+    "411 total sweeps completed, 202.23 sweeps/second",
+    "615 total sweeps completed, 202.10 sweeps/second",
+    "823 total sweeps completed, 202.95 sweeps/second",
+    "1027 total sweeps completed, 202.56 sweeps/second"
+  ]
+}
