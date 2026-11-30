@@ -6,13 +6,16 @@
 
 > 当前没有实现标准 HomePlug Green PHY 解码。示例图来自合成测试信号。此前硬件测试以“会话记录导入”保存，尚无可公开的原始 IQ 或完整控制台日志。
 
+2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；耦合器 -S 型号已确认、随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
+
 ## 从这里开始
 
 - [学习路线与完成条件](docs/LEARNING_PLAN.md)
 - [现有设备与待确认参数](docs/INVENTORY.md)
 - [测量链路与输入保护](docs/MEASUREMENT_CHAIN.md)
 - [实验目录与状态](experiments/README.md)
-- [学习日志](journal/2026-11-25.md)
+- [最新日志：设备型号确认与资料核对](journal/2026-11-30.md)
+- [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
 - [参考项目与阅读入口](docs/REFERENCES.md)
 - [BROKENWIRE：耦合与功率测量阅读笔记](docs/reading/BROKENWIRE.md)
@@ -22,6 +25,7 @@
 
 | 项目 | 状态 | 证据边界 |
 | --- | --- | --- |
+| 五件现有器材型号 | 2026-11-30 用户确认 | 耦合器已确认 -S 后缀，说明书标注 2–40 MHz；实测频响／电平及线缆到手情况待确认 |
 | Windows 识别 HackRF One，短时 GNU Radio 接收 | 会话记录导入 | 未归档原始输出，本仓库建立时未重复占用设备 |
 | 频谱／瀑布界面观察 | 会话记录导入 | 当时 ANTENNA 仍盖防尘帽，不能据此认定接收到 PLC |
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |

@@ -1,6 +1,6 @@
 # 参考项目与阅读问题
 
-整理日期：2026-11-25。外部仓库、文件和页面可能变化；本项目不复制外部硬件设计或标准正文。
+整理日期：2026-11-25；现有器件资料核对更新于 2026-11-30。外部仓库、文件和页面可能变化；本项目不复制外部硬件设计或标准正文。
 
 | 入口 | 重点阅读 | 自己需要回答的问题 |
 | --- | --- | --- |
@@ -21,12 +21,16 @@
 
 ## 硬件资料
 
+- [MICU300A-S 随件说明书照片阅读](reading/MICU300A_S_MANUAL.md)：用户于 2026-11-30 提供，设备描述标注 2–40 MHz；该页页眉为 MICU 300A，与 -S 实物的对应由用户确认。
+
 - [HackRF One 官方规格与最大输入](https://hackrf.readthedocs.io/en/stable/hackrf_one.html)
 - [HackRF 连接器说明](https://hackrf.readthedocs.io/en/stable/hackrf_connectors.html)
-- [PREMO MICU 商品页](https://grupopremo.com/products/micu-300a-s-lf)
-- [PREMO CCS 监听宣传](https://grupopremo.com/blogs/news/premo-release-cutting-edge-inductive-couplers-for-electric-vehicle-sniffing-ccs-listener-applications-revolutionizing-high-voltage-system-monitoring-new-micu-300a-s-lf-series)
+- [PREMO MICU 300A-S/LF 商品页（历史选型参考）](https://grupopremo.com/products/micu-300a-s-lf)
+- [PREMO CCS 监听宣传（MICU 300A-S/LF 系列，历史选型参考）](https://grupopremo.com/blogs/news/premo-release-cutting-edge-inductive-couplers-for-electric-vehicle-sniffing-ccs-listener-applications-revolutionizing-high-voltage-system-monitoring-new-micu-300a-s-lf-series)
 - [VLM-33W-2W-S+ 数据表](https://www.minicircuits.com/pdfs/VLM-33W-2W-S%2B.pdf)
 - [VAT-30A+ 数据表](https://www.minicircuits.com/pdfs/VAT-30A%2B.pdf)
 - [VAT-10A+ 数据表](https://www.minicircuits.com/pdfs/VAT-10A%2B.pdf)
 
-PREMO 两处资料的频带说明不一致，保留为待核实项。其插入损耗不能直接当作已知线路条件下的固定输出功率。
+用户已明确确认现有耦合器为 **MICU300A-S（-S）**，并说明其频率范围比 -S/LF 更宽。上述 /LF 链接保留为历史选型参考，不能用于填写 -S 型号的频段或输出规格。频段依据现已补充用户提供的随件说明书照片，标注 2–40 MHz；实测频响及完整电气参数仍待归档。插入损耗不能直接当作已知线路条件下的固定输出功率。
+
+2026-11-30 核对单型号资料：VLM-33W-2W-S+ 为 REV. A（200522）；VAT-30A+ 与 VAT-10A+ 为 REV. C（260630），25°C 最大 RF 输入分别为 1 W 和 1.7 W。系列宣传和旧版数值不能替代具体型号与版本的规定。关键参数摘要见 [设备清单](INVENTORY.md)。
