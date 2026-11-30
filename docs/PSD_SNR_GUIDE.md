@@ -2,6 +2,8 @@
 
 日期：2026-11-30。设备为 HackRF One、MICU300A-S（-S，随件说明书标注 2–40 MHz）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。下面提供操作方法；最新 [30 dB 配置接收](../experiments/EXP-0005-attenuation-30db-reception/README.md) 已看到明显宽带突发，但 PLC 身份尚未确认，也没有实测 PLC SNR。
 
+进度补充：后续 [EXP-0006](../experiments/EXP-0006-preamble-and-burst-power/README.md) 已完成 16–24 MHz 的未标定 PSD 与约 8.3 dB 条件性信号／背景比估算；它仍不是已确认的 PLC／芯片 SNR。当前实时扫频窗口显示的是相对 FFT-bin dB，不能直接作为 PSD 密度。SLAC／V2GTP 的本机解析支持与实际报文来源见 [能力核查](PROTOCOL_CAPTURE.md)。
+
 ## 1. 电脑与接收链连接
 
 电脑通过 **USB** 连接 HackRF。射频信号只送入 HackRF 的 **ANTENNA** 端口。

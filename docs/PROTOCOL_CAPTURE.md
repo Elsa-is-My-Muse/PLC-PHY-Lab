@@ -1,0 +1,76 @@
+# PSD、SNR 与 SLAC／V2GTP：当前能力和下一步
+
+核查日期：2026-11-30。此页区分已完成的射频分析、本机解析软件能力与尚未取得的实际报文。当前设备为 HackRF One、MICU300A-S（明确为 -S）、VLM-33W-2W-S+ 和 VAT-30A+；VAT-10A+ 已移除。整根充电电缆含 CP、PE 一起穿环。
+
+## 当前能得到什么
+
+| 目标 | 已完成 | 尚缺条件 |
+| --- | --- | --- |
+| PSD | 对已有 IQ 做 Welch 分频带功率谱密度分析 | 绝对 dBm/Hz 需要完整接收链标定；当前全频段扫频 GUI 显示相对 FFT-bin dB，并非 PSD 密度 |
+| SNR | 一个 16–24 MHz 突发的条件性信号／背景比约 8.3 dB | 需要确认信号身份、背景代表性和接收线性；尚无 PLC 芯片 SNR 或全频段 SNR |
+| SLAC | 已确认本机 Wireshark 存在 HomePlug AV 和 SLAC 字段解析器 | 需要实际 PLC 管理帧；当前没有验证通过的 RF 解码结果或本次会话 PCAP |
+| V2GTP | 已确认本机 Wireshark 存在 V2GTP 与 V2G 消息解析器 | 需要协议侧会话数据；TLS 会话还需对应解密材料或端点明文，EXI 内容需匹配解析支持 |
+
+## 已有 PSD 和条件性 SNR 的范围
+
+[EXP-0006](../experiments/EXP-0006-preamble-and-burst-power/README.md) 使用 2026-11-30 14:24:26 的 2 s IQ，采样率 10 MS/s，中心频率 20 MHz。分析 16–24 MHz，排除中心 ±50 kHz；有效积分带宽为 7.890625 MHz。PSD 单位为 `dB re 1 sample-unit²/Hz`，尚未转换到 RF 输入端的 dBm/Hz。
+
+在录制起点后 254.00–254.30 ms 选取一个突发，并取前后各 0.2 ms 背景；同一频带内以线性功率计算：
+
+```text
+P_signal_estimate = P_on - P_background
+ratio_dB = 10 log10(P_signal_estimate / P_background)
+```
+
+结果为 8.3511 dB，报告约 8.3 dB。这个定义扣除了估计背景，不能用“峰值减频谱中位数”代替。背景含环境和接收机贡献；只有信号来源、背景和线性条件成立时，才可解释为该测点、该频带、该时间段的接收 SNR 估计。它不是整次充电、整个 2–30 MHz 或调制解调器接收端的 SNR。
+
+![已有突发的 PSD 与功率比较](../experiments/EXP-0006-preamble-and-burst-power/evidence/burst_psd_and_power.png)
+
+[全频段窗口](../sdr/live/README.md) 是分时扫频和峰值瀑布图，不保留同一报文的完整全带宽 IQ。HackRF One 官方采样率范围为 2–20 MS/s；一台设备不能同时连续采集整个 2–30 MHz 的 28 MHz 跨度。当前项目也没有经过验证的 HomePlug Green PHY RF 解码器；检测到 5.12 µs 重复结构不能替代帧解码。
+
+## 本机解析软件核查
+
+只读执行了 `tshark --version`、`tshark -G protocols`、`tshark -G fields`、`tshark -D` 以及网络适配器查询，未启动网络抓包。精简结果见 [核查记录](verification/protocol_capabilities_2026-11-30.json)。
+
+- 安装版本：Wireshark／TShark 4.6.6；这是本机版本，不代表对最新发布版本的判断。
+- 已注册 `homeplug-av`，包括 SLAC 参数、匹配、M-Sound 和衰减特征字段。
+- 已注册 `v2gtp`，包括协议版本、反码、负载类型和负载长度。
+- 已注册 `v2gmsg`，存在消息名、EXI 和 XML 字段；注册字段本身不证明已成功解析本次充电会话。
+- `Get-NetAdapter` 本次返回 WLAN 与 WSL 虚拟网卡，未确认 PLC 模块主机接口。TShark 另外列出的虚拟、回环和 USBPcap 入口不等于已取得 PLC 报文。HackRF 的 USB IQ 流也不是可直接交给 HomePlug 解析器的以太网帧。
+
+拿到真实会话 PCAP 后，可在 Wireshark 用这些显示过滤器检查：
+
+| 显示过滤器 | 用途 |
+| --- | --- |
+| `homeplug-av` | 查看已识别的 HomePlug AV 管理消息，其中包含 SLAC，也可能有其他消息 |
+| `v2gtp` | 查看已识别的 V2GTP 消息 |
+| `v2gsdp-req || v2gsdp-res` | 查看已识别的 SECC 发现请求／响应 |
+| `v2gmsg` | 查看解析器已识别的 V2G 消息内容 |
+
+过滤结果为空不能单独证明线上没有协议流量：还需检查抓包位置、会话阶段、加密、丢包和解析器识别。SLAC 中的分组衰减 AAG 也不是 SNR。
+
+## 协议侧数据从哪里取得
+
+优先使用正在参与这次通信的车辆／充电桩控制器，以及它连接的 Green PHY 模块：
+
+```text
+射频观察：完整充电电缆 → MICU300A-S → 现有保护链 → HackRF → IQ／PSD
+协议观察：参与通信的 Green PHY 模块 → 控制器主机接口 → PCAP／日志 → Wireshark
+```
+
+主机接口如果是以太网，可在对应控制器网络接口导出抓包，或使用该链路的适当镜像／监听接口。如果是 SPI，先确认驱动是否向操作系统提供网络接口；有接口时从该接口抓取，MCU 系统则需固件已有的报文导出／日志能力，或另行设计采集。电脑当前的 WLAN 不会自动获得 CP–PE 上的 SLAC 数据，旁接另一块模块也不保证能看到既有会话。
+
+[Current Affairs 源码笔记](reading/CURRENT_AFFAIRS.md) 记录的正是“参与通信的 PLC 模块 + 主机接口 tcpdump”路线。将两路数据关联时，应记录采样和抓包时钟的偏差；扫频峰值、文件创建时间都不能直接充当每条 SLAC 消息的准确时间戳。
+
+V2GTP 的包头与上层充电消息应分开验证：得到协议版本、负载类型、长度之后，充电请求／响应内容还涉及 EXI 解码。若 TCP 会话使用 TLS，外部 PCAP 中的应用数据需要相应会话密钥才能解密，或在自己的端点导出解密后的内容；单有 PCAP 不保证能读出消息字段。
+
+本次没有取得协议侧 PCAP，没有运行 SLAC 主动会话或 RF 发射。下一步只需确认参与通信的 PLC 模块到控制器之间是以太网、SPI 还是已有报文导出接口，再选择具体采集方法。原始 IQ 和 PCAP 按项目约定仅保存在本地。
+
+## 一手资料
+
+- [HackRF One 官方采样规格](https://hackrf.readthedocs.io/en/latest/hackrf_one.html)
+- [EcoG ISO 15118 实现：V2GTP 报头和负载](https://github.com/EcoG-io/iso15118/blob/master/iso15118/shared/messages/v2gtp.py)
+- [Wireshark 官方 TLS 解密说明](https://wiki.wireshark.org/TLS)
+- [Current Affairs 固定提交的源码阅读](reading/CURRENT_AFFAIRS.md)
+
+外部资料访问日期为 2026-11-30；本机版本与字段支持以核查记录为准。现有 IQ 的实际结论以 EXP-0006 为准，不将作者项目的结果当作本机解码结果。

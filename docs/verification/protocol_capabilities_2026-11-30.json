@@ -1,0 +1,101 @@
+{
+    "schema":  "plc-phy-lab.protocol-capability-check.v1",
+    "checked_at":  "2026-11-30T15:53:06.4213234+08:00",
+    "source":  "local_read_only_tool_and_adapter_queries",
+    "tshark_version":  "TShark (Wireshark) 4.6.6 (v4.6.6-0-g3a22c3ef473d).",
+    "registered_protocols":  [
+                                 {
+                                     "name":  "V2G Transfer Protocol",
+                                     "filter":  "v2gtp"
+                                 },
+                                 {
+                                     "name":  "V2G SECC Discovery Protocol Response",
+                                     "filter":  "v2gsdp-res"
+                                 },
+                                 {
+                                     "name":  "V2G SECC Discovery Protocol Request",
+                                     "filter":  "v2gsdp-req"
+                                 },
+                                 {
+                                     "name":  "V2G Message",
+                                     "filter":  "v2gmsg"
+                                 },
+                                 {
+                                     "name":  "HomePlug AV protocol",
+                                     "filter":  "homeplug-av"
+                                 }
+                             ],
+    "example_registered_fields":  [
+                                      {
+                                          "name":  "Run ID",
+                                          "filter":  "homeplug_av.gp.cm_slac_parm.runid",
+                                          "type":  "FT_BYTES"
+                                      },
+                                      {
+                                          "name":  "Average Attenuation of group (dB)",
+                                          "filter":  "homeplug_av.gp.cm_atten_char.aag",
+                                          "type":  "FT_UINT8"
+                                      },
+                                      {
+                                          "name":  "Run ID",
+                                          "filter":  "homeplug_av.gp.cm_mnbc_sound.runid",
+                                          "type":  "FT_BYTES"
+                                      },
+                                      {
+                                          "name":  "Run ID",
+                                          "filter":  "homeplug_av.gp.cm_slac_match.runid",
+                                          "type":  "FT_BYTES"
+                                      },
+                                      {
+                                          "name":  "Protocol Version",
+                                          "filter":  "v2gtp.protoversion",
+                                          "type":  "FT_UINT8"
+                                      },
+                                      {
+                                          "name":  "Inverse Protocol Version",
+                                          "filter":  "v2gtp.inverseprotoversion",
+                                          "type":  "FT_UINT8"
+                                      },
+                                      {
+                                          "name":  "Payload Type",
+                                          "filter":  "v2gtp.payloadtype",
+                                          "type":  "FT_UINT16"
+                                      },
+                                      {
+                                          "name":  "Payload Length",
+                                          "filter":  "v2gtp.length",
+                                          "type":  "FT_UINT32"
+                                      },
+                                      {
+                                          "name":  "EXI",
+                                          "filter":  "v2gmsg.exi",
+                                          "type":  "FT_STRING"
+                                      },
+                                      {
+                                          "name":  "Message",
+                                          "filter":  "v2gmsg.msgname",
+                                          "type":  "FT_STRING"
+                                      },
+                                      {
+                                          "name":  "Decoded XML",
+                                          "filter":  "v2gmsg.xml",
+                                          "type":  "FT_STRING"
+                                      }
+                                  ],
+    "observed_adapter_names":  [
+                                   "WLAN",
+                                   "vEthernet (WSL (Hyper-V firewall))"
+                               ],
+    "plc_host_interface_confirmed":  false,
+    "packet_capture_started":  false,
+    "session_pcap_available":  false,
+    "slac_decoded":  false,
+    "v2gtp_decoded":  false,
+    "exi_decode_verified":  false,
+    "rf_decoder_available":  false,
+    "limitations":  [
+                        "Parser registration is not successful decoding of a session.",
+                        "No PLC host interface or session PCAP was confirmed.",
+                        "No live network capture or HackRF operation was initiated by this check."
+                    ]
+}
