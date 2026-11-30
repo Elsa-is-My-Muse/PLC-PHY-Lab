@@ -74,3 +74,24 @@ V2GTP 的包头与上层充电消息应分开验证：得到协议版本、负�
 - [Current Affairs 固定提交的源码阅读](reading/CURRENT_AFFAIRS.md)
 
 外部资料访问日期为 2026-11-30；本机版本与字段支持以核查记录为准。现有 IQ 的实际结论以 EXP-0006 为准，不将作者项目的结果当作本机解码结果。
+
+## 后续核查：旧 PCAP 可解析，HackRF 射频解码仍未完成
+
+本页前半记录的是首次只读软件检查。随后在本机找到已有抓包，完成离线验证：
+
+| 本地文件 | 文件内包时间（UTC+08:00） | SLAC 包数 | V2GTP 包数 | 解出的充电消息名称次数 |
+| --- | --- | --- | --- | --- |
+| `charging_session.pcap` | 2026-09-17 22:40:44–22:46:05 | 3 | 0 | 0 |
+| `v2g.pcap` | 2026-09-18 10:25:48–10:26:11 | 19 | 340 | 340 |
+
+这些时间来自抓包文件，未验证其时钟准确度、物理来源或是否为实车原始记录。两份文件均有一份完整的 58 组 AAG。第二份包含 SLAC 参数交换、10 个 Sound 消息、衰减特征和匹配请求／确认；应用层选用 DIN 70121 schema，消息直到 CableCheckReq／Res。这里没有推断完整充电成功或中止原因。精简证据见 [旧 PCAP 解析核查](verification/old_pcap_decode_2026-11-30.json)，完整选定字段与 HTML 仅保存在本地。
+
+本机实际使用的是 Wireshark 4.6.6 加现有 dsV2Gshark Lua 解析器，不应把这些字段都当作任意 Wireshark 安装自带的功能。新命令先读取字段注册表；缺少 V2G 插件时，将相关计数设为 `null` 并提示，避免将“不支持解析”误报为“没有消息”。
+
+```powershell
+python -m tools.analyze_pcap C:/path/to/session.pcap --tshark D:/000_soft/Wireshark/tshark.exe --output-dir data/processed/my-pcap-review
+```
+
+输出 `summary.json`、`protocols.png` 和自包含 `report.html`。使用 `--source-kind published_example` 或 `--source-kind synthetic` 可明确第三方示例／合成来源；默认已有本地抓包来源待核实。命令只读取指定文件，不开始网络抓包，不访问 HackRF，不导出完整 XML、原始报文、NMK 或 TLS 密钥。按帧保留重复字段，分开计算数据包数量与字段出现次数，不自行假定 TCP 包和消息一一对应。输出目录已存在时拒绝覆盖；超出包数上限则拒绝生成残缺报告。
+
+用户随后明确要求继续 **HackRF 实测**，已经完成 [EXP-0008](../experiments/EXP-0008-hackrf-psd-snr-recheck/README.md) 的五段新 IQ、PSD、量程检查与约 8.8／10.6 dB 条件性信号／背景比。新 IQ 没有解码出 SLAC 或 V2GTP，旧 PCAP 也没有用于确认新突发的身份。两条路线的证据保持分别记录。

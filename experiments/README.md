@@ -18,4 +18,6 @@
 | EXP-0006 | [突发重复结构与条件性功率估算](EXP-0006-preamble-and-burst-power/README.md) | 已完成离线分析；有 5.12 µs 候选特征，约 8.3 dB 条件性比值；未解码 |
 | EXP-0007 | [全频段实时扫频显示](EXP-0007-live-fullband-sweep/README.md) | 已实测并启动；分时全景，未解码 |
 
+| EXP-0008 | [HackRF 新 IQ 的 PSD 与条件性 SNR 复测](EXP-0008-hackrf-psd-snr-recheck/README.md) | 五段新 IQ；约 8.8／10.6 dB 条件性比值；低频过载后重采；未解码 |
+
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

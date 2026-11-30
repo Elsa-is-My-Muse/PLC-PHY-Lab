@@ -1,0 +1,466 @@
+{
+  "schema": "plc-phy-lab.rf-recheck-results.v1",
+  "source": "hardware_iq",
+  "inputs_sha256": "77e00245a15993cac98fbce58dbd2cb1706aaf35b011e9488959af305df0d466",
+  "analysis_script_sha256": "89d25724bd3e68b480c0753807831133896b8d22cd777bf049e62c2b4ab6f631",
+  "sample_startup_exclusion_ms": 5,
+  "records": [
+    {
+      "id": "20MHz-if32-vga32",
+      "iq_file": "homeplug_20MHz_10MSps_att30_if32_vga32_20261130_160941_858253.cs8",
+      "input_sha256": "b5c8730a703f80d0d5740bcc04cf229c2a6d71765ecd031b3eb2e7582e4a0ef0",
+      "input_hash_verified": true,
+      "started_at_utc": "2026-11-30T08:09:41.860806+00:00",
+      "center_frequency_hz": 20000000.0,
+      "receiver": {
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "analog_bandwidth_hz": 8000000,
+        "external_attenuation_db_nominal": 30,
+        "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+        "rf_amplifier": "off",
+        "antenna_port_power": "off",
+        "protection_validation": "not_independently_verified"
+      },
+      "capture_quality": {
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "sample_continuity_independently_verified": false,
+        "status": "no_overruns_reported"
+      },
+      "sample_rate_hz": 10000000.0,
+      "sample_count": 20000000,
+      "duration_seconds": 2.0,
+      "plc_traffic_state": "not_confirmed_at_capture",
+      "analysis_quality": {
+        "rail_component_count_all": 35,
+        "rail_component_count_after_5ms": 0,
+        "rail_component_fraction_after_5ms": 0.0,
+        "startup_samples_excluded": 50000,
+        "fft_length": 1024,
+        "fft_overlap": 0,
+        "analyzed_samples": 19949568,
+        "trailing_unanalyzed_samples": 432,
+        "analog_linearity_independently_verified": false
+      },
+      "psd_unit": "dB re 1 sample-unit squared per Hz; not dBm/Hz",
+      "psd_status": "relative_psd_analog_linearity_unverified",
+      "conditional_power": {
+        "intervals_input_samples": {
+          "on": [
+            5610008,
+            5612008
+          ],
+          "before": [
+            5604448,
+            5606448
+          ],
+          "after": [
+            5615568,
+            5617568
+          ]
+        },
+        "sample_rate_hz": 10000000.0,
+        "window_selection": "Post-selected strongest energy candidate after 5 ms; 0.2 ms on; 0.2 ms backgrounds separated from candidate by 0.2 ms",
+        "method": "Welch Hann, 50% overlap, no detrend; equal mean of before/after linear PSD; 10log10((P_on-P_bg)/P_bg)",
+        "status": "conditional_estimate",
+        "background_consistency_screen_db": 1.0,
+        "conditional_signal_to_background_db": 8.75455475324716,
+        "diagnostic_primary": {
+          "nfft": 512,
+          "on_power_unit_squared": 0.0038158959146617154,
+          "background_power_unit_squared": 0.00044856950086145166,
+          "conditional_ratio_db": 8.75455475324716,
+          "before_only_ratio_db": 8.701486823395058,
+          "after_only_ratio_db": 8.80812336871899,
+          "before_after_background_difference_db": 0.09410153889503645,
+          "integrated_bandwidth_hz": 7890625.0,
+          "selected_fft_bins": 404
+        },
+        "fft_sensitivity": [
+          {
+            "nfft": 256,
+            "on_power_unit_squared": 0.003860955712873984,
+            "background_power_unit_squared": 0.00046046790376454155,
+            "conditional_ratio_db": 8.683418584890472,
+            "before_only_ratio_db": 8.597617005515463,
+            "after_only_ratio_db": 8.770530732030654,
+            "before_after_background_difference_db": 0.15229339993780397,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 202
+          },
+          {
+            "nfft": 512,
+            "on_power_unit_squared": 0.0038158959146617154,
+            "background_power_unit_squared": 0.00044856950086145166,
+            "conditional_ratio_db": 8.75455475324716,
+            "before_only_ratio_db": 8.701486823395058,
+            "after_only_ratio_db": 8.80812336871899,
+            "before_after_background_difference_db": 0.09410153889503645,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 404
+          },
+          {
+            "nfft": 1024,
+            "on_power_unit_squared": 0.0038383900371211765,
+            "background_power_unit_squared": 0.00044397396627784275,
+            "conditional_ratio_db": 8.834075702039781,
+            "before_only_ratio_db": 8.821025226758938,
+            "after_only_ratio_db": 8.847156391511897,
+            "before_after_background_difference_db": 0.02310866496677163,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 808
+          }
+        ],
+        "background_target_absence_verified": false,
+        "signal_identity_confirmed": false,
+        "plc_snr_db": null,
+        "modem_snr_db": null
+      },
+      "plc_snr_db": null,
+      "modem_snr_db": null,
+      "slac_decoded": false,
+      "v2gtp_decoded": false
+    },
+    {
+      "id": "6MHz-if32-vga32",
+      "iq_file": "homeplug_6MHz_10MSps_att30_if32_vga32_20261130_160943_944059.cs8",
+      "input_sha256": "0113e30afe984e87a8e29900ed60b4ea5a2d2e252412dc81e87c5bf28c2425c0",
+      "input_hash_verified": true,
+      "started_at_utc": "2026-11-30T08:09:43.944059+00:00",
+      "center_frequency_hz": 6000000.0,
+      "receiver": {
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "analog_bandwidth_hz": 8000000,
+        "external_attenuation_db_nominal": 30,
+        "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+        "rf_amplifier": "off",
+        "antenna_port_power": "off",
+        "protection_validation": "not_independently_verified"
+      },
+      "capture_quality": {
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "sample_continuity_independently_verified": false,
+        "status": "no_overruns_reported"
+      },
+      "sample_rate_hz": 10000000.0,
+      "sample_count": 20000000,
+      "duration_seconds": 2.0,
+      "plc_traffic_state": "not_confirmed_at_capture",
+      "analysis_quality": {
+        "rail_component_count_all": 24127096,
+        "rail_component_count_after_5ms": 24066722,
+        "rail_component_fraction_after_5ms": 0.6031759899749374,
+        "startup_samples_excluded": 50000,
+        "fft_length": 1024,
+        "fft_overlap": 0,
+        "analyzed_samples": 19949568,
+        "trailing_unanalyzed_samples": 432,
+        "analog_linearity_independently_verified": false
+      },
+      "psd_unit": "dB re 1 sample-unit squared per Hz; not dBm/Hz",
+      "psd_status": "rejected_digital_saturation",
+      "conditional_power": null,
+      "plc_snr_db": null,
+      "modem_snr_db": null,
+      "slac_decoded": false,
+      "v2gtp_decoded": false,
+      "snr_unavailable_reason": "High-gain digital saturation"
+    },
+    {
+      "id": "14MHz-if32-vga32",
+      "iq_file": "homeplug_14MHz_10MSps_att30_if32_vga32_20261130_160946_021338.cs8",
+      "input_sha256": "4cad78f0ec3482aeda453ffd7d42e2577382d8b889ac65e263d538726bfbbaa0",
+      "input_hash_verified": true,
+      "started_at_utc": "2026-11-30T08:09:46.021338+00:00",
+      "center_frequency_hz": 14000000.0,
+      "receiver": {
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "analog_bandwidth_hz": 8000000,
+        "external_attenuation_db_nominal": 30,
+        "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+        "rf_amplifier": "off",
+        "antenna_port_power": "off",
+        "protection_validation": "not_independently_verified"
+      },
+      "capture_quality": {
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "sample_continuity_independently_verified": false,
+        "status": "no_overruns_reported"
+      },
+      "sample_rate_hz": 10000000.0,
+      "sample_count": 20000000,
+      "duration_seconds": 2.0,
+      "plc_traffic_state": "not_confirmed_at_capture",
+      "analysis_quality": {
+        "rail_component_count_all": 39,
+        "rail_component_count_after_5ms": 0,
+        "rail_component_fraction_after_5ms": 0.0,
+        "startup_samples_excluded": 50000,
+        "fft_length": 1024,
+        "fft_overlap": 0,
+        "analyzed_samples": 19949568,
+        "trailing_unanalyzed_samples": 432,
+        "analog_linearity_independently_verified": false
+      },
+      "psd_unit": "dB re 1 sample-unit squared per Hz; not dBm/Hz",
+      "psd_status": "relative_psd_analog_linearity_unverified",
+      "conditional_power": {
+        "intervals_input_samples": {
+          "on": [
+            7749656,
+            7751656
+          ],
+          "before": [
+            7743584,
+            7745584
+          ],
+          "after": [
+            7755728,
+            7757728
+          ]
+        },
+        "sample_rate_hz": 10000000.0,
+        "window_selection": "Post-selected strongest energy candidate after 5 ms; 0.2 ms on; 0.2 ms backgrounds separated from candidate by 0.2 ms",
+        "method": "Welch Hann, 50% overlap, no detrend; equal mean of before/after linear PSD; 10log10((P_on-P_bg)/P_bg)",
+        "status": "inconclusive_background_changed",
+        "background_consistency_screen_db": 1.0,
+        "conditional_signal_to_background_db": null,
+        "diagnostic_primary": {
+          "nfft": 512,
+          "on_power_unit_squared": 0.0036973796971853587,
+          "background_power_unit_squared": 0.0011726428159833623,
+          "conditional_ratio_db": 3.330503769736826,
+          "before_only_ratio_db": 7.643944821068289,
+          "after_only_ratio_db": 0.21666595464078675,
+          "before_after_background_difference_db": -5.213350099337644,
+          "integrated_bandwidth_hz": 7890625.0,
+          "selected_fft_bins": 404
+        },
+        "fft_sensitivity": [
+          {
+            "nfft": 256,
+            "on_power_unit_squared": 0.0037423839995381347,
+            "background_power_unit_squared": 0.0011432488065908886,
+            "conditional_ratio_db": 3.5668811303354353,
+            "before_only_ratio_db": 7.543718977937899,
+            "after_only_ratio_db": 0.6739873528061269,
+            "before_after_background_difference_db": -4.887609816687325,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 202
+          },
+          {
+            "nfft": 512,
+            "on_power_unit_squared": 0.0036973796971853587,
+            "background_power_unit_squared": 0.0011726428159833623,
+            "conditional_ratio_db": 3.330503769736826,
+            "before_only_ratio_db": 7.643944821068289,
+            "after_only_ratio_db": 0.21666595464078675,
+            "before_after_background_difference_db": -5.213350099337644,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 404
+          },
+          {
+            "nfft": 1024,
+            "on_power_unit_squared": 0.0037446471793433373,
+            "background_power_unit_squared": 0.001389455460542829,
+            "conditional_ratio_db": 2.2918163573462587,
+            "before_only_ratio_db": 7.549888542304526,
+            "after_only_ratio_db": -1.6272126864640146,
+            "before_after_background_difference_db": -5.980749173800604,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 808
+          }
+        ],
+        "background_target_absence_verified": false,
+        "signal_identity_confirmed": false,
+        "plc_snr_db": null,
+        "modem_snr_db": null
+      },
+      "plc_snr_db": null,
+      "modem_snr_db": null,
+      "slac_decoded": false,
+      "v2gtp_decoded": false
+    },
+    {
+      "id": "26MHz-if32-vga32",
+      "iq_file": "homeplug_26MHz_10MSps_att30_if32_vga32_20261130_160948_104407.cs8",
+      "input_sha256": "bbd8f1d1e44181ee2e9b816f3b2f13d8bd26b871280af77bf0324df9a48de204",
+      "input_hash_verified": true,
+      "started_at_utc": "2026-11-30T08:09:48.104407+00:00",
+      "center_frequency_hz": 26000000.0,
+      "receiver": {
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "analog_bandwidth_hz": 8000000,
+        "external_attenuation_db_nominal": 30,
+        "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+        "rf_amplifier": "off",
+        "antenna_port_power": "off",
+        "protection_validation": "not_independently_verified"
+      },
+      "capture_quality": {
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "sample_continuity_independently_verified": false,
+        "status": "no_overruns_reported"
+      },
+      "sample_rate_hz": 10000000.0,
+      "sample_count": 20000000,
+      "duration_seconds": 2.0,
+      "plc_traffic_state": "not_confirmed_at_capture",
+      "analysis_quality": {
+        "rail_component_count_all": 33,
+        "rail_component_count_after_5ms": 0,
+        "rail_component_fraction_after_5ms": 0.0,
+        "startup_samples_excluded": 50000,
+        "fft_length": 1024,
+        "fft_overlap": 0,
+        "analyzed_samples": 19949568,
+        "trailing_unanalyzed_samples": 432,
+        "analog_linearity_independently_verified": false
+      },
+      "psd_unit": "dB re 1 sample-unit squared per Hz; not dBm/Hz",
+      "psd_status": "relative_psd_analog_linearity_unverified",
+      "conditional_power": {
+        "intervals_input_samples": {
+          "on": [
+            17757720,
+            17759720
+          ],
+          "before": [
+            17751136,
+            17753136
+          ],
+          "after": [
+            17764304,
+            17766304
+          ]
+        },
+        "sample_rate_hz": 10000000.0,
+        "window_selection": "Post-selected strongest energy candidate after 5 ms; 0.2 ms on; 0.2 ms backgrounds separated from candidate by 0.2 ms",
+        "method": "Welch Hann, 50% overlap, no detrend; equal mean of before/after linear PSD; 10log10((P_on-P_bg)/P_bg)",
+        "status": "conditional_estimate",
+        "background_consistency_screen_db": 1.0,
+        "conditional_signal_to_background_db": 10.59114375337008,
+        "diagnostic_primary": {
+          "nfft": 512,
+          "on_power_unit_squared": 0.0055849136100518506,
+          "background_power_unit_squared": 0.0004482940985734015,
+          "conditional_ratio_db": 10.59114375337008,
+          "before_only_ratio_db": 10.6507750592308,
+          "after_only_ratio_db": 10.53219195631796,
+          "before_after_background_difference_db": -0.10906504067525892,
+          "integrated_bandwidth_hz": 7890625.0,
+          "selected_fft_bins": 404
+        },
+        "fft_sensitivity": [
+          {
+            "nfft": 256,
+            "on_power_unit_squared": 0.00562581758401737,
+            "background_power_unit_squared": 0.0004633883103038989,
+            "conditional_ratio_db": 10.469090409527823,
+            "before_only_ratio_db": 10.707843934619765,
+            "after_only_ratio_db": 10.240821220543811,
+            "before_after_background_difference_db": -0.42858329807927925,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 202
+          },
+          {
+            "nfft": 512,
+            "on_power_unit_squared": 0.0055849136100518506,
+            "background_power_unit_squared": 0.0004482940985734015,
+            "conditional_ratio_db": 10.59114375337008,
+            "before_only_ratio_db": 10.6507750592308,
+            "after_only_ratio_db": 10.53219195631796,
+            "before_after_background_difference_db": -0.10906504067525892,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 404
+          },
+          {
+            "nfft": 1024,
+            "on_power_unit_squared": 0.005491256010471164,
+            "background_power_unit_squared": 0.00043949516893645703,
+            "conditional_ratio_db": 10.60488676632219,
+            "before_only_ratio_db": 10.542767065618243,
+            "after_only_ratio_db": 10.667761861523806,
+            "before_after_background_difference_db": 0.11499131422050446,
+            "integrated_bandwidth_hz": 7890625.0,
+            "selected_fft_bins": 808
+          }
+        ],
+        "background_target_absence_verified": false,
+        "signal_identity_confirmed": false,
+        "plc_snr_db": null,
+        "modem_snr_db": null
+      },
+      "plc_snr_db": null,
+      "modem_snr_db": null,
+      "slac_decoded": false,
+      "v2gtp_decoded": false
+    },
+    {
+      "id": "6MHz-if0-vga16",
+      "iq_file": "homeplug_6MHz_10MSps_att30_if0_vga16_20261130_161218_262105.cs8",
+      "input_sha256": "3e57c74f9d7e2e78a0eb649ee67517055198336aa59daf17f6282b5ac79c3e4f",
+      "input_hash_verified": true,
+      "started_at_utc": "2026-11-30T08:12:18.262105+00:00",
+      "center_frequency_hz": 6000000.0,
+      "receiver": {
+        "if_gain_db": 0,
+        "vga_gain_db": 16,
+        "analog_bandwidth_hz": 8000000,
+        "external_attenuation_db_nominal": 30,
+        "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+        "rf_amplifier": "off",
+        "antenna_port_power": "off",
+        "protection_validation": "not_independently_verified"
+      },
+      "capture_quality": {
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "sample_continuity_independently_verified": false,
+        "status": "no_overruns_reported"
+      },
+      "sample_rate_hz": 10000000.0,
+      "sample_count": 20000000,
+      "duration_seconds": 2.0,
+      "plc_traffic_state": "not_confirmed_at_capture",
+      "analysis_quality": {
+        "rail_component_count_all": 0,
+        "rail_component_count_after_5ms": 0,
+        "rail_component_fraction_after_5ms": 0.0,
+        "startup_samples_excluded": 50000,
+        "fft_length": 1024,
+        "fft_overlap": 0,
+        "analyzed_samples": 19949568,
+        "trailing_unanalyzed_samples": 432,
+        "analog_linearity_independently_verified": false
+      },
+      "psd_unit": "dB re 1 sample-unit squared per Hz; not dBm/Hz",
+      "psd_status": "relative_psd_analog_linearity_unverified",
+      "conditional_power": null,
+      "plc_snr_db": null,
+      "modem_snr_db": null,
+      "slac_decoded": false,
+      "v2gtp_decoded": false,
+      "snr_unavailable_reason": "No energy candidate after startup using diagnostic threshold; target signal and noise not separable"
+    }
+  ],
+  "simultaneous_fullband_capture": false,
+  "absolute_psd_calibrated": false,
+  "slac_decoded_from_rf": false,
+  "v2gtp_decoded_from_rf": false,
+  "limitations": [
+    "Sequential partial-band recordings, not one full-band waveform.",
+    "The 5 ms startup exclusion is a stated analysis choice, not a measured settling-time guarantee.",
+    "Strong events post-selected, no packet identity or synchronized modem logs.",
+    "Whole-cable coupling, receiver noise and interference contribute to every power estimate.",
+    "Different gains are not corrected to a common RF reference; no absolute dBm/Hz calibration.",
+    "No overruns reported does not prove continuous sampling or analog linearity."
+  ]
+}

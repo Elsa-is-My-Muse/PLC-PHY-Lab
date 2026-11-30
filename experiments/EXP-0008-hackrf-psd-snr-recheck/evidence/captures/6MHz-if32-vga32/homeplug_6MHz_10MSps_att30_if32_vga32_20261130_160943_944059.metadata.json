@@ -1,0 +1,33 @@
+{
+  "schema": "plc-phy-lab.capture.v1",
+  "created_at_utc": "2026-11-30T08:09:45.979000+00:00",
+  "source": "hardware",
+  "iq_file": "homeplug_6MHz_10MSps_att30_if32_vga32_20261130_160943_944059.cs8",
+  "format": "cs8",
+  "sample_rate_hz": 10000000.0,
+  "center_frequency_hz": 6000000.0,
+  "sample_count": 20000000,
+  "byte_count": 40000000,
+  "duration_seconds_from_sample_count": 2.0,
+  "sha256": "0113e30afe984e87a8e29900ed60b4ea5a2d2e252412dc81e87c5bf28c2425c0",
+  "receiver": {
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "analog_bandwidth_hz": 8000000,
+    "external_attenuation_db_nominal": 30,
+    "external_attenuation_evidence": "last_user_report_not_physically_reverified",
+    "rf_amplifier": "off",
+    "antenna_port_power": "off",
+    "protection_validation": "not_independently_verified"
+  },
+  "rf_power_calibration": "not_applied",
+  "notes": "Receive-only recheck; sequential subbands, not a simultaneous 2-30 MHz recording; traffic unconfirmed.",
+  "capture_started_at_utc": "2026-11-30T08:09:43.944059+00:00",
+  "capture_quality": {
+    "overruns_reported": 0,
+    "longest_overrun_bytes": 0,
+    "sample_continuity_independently_verified": false,
+    "status": "no_overruns_reported"
+  },
+  "plc_traffic_state": "not_confirmed_at_capture"
+}

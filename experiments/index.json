@@ -63,6 +63,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0007-live-fullband-sweep/README.md"
+    },
+    {
+      "id": "EXP-0008",
+      "slug": "hackrf-psd-snr-recheck",
+      "title": "HackRF 分频带 PSD 与条件性 SNR 复测",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0008-hackrf-psd-snr-recheck/README.md"
     }
   ]
 }

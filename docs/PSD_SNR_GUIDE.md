@@ -4,6 +4,8 @@
 
 进度补充：后续 [EXP-0006](../experiments/EXP-0006-preamble-and-burst-power/README.md) 已完成 16–24 MHz 的未标定 PSD 与约 8.3 dB 条件性信号／背景比估算；它仍不是已确认的 PLC／芯片 SNR。当前实时扫频窗口显示的是相对 FFT-bin dB，不能直接作为 PSD 密度。SLAC／V2GTP 的本机解析支持与实际报文来源见 [能力核查](PROTOCOL_CAPTURE.md)。
 
+最新复测：[EXP-0008](../experiments/EXP-0008-hackrf-psd-snr-recheck/README.md) 新采五段 IQ，16–24 MHz 约 8.8 dB、22–30 MHz 约 10.6 dB，均为条件性信号／背景比。10–18 MHz 因前后背景不一致不报告；2–10 MHz 高增益严重触轨，降为 IF0／VGA16 后重采但没有分离出可用突发。PSD 仍未标定，SLAC／V2GTP 射频解码仍未完成。
+
 ## 1. 电脑与接收链连接
 
 电脑通过 **USB** 连接 HackRF。射频信号只送入 HackRF 的 **ANTENNA** 端口。

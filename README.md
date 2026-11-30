@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> 当前没有实现标准 HomePlug Green PHY 解码。2026-11-30 已归档十一段真实 HackRF IQ；最新 [移除 10 dB 衰减后的接收](experiments/EXP-0005-attenuation-30db-reception/README.md) 在 6–14 MHz 和 16–24 MHz 观察到更清楚的宽带突发，尚未确认 PLC／SLAC 身份或给出 PLC SNR。原始 IQ 留在本地，PSD、元数据、日志及分析脚本可公开复核；离线示例另使用明确标注的合成信号。
+> 当前没有实现标准 HomePlug Green PHY 解码。2026-11-30 已归档十六段真实 HackRF IQ；最新 [移除 10 dB 衰减后的接收](experiments/EXP-0005-attenuation-30db-reception/README.md) 在 6–14 MHz 和 16–24 MHz 观察到更清楚的宽带突发，尚未确认 PLC／SLAC 身份或给出 PLC SNR。原始 IQ 留在本地，PSD、元数据、日志及分析脚本可公开复核；离线示例另使用明确标注的合成信号。
 
 2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
@@ -18,7 +18,8 @@
 - [实时查看 2–30／2–40 MHz 全频段扫频](sdr/live/README.md)
 - [整根充电电缆穿环：取样原理与接法确认](docs/reading/WHOLE_CABLE_COUPLING.md)
 - [实验目录与状态](experiments/README.md)
-- [最新实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
+- [最新 HackRF 复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
+- [前期实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
 - [最新日志：设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
@@ -32,16 +33,16 @@
 | --- | --- | --- |
 | 五件现有器材型号 | 2026-11-30 用户确认 | 耦合器明确为 -S，说明书标注 2–40 MHz；实测频响与电平待核验 |
 | 夹环取样方式 | 2026-11-30 用户补充确认 | 整根充电电缆含 CP／PE 一起穿环；闭合、位置及每次采集时状态尚未独立核验 |
-| Windows 识别 HackRF One，定时 IQ 接收 | 2026-11-30 已实测归档 | 共十一段 cs8；最新 30 dB 配置下，20 MHz／IF32／VGA32 的 2 s 记录未报告溢出，10 MHz 对照记录有溢出，须逐项检查 |
+| Windows 识别 HackRF One，定时 IQ 接收 | 2026-11-30 已实测归档 | 共十六段 cs8；最新 30 dB 配置下，20 MHz／IF32／VGA32 的 2 s 记录未报告溢出，10 MHz 对照记录有溢出，须逐项检查 |
 | 外部衰减变化与突发可见性 | 已观察，原因未完全确定 | 30 dB 新记录中宽带突发明显；与旧 40 dB 记录相隔约 1.5 小时，不能当作受控插损或 SNR 测量 |
 | 频谱／瀑布界面观察 | 会话记录导入 | 当时 ANTENNA 仍盖防尘帽，不能据此认定接收到 PLC |
 | 分频段频谱、定时 IQ 流程 | 已整理 | 源文件随仓库提供；编译检查见学习日志 |
 | 全频段实时频谱／瀑布图 | 已实测并启动 | 分时扫频显示 2–30／2–40 MHz；不能同时捕获整频段同一帧，未解码协议 |
-| SLAC／V2GTP 解析工具 | 本机 Wireshark 字段支持已核对 | 尚无本次会话 PCAP 或已确认的 PLC 主机接口，未完成实际协议解码 |
+| SLAC／V2GTP 解析工具 | 已有旧 PCAP 离线解析验证 | 与新 IQ 不同步；HackRF 射频解码未实现，当前 PLC 主机接口待确认 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
 | PLC 信号确认、绝对功率标定、PHY 解码 | 待实验 | 已有候选重复结构；尚无模板／帧控制／协议解码或同步日志验证 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
-| 分频带信号／背景比 | 已完成有条件估算 | 16–24 MHz 内，最清楚突发约 8.3 dB；未经 PLC 身份、代表性噪声与模拟线性确认，芯片 SNR 仍未知 |
+| 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
 ## 五分钟离线运行
 

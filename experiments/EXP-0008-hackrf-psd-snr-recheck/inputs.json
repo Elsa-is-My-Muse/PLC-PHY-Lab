@@ -1,0 +1,71 @@
+{
+  "schema": "plc-phy-lab.rf-recheck-analysis-inputs.v1",
+  "records": [
+    {
+      "id": "20MHz-if32-vga32",
+      "metadata": "experiments/EXP-0008-hackrf-psd-snr-recheck/evidence/captures/20MHz-if32-vga32/homeplug_20MHz_10MSps_att30_if32_vga32_20261130_160941_858253.metadata.json",
+      "intervals": {
+        "on": [
+          5610008,
+          5612008
+        ],
+        "before": [
+          5604448,
+          5606448
+        ],
+        "after": [
+          5615568,
+          5617568
+        ]
+      }
+    },
+    {
+      "id": "6MHz-if32-vga32",
+      "metadata": "experiments/EXP-0008-hackrf-psd-snr-recheck/evidence/captures/6MHz-if32-vga32/homeplug_6MHz_10MSps_att30_if32_vga32_20261130_160943_944059.metadata.json",
+      "intervals": null,
+      "snr_unavailable_reason": "High-gain digital saturation"
+    },
+    {
+      "id": "14MHz-if32-vga32",
+      "metadata": "experiments/EXP-0008-hackrf-psd-snr-recheck/evidence/captures/14MHz-if32-vga32/homeplug_14MHz_10MSps_att30_if32_vga32_20261130_160946_021338.metadata.json",
+      "intervals": {
+        "on": [
+          7749656,
+          7751656
+        ],
+        "before": [
+          7743584,
+          7745584
+        ],
+        "after": [
+          7755728,
+          7757728
+        ]
+      }
+    },
+    {
+      "id": "26MHz-if32-vga32",
+      "metadata": "experiments/EXP-0008-hackrf-psd-snr-recheck/evidence/captures/26MHz-if32-vga32/homeplug_26MHz_10MSps_att30_if32_vga32_20261130_160948_104407.metadata.json",
+      "intervals": {
+        "on": [
+          17757720,
+          17759720
+        ],
+        "before": [
+          17751136,
+          17753136
+        ],
+        "after": [
+          17764304,
+          17766304
+        ]
+      }
+    },
+    {
+      "id": "6MHz-if0-vga16",
+      "metadata": "experiments/EXP-0008-hackrf-psd-snr-recheck/evidence/captures/6MHz-if0-vga16/homeplug_6MHz_10MSps_att30_if0_vga16_20261130_161218_262105.metadata.json",
+      "intervals": null,
+      "snr_unavailable_reason": "No energy candidate after startup using diagnostic threshold; target signal and noise not separable"
+    }
+  ]
+}

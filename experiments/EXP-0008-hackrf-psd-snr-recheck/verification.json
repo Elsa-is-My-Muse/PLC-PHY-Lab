@@ -1,0 +1,19 @@
+{
+  "schema": "plc-phy-lab.recheck-verification.v1",
+  "verified_on": "2026-11-30",
+  "raw_capture_count": 5,
+  "complex_samples_per_capture": 20000000,
+  "bytes_per_capture": 40000000,
+  "all_input_hashes_verified": true,
+  "all_captures_reported_zero_overruns": true,
+  "independent_sample_continuity_verified": false,
+  "startup_analysis_exclusion_ms": 5,
+  "replay_five_record_results_identical": true,
+  "analysis_script_and_inputs_hashes_verified": true,
+  "tests_passed": 49,
+  "project_checks_passed": true,
+  "html_preview_visually_inspected": true,
+  "sweep_viewer_restored": true,
+  "slac_decoded_from_hackrf": false,
+  "v2gtp_decoded_from_hackrf": false
+}
