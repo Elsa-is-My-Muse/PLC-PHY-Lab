@@ -1,0 +1,57 @@
+{
+  "schema": "plc-phy-lab.reference-verification.v1",
+  "verified_date": "2026-11-30",
+  "primary_specification": {
+    "file": "homeplug_av11.pdf",
+    "url": "https://docbox.etsi.org/Reference/homeplug_av11/homeplug_av11_specification_final_public.pdf",
+    "bytes": 9586936,
+    "sha256": "8e0e119df9e716dc7e15090a30eaa446eea39e1d2e2eec177156a1eb04e01da2",
+    "title": "HomePlug AV Specification Version 1.1",
+    "cover_date": "2007-05-21",
+    "pdf_pages": 677,
+    "inspected_pdf_page_numbers_1_based": [
+      1,
+      64,
+      92,
+      93,
+      94,
+      95
+    ],
+    "used_sections": [
+      "Table 3-2 (printed p.32)",
+      "3.6.1 (printed pp.60-62)"
+    ],
+    "is_green_phy_specific_specification": false,
+    "redistributed_in_repository": false
+  },
+  "author_implementation": {
+    "repository": "https://github.com/roeebar/gr-plc",
+    "observed_tree_commit": "168147c2026761227fc6ae2e0ec23d4c7d86a069",
+    "retrieved_files": [
+      {
+        "file": "gr_plc_readme.md",
+        "url": "https://raw.githubusercontent.com/roeebar/gr-plc/master/README.md",
+        "bytes": 2100,
+        "sha256": "5a9a7c2a1a950b7b89bf0febc0b7ed0f1bba3a3026eb34791bc820c4e255e372"
+      },
+      {
+        "file": "phy_service.cc",
+        "url": "https://raw.githubusercontent.com/roeebar/gr-plc/master/lib/lightplc/phy_service.cc",
+        "bytes": 91661,
+        "sha256": "ddec48925c4b14a3cd7a1f94416f475a9073f624080b1c3ee8b96dfad9990247"
+      },
+      {
+        "file": "phy_service.h",
+        "url": "https://raw.githubusercontent.com/roeebar/gr-plc/master/lib/lightplc/phy_service.h",
+        "bytes": 12131,
+        "sha256": "8111970db7c16ddcd01a21f8c57d7e8eb328ee9b99679a397b125983cc2c1711"
+      }
+    ],
+    "scope": "Reading context only; no source code copied into implementation"
+  },
+  "scipy_method_reference": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.resample_poly.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html"
+  ],
+  "retrieval_method": "Primary files downloaded directly over HTTPS; generic web tool returned no usable content"
+}

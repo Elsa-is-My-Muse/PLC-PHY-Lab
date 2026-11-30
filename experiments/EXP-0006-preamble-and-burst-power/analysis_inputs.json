@@ -1,0 +1,29 @@
+{
+  "schema": "plc-phy-lab.repetition-inputs.v1",
+  "metadata": "experiments/EXP-0005-attenuation-30db-reception/evidence/20MHz-if32-vga32/homeplug_20MHz_10MSps_att30_if32_vga32_20261130_142426_161545.metadata.json",
+  "energy_summary": "experiments/EXP-0005-attenuation-30db-reception/evidence/20MHz-if32-vga32/continuous_summary.json",
+  "raw_directory": "data/raw",
+  "candidate_selection": "All 15 strongest energy candidates already selected in EXP-0005; exploratory, not an independent detection test",
+  "padding_input_samples": 3000,
+  "adjacent_control_gap_input_samples": 500,
+  "resample_up": 5,
+  "resample_down": 4,
+  "resample_window": ["kaiser", 5.0],
+  "resample_padtype": "constant",
+  "correlation_lag_samples": 64,
+  "correlation_width_samples": 128,
+  "correlation_boundary_guard_samples": 32,
+  "nearby_lag_scan_samples": [50, 78],
+  "native_lag_scan_samples": [40, 62],
+  "synthetic_seed": 20261130,
+  "power_intervals_input_samples": {
+    "on": [2540000, 2543000],
+    "before": [2536000, 2538000],
+    "after": [2544000, 2546000]
+  },
+  "power_interval_selection": "Manually selected after viewing the strongest burst; on 254.00-254.30 ms, backgrounds 253.60-253.80 ms and 254.40-254.60 ms; background target absence unproven",
+  "power_rf_band_hz": [16000000, 24000000],
+  "power_exclude_center_half_width_hz": 50000,
+  "power_primary_nfft": 512,
+  "power_sensitivity_nfft": [256, 512, 1024]
+}

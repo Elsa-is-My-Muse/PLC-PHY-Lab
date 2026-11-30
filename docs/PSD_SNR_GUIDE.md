@@ -159,6 +159,14 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 
 上述计划建立时尚未改变接线或新增采集。随后用户报告移除 10 dB 衰减器，已执行 [EXP-0005](../experiments/EXP-0005-attenuation-30db-reception/README.md)：标称 30 dB、相同 IF32／VGA32 下看到反复宽带突发，10／20 MHz 最大窗分别高于记录功率中位数约 6.65／9.79 dB。这些是能量描述，不是 SNR；新旧记录不同步，尚未完成受控 40／30／40 dB 对照。PLC SNR 仍为 null，原始历史元数据保持不变。
 
+## 7. 已取得的条件性估算：2026-11-30
+
+[EXP-0006](../experiments/EXP-0006-preamble-and-burst-power/README.md) 对 30 dB、20 MHz 中心、10 MS/s 的无溢出报告记录做离线分析。15 个所选强事件有 5.12 µs 重复特征，与 HomePlug AV 前导时间相符；没有解出 Green PHY 或 SLAC。
+
+最清楚事件中，手选 254.00–254.30 ms 作为突发内部，253.60–253.80 ms 和 254.40–254.60 ms 作为候选背景。频带 16–24 MHz、排除中心 ±50 kHz，用 512 点 Hann Welch 计算前后背景 PSD 的线性平均后，`10 log10((P_on-P_bg)/P_bg)` 约为 **8.35 dB**；改用前／后背景及 256／512／1024 点 FFT 后为 8.23–8.56 dB。
+
+这个结果应称为**该接收链和子频带内的条件性信号／背景比**，可用于学习功率扣除方法；不是芯片端 PLC SNR、完整带宽测量或置信区间。背景仍可能包含目标泄漏、其他干扰和接收机本底；模拟链线性未独立核验。当前 `plc_snr_db`、`modem_snr_db` 仍为空。实验提供确切样本区间、完整输入散列、背景对照和 PSD 图，避免把此前最大能量窗减中位数的 9.79 dB 混为 SNR。
+
 ## 方法依据
 
 - [HackRF One 规格与最大输入](https://hackrf.readthedocs.io/en/latest/hackrf_one.html)

@@ -45,6 +45,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0005-attenuation-30db-reception/README.md"
+    },
+    {
+      "id": "EXP-0006",
+      "slug": "preamble-and-burst-power",
+      "title": "突发重复结构与条件性功率估算",
+      "status": "completed",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0006-preamble-and-burst-power/README.md"
     }
   ]
 }
