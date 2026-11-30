@@ -1,0 +1,34 @@
+{
+  "schema": "plc-phy-lab.capture.v1",
+  "created_at_utc": "2026-11-30T04:42:21.348133+00:00",
+  "source": "hardware",
+  "iq_file": "homeplug_10MHz_10MSps_if16_vga16_20261130_124219_295609.cs8",
+  "format": "cs8",
+  "sample_rate_hz": 10000000.0,
+  "center_frequency_hz": 10000000.0,
+  "sample_count": 20000000,
+  "byte_count": 40000000,
+  "duration_seconds_from_sample_count": 2.0,
+  "sha256": "2613403c144b12e62c565f0316ac24d6c467196ff7515483d4b1e0902eaec2f1",
+  "receiver": {
+    "if_gain_db": 16,
+    "vga_gain_db": 16,
+    "analog_bandwidth_hz": 8000000,
+    "external_attenuation_db_nominal": 40,
+    "external_attenuation_evidence": "user_reports_previous_instructed_chain_connected",
+    "rf_amplifier": "off",
+    "antenna_port_power": "off",
+    "protection_validation": "not_recorded"
+  },
+  "rf_power_calibration": "not_applied",
+  "notes": "Two-second RX during user-reported PLC communication, IF16/VGA16. External chain unchanged; no synchronized modem evidence. PLC signal identity requires analysis.",
+  "capture_started_at_utc": "2026-11-30T04:42:19.295609+00:00",
+  "plc_traffic_state": "user_reports_communication_active",
+  "traffic_evidence": "user_report_before_capture; no_synchronized_modem_log",
+  "capture_quality": {
+    "overruns_reported": 0,
+    "longest_overrun_bytes": 0,
+    "sample_continuity_independently_verified": false,
+    "status": "no_overruns_reported"
+  }
+}

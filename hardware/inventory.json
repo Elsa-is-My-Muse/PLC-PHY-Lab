@@ -8,10 +8,12 @@
       "quantity": 1,
       "ownership": "user_confirmed",
       "model": "HackRF One",
-      "model_status": "reported_by_device_in_prior_session",
+      "model_status": "reported_by_device",
       "firmware_reported": "2024.02.1",
       "calibration_status": "unknown",
-      "user_confirmed_on": "2026-11-30"
+      "user_confirmed_on": "2026-11-30",
+      "last_device_check_on": "2026-11-30",
+      "latest_capture_evidence": "experiments/EXP-0003-first-archived-iq/README.md"
     },
     {
       "id": "coupler-01",
@@ -92,7 +94,10 @@
       "connectors_proposed": [
         "BNC male to SMA male",
         "SMA female to SMA male"
-      ]
+      ],
+      "connection_status": "user_reported_connected",
+      "connection_reported_on": "2026-11-30",
+      "details_status": "not_individually_inventoried_or_verified"
     }
   ]
 }

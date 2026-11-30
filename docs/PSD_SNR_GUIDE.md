@@ -1,6 +1,6 @@
 # 用现有硬件测 PSD 与分频带 SNR
 
-日期：2026-11-30。设备为 HackRF One、MICU300A-S（-S，随件说明书标注 2–40 MHz）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。下面提供操作方法；尚未记录真实 PLC 的 PSD 或 SNR 结果。
+日期：2026-11-30。设备为 HackRF One、MICU300A-S（-S，随件说明书标注 2–40 MHz）、VLM-33W-2W-S+、VAT-30A+ 与 VAT-10A+。下面提供操作方法；已归档真实 HackRF IQ 与 PSD，见 [首次实验](../experiments/EXP-0003-first-archived-iq/README.md)，其中 PLC 身份尚未确认，也没有实测 PLC SNR。
 
 ## 1. 电脑与接收链连接
 
@@ -76,6 +76,22 @@ $out = Join-Path 'data/processed' ([System.IO.Path]::GetFileNameWithoutExtension
 
 若需要 **dBm/Hz**，必须用已知电平源标定所选频率和增益下的接收链，说明参考面。填写“外接 40 dB”或把图整体抬高 40 dB，并不会自动得到 CP–PE 的绝对 PSD。
 
+## 3.1 本机首次采集与溢出处理
+
+2026-11-30 已执行 [EXP-0003](../experiments/EXP-0003-first-archived-iq/README.md)。实际使用原生 `hackrf_transfer` 接收 `cs8`，而非上节 GNU Radio 的 `cf32_le`：20 MS/s、20 MHz 模拟带宽、0.25 s 记录了 10,000,000 字节，但日志最终报告 40 次溢出。
+
+随后仅将采样率降到 **10 MS/s**、模拟带宽降到 **8 MHz**，中心仍为 10 MHz，IF／VGA 仍为 0，RF 放大与天线口供电关闭。0.25 s 得到 2,500,000 复样本、5,000,000 字节，日志未报告溢出。可复现命令、两次元数据、完整控制台与 PSD 见实验附件。仓库 GRC 模板仍保留其显式 20 MS/s 默认值，使用时按本机连续性检查结果调整。
+
+10 MS/s、10 MHz 中心频率对应数字采样区间 5–15 MHz；在 8 MHz 模拟滤波设置下先关注约 6–14 MHz，边缘响应未标定。这是更窄的分频段记录，不能用于完整 2–30 MHz 帧恢复。没有溢出报告仍不等于独立验证无丢样。
+
+本次图中主要为噪声底与中心频率处的峰，尚未确认 PLC 突发，未计算 SNR。下一次需要覆盖已知的通信事件；不要直接把这段数据当作 PLC 信号或确认无通信的噪声基线。
+## 3.2 用户确认正在通信后的增益与短窗复核
+
+[EXP-0004](../experiments/EXP-0004-active-plc-reception/README.md) 在用户明确报告正在 PLC 通信后，又采集了 1 s 零增益、2 s IF16／VGA16、2 s IF32／VGA32（均中心 10 MHz），以及中心 20 MHz 的 2 s IF32／VGA32 记录。没有改变外接衰减、开启 RF 放大或天线口供电。10 MHz 的两个 2 s 记录未报告溢出；1 s 零增益段报告 1 次，20 MHz 段报告 5 次。
+
+完整 Welch PSD 与稀疏时频概要应分别理解：当前 `analyze_iq` 的平均 PSD 使用全部已分析样本，但时频图最多抽取 256 个短窗，短暂事件可能在概要图里漏掉。实验另附 [连续短窗诊断脚本](../experiments/EXP-0004-active-plc-reception/analyze_continuous.py)，使用相邻 1024 点 FFT 覆盖每个完整时间窗，再按线性功率合并显示；参数、未纳入的末尾样本及能量筛选阈值均写入摘要。
+
+10 MHz、IF32／VGA32 中唯一超过整段带内中位数 +3 dB 的窗出现在 0–0.1024 ms，可能与采集启动有关，不能据此认定 PLC。20 MHz 也有来源未定的短时能量变化，且有溢出。两者目前都未给出 PLC SNR；不得把功率百分位差、最大值减最小值或能量筛选阈值解释为 SNR。
 ## 4. 用同一记录估计 SNR
 
 本项目新工具 [estimate_snr.py](../tools/estimate_snr.py) 读取一个 IQ 文件里的两个手选时间区间：

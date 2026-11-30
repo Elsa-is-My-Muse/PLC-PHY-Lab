@@ -1,0 +1,30 @@
+{
+  "source": "hardware",
+  "capture_program": "hackrf_transfer 2024.02.1",
+  "iq_file": "homeplug_10MHz_20MSps_20261130_122934_161431.cs8",
+  "started_at_utc": "2026-11-30T04:29:34.161678+00:00",
+  "finished_at_utc": "2026-11-30T04:29:34.457691+00:00",
+  "process_elapsed_seconds": 0.296,
+  "return_code": 0,
+  "requested_complex_samples": 5000000,
+  "expected_bytes": 10000000,
+  "actual_bytes": 10000000,
+  "sample_rate_hz": 20000000,
+  "center_frequency_hz": 10000000,
+  "analog_bandwidth_hz": 20000000,
+  "format": "cs8",
+  "if_gain_db": 0,
+  "vga_gain_db": 0,
+  "rf_amplifier": "off",
+  "antenna_port_power": "off",
+  "console_file": "homeplug_10MHz_20MSps_20261130_122934_161431.console.txt",
+  "cp_pe_connection": "user_reported_connected_not_independently_verified",
+  "plc_traffic_state": "unknown",
+  "protection_validation": "not_recorded",
+  "capture_quality": {
+    "overruns_reported": 40,
+    "longest_overrun_bytes": 10304,
+    "sample_continuity_independently_verified": false,
+    "status": "overruns_reported"
+  }
+}

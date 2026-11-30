@@ -1,0 +1,36 @@
+{
+  "schema": "plc-phy-lab.analysis.v1",
+  "source": "hardware",
+  "iq_file": "homeplug_10MHz_10MSps_if0_vga0_20261130_124022_825750.cs8",
+  "format": "cs8",
+  "sample_rate_hz": 10000000.0,
+  "center_frequency_hz": 10000000.0,
+  "total_samples": 10000000,
+  "analyzed_samples": 10000000,
+  "analyzed_duration_seconds": 1.0,
+  "analyzed_region": "start_of_file",
+  "psd_unit": "dB re 1 sample-unit squared per Hz; uncalibrated",
+  "psd_method": "two-sided Welch; periodic Hann window; 50 percent overlap; detrend disabled",
+  "fft_length": 4096,
+  "fft_bin_spacing_hz": 2441.40625,
+  "psd_integral_unit_squared": 0.00031650711275224097,
+  "peak_rf_frequency_hz": 10000000.0,
+  "input_sha256_from_metadata": "9e7505a504a359b45546c77b26b0a7ec349f52d4c46a7879d02872c9aadd0d56",
+  "input_hash_verified": true,
+  "rf_power_calibration": "not_applied",
+  "statistics": {
+    "mean_power_unit_squared": 0.00031648778076171874,
+    "rms_sample_units": 0.017790103450000472,
+    "peak_magnitude_sample_units": 0.024705294220065465,
+    "papr_db": 2.8522311365010293,
+    "dc_i_sample_units": -0.0172678125,
+    "dc_q_sample_units": -0.0010463734375,
+    "near_unit_component_fraction": 0.0
+  },
+  "limitations": [
+    "This is not a HomePlug decoder or calibrated RF power meter.",
+    "Sample-domain PAPR depends on the selected interval, noise and idle time.",
+    "Near-unit components alone do not establish ADC clipping.",
+    "File integrity does not establish absence of capture sample drops."
+  ]
+}

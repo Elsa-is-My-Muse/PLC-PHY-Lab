@@ -1,0 +1,21 @@
+call hackrf_set_sample_rate(20000000 Hz/20.000 MHz)
+call hackrf_set_baseband_filter_bandwidth(20000000 Hz/20.000 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(10000000 Hz/10.000 MHz)
+call hackrf_set_amp_enable(0)
+call hackrf_set_antenna_enable(0)
+samples_to_xfer 5000000/5Mio
+Stop with Ctrl-C
+10.2 MiB / 0.262 sec = 39.0 MiB/second, average power -33.2 dBfs, 24960 bytes free in buffer, 39 overruns, longest 10304 bytes
+
+Exiting...
+Total time: 0.26341 s
+hackrf_stop_rx() done
+Transfer statistics:
+10289152 bytes transferred by M0
+10256384 bytes transferred by M4
+40 overruns, longest 10304 bytes
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit

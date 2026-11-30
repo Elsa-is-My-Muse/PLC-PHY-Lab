@@ -23,10 +23,19 @@
       "id": "EXP-0003",
       "slug": "first-archived-iq",
       "title": "首次带元数据的定时 IQ 归档",
-      "status": "planned",
+      "status": "completed",
       "recorded_date": "2026-11-25",
-      "performed_date": null,
+      "performed_date": "2026-11-30",
       "path": "EXP-0003-first-archived-iq/README.md"
+    },
+    {
+      "id": "EXP-0004",
+      "slug": "active-plc-reception",
+      "title": "PLC 通信期间的增益与分频段接收",
+      "status": "inconclusive",
+      "recorded_date": "2026-11-30",
+      "performed_date": "2026-11-30",
+      "path": "EXP-0004-active-plc-reception/README.md"
     }
   ]
 }
