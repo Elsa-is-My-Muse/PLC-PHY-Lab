@@ -1,0 +1,563 @@
+{
+  "schema": "plc-phy-lab.expanded-slac-search.v1",
+  "source": "local_recovered_HackRF_IQ",
+  "sample_rate_hz": 10000000,
+  "runs": [
+    {
+      "name": "event-00000",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "management_exported": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -50.1026638218025,
+      "candidate_manifest_sha256": "8d0f709073129ea7f47ef5ab924ef29468ecbb333e07789beb161ece784b1160",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00006",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -924.4460612514333,
+      "candidate_manifest_sha256": "d0599fb5f1e02cdc2795d6515d39cc38b337aaa1b53c72c2ce056c94de8d4db5",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00008",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -913.2959945510111,
+      "candidate_manifest_sha256": "8fabbe9d5e1cd0b90aadefa17e121b757b8b7825a25e860d6cc5709f23f0ebf3",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00010",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -1007.7911423437013,
+      "candidate_manifest_sha256": "345919dd7a0cdc7e4b5bac7aee0b537361a633f9991c02e0509adfbe87a46d94",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00011",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "management_exported": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -733.3039668421495,
+      "candidate_manifest_sha256": "c1cd7badf455f2d60ef378d1e8b72c740f0ac369d7e05b4e4674704da7868320",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00012",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -553.6436348792331,
+      "candidate_manifest_sha256": "9951b9aeda608c0caa6b59be811105c1a7f695811d0cd208fb0de6b5c02abe65",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00014",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -331.6387308910388,
+      "candidate_manifest_sha256": "14bd19f7c380348afb127ac240de3a8e029f0a7a1d92efd9643bb25546db7a79",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00016",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -1158.3048989708057,
+      "candidate_manifest_sha256": "c85d1c847137813036a57e424abffe7abc5641c7b5ebe7290f63db8a76ac4d5f",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00017",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -851.9620971051276,
+      "candidate_manifest_sha256": "5c7de8df2df44926affabf7ffbb27e014120f748079815bc828fa253030087f1",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00019",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "management_exported": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": 65.59479354685628,
+      "candidate_manifest_sha256": "0a403a946f362f15d9cd0351de703c20dc878367e93133381c4053b0823070b6",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00021",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -386.53874330601593,
+      "candidate_manifest_sha256": "c11949fe374c6a54171febc4fe517c4abdca3e50a9f019c2c90a3a8088295642",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    },
+    {
+      "name": "event-00023",
+      "run_complete": true,
+      "completion_reason": "selected_scope_processed",
+      "candidates_processed": 1,
+      "stage_counts": {
+        "payload_crc_failure": 1
+      },
+      "time_limit_reached": false,
+      "preamble_radius_us": 8.0,
+      "cpo_mode": "fc-cp",
+      "fc_cp_adjust_hz": -710.5050448837574,
+      "candidate_manifest_sha256": "9b3d80c432e1908de600d17cca5c23b2262429ff0130ae9dd2c67588dc3fdad7",
+      "decoder_source_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+      "payload_cp_refine": false,
+      "keep_symbol_tail": false,
+      "qpsk_phase_track": true,
+      "nmk_available_in_memory": false,
+      "nek_available_in_memory": false
+    }
+  ],
+  "candidate_attempts": 12,
+  "verified_management_decodes": 3,
+  "overlapping_decodes_removed": 0,
+  "exported_management_records": 3,
+  "exported_slac_records": 3,
+  "distinct_ethernet_contents": 3,
+  "distinct_slac_contents": 3,
+  "by_type": [
+    {
+      "message_name": "CM_MNBC_SOUND.IND",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_SLAC_MATCH.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_SLAC_PARM.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    }
+  ],
+  "frames": [
+    {
+      "candidate": "event-00000/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "source_file": "segment-000011.cs8",
+      "source_sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb",
+      "preamble_stream_sample": 599666625,
+      "saved_sample_seconds": 59.9666625,
+      "management_type": "0x6064",
+      "message_name": "CM_SLAC_PARM.REQ",
+      "is_slac": true,
+      "ethernet_sha256": "2612307b4dde70286e556d65aa457371795acaff2f9b062b062466c96ae1ecc2",
+      "ethernet_length": 60,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "sender_role": "PEV",
+      "direction": "PEV_to_broadcast"
+    },
+    {
+      "candidate": "event-00011/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 601586482,
+      "saved_sample_seconds": 60.1586482,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "a1a902c35f1543807cdb565408483aa337fbbf70c7d0eefb8ca3cde1729ed0aa",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "sender_role": "PEV",
+      "direction": "PEV_to_EVSE"
+    },
+    {
+      "candidate": "event-00019/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "source_file": "segment-000012.cs8",
+      "source_sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13",
+      "preamble_stream_sample": 602093171,
+      "saved_sample_seconds": 60.2093171,
+      "management_type": "0x607c",
+      "message_name": "CM_SLAC_MATCH.REQ",
+      "is_slac": true,
+      "ethernet_sha256": "4e621ea42e545b716c4dedcb3f30de43a9f73c5d4b9db81c8d785f2a8594ec27",
+      "ethernet_length": 85,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "sender_role": "PEV",
+      "direction": "PEV_to_EVSE"
+    }
+  ],
+  "attempts": [
+    {
+      "candidate": "event-00000/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 599666625,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null,
+      "candidate_score": 0.7352421124462837,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.5056991312517644
+    },
+    {
+      "candidate": "event-00006/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 600833289,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.4277886344272502,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.46681412000390093
+    },
+    {
+      "candidate": "event-00008/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601093175,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.42246728812876894,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.43603979990772634
+    },
+    {
+      "candidate": "event-00010/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601353334,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.42334880947517106,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.4351642973351457
+    },
+    {
+      "candidate": "event-00011/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601586482,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null,
+      "candidate_score": 0.7262410454411087,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.4941804881670754
+    },
+    {
+      "candidate": "event-00012/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601612393,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.445023032501644,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.3975445827503588
+    },
+    {
+      "candidate": "event-00014/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601688649,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.4337426358975472,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.4947566793855674
+    },
+    {
+      "candidate": "event-00016/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601950298,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.445813255583062,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.4056061444621182
+    },
+    {
+      "candidate": "event-00017/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 601999074,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.42727645051431806,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.4328099183430619
+    },
+    {
+      "candidate": "event-00019/event-00000",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 602093171,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": true,
+      "stage": "management_exported",
+      "error_class": null,
+      "candidate_score": 0.6264287228545551,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.5430987420539785
+    },
+    {
+      "candidate": "event-00021/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 603534879,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.4331985768511943,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.39949529349234925
+    },
+    {
+      "candidate": "event-00023/event-00000",
+      "source_terminal_id": 1,
+      "destination_terminal_id": 2,
+      "encryption_key_select": 15,
+      "preamble_stream_sample": 603588469,
+      "frame_control_crc24_ok": true,
+      "unencrypted_SOF": true,
+      "payload_crc32_ok": false,
+      "stage": "payload_crc_failure",
+      "error_class": null,
+      "candidate_score": 0.4211335881245718,
+      "candidate_score_method": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+      "payload_phase_coherence_median": 0.38971641784750943
+    }
+  ],
+  "direction_audit": {
+    "identity_basis": "MATCH.REQ embedded PEV/EVSE fields compared with Ethernet endpoints; no independent endpoint log",
+    "validated_match_request_records": 1,
+    "distinct_peer_pairs": 1,
+    "unique_slac_ethernet_sources": 1,
+    "all_slac_share_one_source": true,
+    "slac_by_sender_role": {
+      "PEV": 3
+    },
+    "slac_by_direction": {
+      "PEV_to_broadcast": 1,
+      "PEV_to_EVSE": 2
+    },
+    "other_management_by_sender_role": {},
+    "header_groups": [
+      {
+        "source_terminal_id": 0,
+        "candidate_attempts": 3,
+        "destination_terminal_ids": [
+          255
+        ],
+        "valid_payload_attempts": 3,
+        "payload_crc_failures": 0,
+        "exported_slac_records": 3
+      },
+      {
+        "source_terminal_id": 1,
+        "candidate_attempts": 9,
+        "destination_terminal_ids": [
+          2,
+          255
+        ],
+        "valid_payload_attempts": 0,
+        "payload_crc_failures": 9,
+        "exported_slac_records": 0
+      }
+    ],
+    "header_group_counts_unit": "candidate attempts; overlapping runs can count the same RF event",
+    "failed_payload_message_types_and_physical_devices_identified": false
+  },
+  "quality_metrics_are_snr": false,
+  "tshark_validated": true,
+  "selection_is_exhaustive": false,
+  "stream_continuity_verified": false,
+  "pcap_timestamps": "zero; sample positions in sidecar are not exact RF times",
+  "v2gtp_decoded": false,
+  "code_sha256": {
+    "tools\\decode_slac_stream.py": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+    "tools\\find_slac_candidates.py": "b8a24471bdd877101d6bf361fd5c3af78e1a7ee1f70476110e7206ff356a8a78",
+    "tools\\report_slac_search.py": "81ac3eceff9a53a8f72de2dc42089d86672ae9854cb533e90c21a9b77be94eb7"
+  }
+}

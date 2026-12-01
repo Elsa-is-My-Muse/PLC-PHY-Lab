@@ -21,6 +21,6 @@
 | EXP-0009 | [波形接收器复现与现场帧控制解码](EXP-0009-rf-phy-decoder-replay/README.md) | 作者波形解出 SLAC；现场三段 IQ 头 CRC 通过，载荷仍失败 |
 | EXP-0010 | [现场 SLAC 射频解码与采集修复](EXP-0010-slac-continuous-capture/README.md) | 三类 SLAC；修复 Windows 字节展开并完成独立复核 |
 | EXP-0011 | [扩大 SLAC 搜索与方向核对](EXP-0011-expanded-slac-decoding/README.md) | 13 条车辆侧 SLAC、5 类、11 份内容；9 个其他终端候选载荷失败 |
-| EXP-0012 | [同步端点日志与双向接收对照](EXP-0012-bidirectional-slac-reception/README.md) | 待执行；先建同步日志基线，再比较采集带宽与夹环位置 |
+| EXP-0012 | [无端点日志的双向接收对照](EXP-0012-bidirectional-slac-reception/README.md) | 旧 IQ 离线试验进行中；新采集通过重复触发建立对照 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

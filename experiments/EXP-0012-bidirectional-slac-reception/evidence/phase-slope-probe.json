@@ -1,0 +1,303 @@
+{
+  "schema": "plc-phy-lab.blind-phase-cfo-probe.v1",
+  "run_complete": true,
+  "baseline_summary_sha256": "68d6e4d126750fd422126716c663f187cf4a337fd684133e22a2ec191b176658",
+  "decoder_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+  "probe_script_sha256": "31e0f525ae5a2e664fae849937f3eac88c66b400469d3fe8b236188fa1d818ed",
+  "input": "saved blind-QPSK phase estimates plus original IQ; no endpoint logs or expected bits",
+  "hypothesis_is_measured_oscillator_cfo": false,
+  "records": [
+    {
+      "baseline_candidate_index": 0,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "segment-000011.cs8",
+          "sha256": "7facdb86cfdc72ed674f15a4dd367176362bbbc594439aea5d205ad09524abcb"
+        }
+      ],
+      "candidate_stream_sample": 599666574,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -50.1026638218025,
+        "phase_fit_rms_degrees": 1.8251871220524418,
+        "max_adjacent_phase_step_degrees": 4.96923464109754
+      },
+      "fc_cp_adjust_hz": -50.1026638218025,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x6064",
+      "ethernet_sha256": "2612307b4dde70286e556d65aa457371795acaff2f9b062b062466c96ae1ecc2",
+      "output_name": "event-00000"
+    },
+    {
+      "baseline_candidate_index": 6,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 600833238,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -924.4460612514333,
+        "phase_fit_rms_degrees": 1.418623612990438,
+        "max_adjacent_phase_step_degrees": 20.090708806255776
+      },
+      "fc_cp_adjust_hz": -924.4460612514333,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00006"
+    },
+    {
+      "baseline_candidate_index": 8,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601093124,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -913.2959945510111,
+        "phase_fit_rms_degrees": 1.4555175075242879,
+        "max_adjacent_phase_step_degrees": 19.742211010328237
+      },
+      "fc_cp_adjust_hz": -913.2959945510111,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00008"
+    },
+    {
+      "baseline_candidate_index": 10,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601353283,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1007.7911423437013,
+        "phase_fit_rms_degrees": 1.9592274291537315,
+        "max_adjacent_phase_step_degrees": 21.71382447724666
+      },
+      "fc_cp_adjust_hz": -1007.7911423437013,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00010"
+    },
+    {
+      "baseline_candidate_index": 11,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601586431,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -733.3039668421495,
+        "phase_fit_rms_degrees": 1.6139863438700108,
+        "max_adjacent_phase_step_degrees": 18.35273880514965
+      },
+      "fc_cp_adjust_hz": -733.3039668421495,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x6076",
+      "ethernet_sha256": "a1a902c35f1543807cdb565408483aa337fbbf70c7d0eefb8ca3cde1729ed0aa",
+      "output_name": "event-00011"
+    },
+    {
+      "baseline_candidate_index": 12,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601612342,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -553.6436348792331,
+        "phase_fit_rms_degrees": 2.169114160720649,
+        "max_adjacent_phase_step_degrees": 16.905440289638562
+      },
+      "fc_cp_adjust_hz": -553.6436348792331,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00012"
+    },
+    {
+      "baseline_candidate_index": 14,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601688598,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -331.6387308910388,
+        "phase_fit_rms_degrees": 1.661428968514508,
+        "max_adjacent_phase_step_degrees": 8.984790164043492
+      },
+      "fc_cp_adjust_hz": -331.6387308910388,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00014"
+    },
+    {
+      "baseline_candidate_index": 16,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601950247,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1158.3048989708057,
+        "phase_fit_rms_degrees": 1.6245829382590413,
+        "max_adjacent_phase_step_degrees": 25.161621648431982
+      },
+      "fc_cp_adjust_hz": -1158.3048989708057,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00016"
+    },
+    {
+      "baseline_candidate_index": 17,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 601999023,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -851.9620971051276,
+        "phase_fit_rms_degrees": 1.5446928674715787,
+        "max_adjacent_phase_step_degrees": 18.17860673721367
+      },
+      "fc_cp_adjust_hz": -851.9620971051276,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00017"
+    },
+    {
+      "baseline_candidate_index": 19,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 602093120,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": 65.59479354685628,
+        "phase_fit_rms_degrees": 1.1456911398286995,
+        "max_adjacent_phase_step_degrees": 5.055333067985482
+      },
+      "fc_cp_adjust_hz": 65.59479354685628,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x607c",
+      "ethernet_sha256": "4e621ea42e545b716c4dedcb3f30de43a9f73c5d4b9db81c8d785f2a8594ec27",
+      "output_name": "event-00019"
+    },
+    {
+      "baseline_candidate_index": 21,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 603534828,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -386.53874330601593,
+        "phase_fit_rms_degrees": 2.5002594182691524,
+        "max_adjacent_phase_step_degrees": 13.97645594213144
+      },
+      "fc_cp_adjust_hz": -386.53874330601593,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00021"
+    },
+    {
+      "baseline_candidate_index": 23,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "segment-000012.cs8",
+          "sha256": "c4ef7202f619f278b8005ad055b2016491716a903332811a4a26a243f3419e13"
+        }
+      ],
+      "candidate_stream_sample": 603588418,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -710.5050448837574,
+        "phase_fit_rms_degrees": 1.91356462455499,
+        "max_adjacent_phase_step_degrees": 16.939019679705453
+      },
+      "fc_cp_adjust_hz": -710.5050448837574,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00023"
+    }
+  ],
+  "failed_baseline_candidates": 9,
+  "new_valid_payloads": 0,
+  "controls": 3,
+  "controls_retained": 3
+}
