@@ -148,7 +148,12 @@
     "actual_match_verified": false,
     "independently_verified_connections": false,
     "capture_evidence": "experiments/EXP-0017-pad-receiver-background/README.md",
-    "restoration_note": "Before field reception, restore VAT-30A+ to the previous field protection chain; keep VAT-10A+ removed"
+    "restoration_note": "Before field reception, restore VAT-30A+ to the previous field protection chain; keep VAT-10A+ removed",
+    "last_capture_evidence": "experiments/EXP-0018-reader-unplugged-pad/README.md",
+    "wiring_reconfirmed_for_last_capture": false,
+    "nearby_reader_state": "unplugged_user_reported",
+    "nearby_reader_state_reported_on": "2026-12-01",
+    "nearby_reader_rf_off_independently_verified": false
   },
   "last_field_receive_setup": {
     "reported_on": "2026-11-30",

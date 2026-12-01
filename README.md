@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0017](experiments/EXP-0017-pad-receiver-background/README.md) 已录制现有两只衰减器串联、远端开路的 1 秒近似端接背景。16 MHz 区域功率与历史空闲只差 −0.011 dB，仍占数字全带约 98.57%；13.56 MHz 区域低约 16.02 dB。强线来源与实际端口匹配尚未确定，不能当作标准负载标定或 PLC SNR。[九个事件的条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)仍为指定 12 MHz 掩码内 6.70–7.10 dB。当前没有持续接收，保留 6 份 IQ、4.208 GB；绝对设备频偏未确立；132 项测试通过。
+> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0018](experiments/EXP-0018-reader-unplugged-pad/README.md) 已在用户报告拔掉读卡器后采集 1 秒近似端接背景。相对历史 D，16 MHz 区域低 0.028 dB，13.56 MHz 的 ±125 kHz／±5 kHz 窗口分别低 0.038／0.389 dB；主强线仍在。历史读卡器状态未记录、现场耦合链已断开，不能排除 RFID 对原链的影响。[九个事件的条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)仍为指定 12 MHz 内 6.70–7.10 dB；绝对功率与设备频偏未确立。录制已停止，保留 7 份 IQ、4.240 GB；137 项测试通过。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
@@ -14,7 +14,8 @@
 
 ## 从这里开始
 
-- [最新实验：近似端接与现场 PSD 对照](experiments/EXP-0017-pad-receiver-background/README.md)
+- [最新实验：拔掉读卡器后的近似端接 PSD](experiments/EXP-0018-reader-unplugged-pad/README.md)
+- [近似端接与现场 PSD 对照](experiments/EXP-0017-pad-receiver-background/README.md)
 - [统一掩码与分频带条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)
 - [原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
 - [近似端接接法、实测结果与恢复步骤](docs/TERMINATED_INPUT_CONTROL.md)
@@ -63,6 +64,7 @@
 | 通信／空闲 PSD 对照 | EXP-0015：补采 14 MHz 中心 1 秒空闲 | 16 MHz 强线仍在；指定掩码平均功率差 0.99 dB；空闲非已验证纯噪声，SNR 留空 |
 | 统一掩码与分频带比值 | EXP-0016：相同九事件与相邻背景 | 12 MHz 掩码内 6.70–7.10 dB；小频带背景变化拒绝 11/117；不代表硬件改善 |
 | 近似端接接收本底 | EXP-0017：40 dB 衰减器串联、远端开路，1 秒 IQ | 16 MHz 强线与历史空闲接近；13.56 MHz 区域低约 16 dB；来源与实际匹配未确定 |
+| 读卡器拔除报告后对照 | EXP-0018：1 秒近似端接 IQ | 16 MHz 强线仍在；13.56 MHz 窄窗小幅变化，原现场链 RFID 影响未排除 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 

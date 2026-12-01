@@ -155,6 +155,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0017-pad-receiver-background/README.md"
+    },
+    {
+      "id": "EXP-0018",
+      "slug": "reader-unplugged-pad",
+      "title": "读卡器拔除后的近似端接 PSD 对照",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0018-reader-unplugged-pad/README.md"
     }
   ]
 }
