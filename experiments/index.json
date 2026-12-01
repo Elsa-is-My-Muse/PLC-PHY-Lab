@@ -104,10 +104,21 @@
       "id": "EXP-0012",
       "slug": "bidirectional-slac-reception",
       "title": "无端点日志条件下的双向 SLAC 接收对照",
-      "status": "in_progress",
+      "status": "inconclusive",
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
-      "path": "EXP-0012-bidirectional-slac-reception/README.md"
+      "path": "EXP-0012-bidirectional-slac-reception/README.md",
+      "activity": "deferred_by_user",
+      "activity_updated_date": "2026-12-01"
+    },
+    {
+      "id": "EXP-0013",
+      "slug": "psd-snr-frequency-offset",
+      "title": "保留 IQ 的 PSD、条件性 SNR 与频偏测量",
+      "status": "completed",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0013-psd-snr-frequency-offset/README.md"
     }
   ]
 }

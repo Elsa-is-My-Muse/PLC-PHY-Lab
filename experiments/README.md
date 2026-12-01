@@ -21,6 +21,7 @@
 | EXP-0009 | [波形接收器复现与现场帧控制解码](EXP-0009-rf-phy-decoder-replay/README.md) | 作者波形解出 SLAC；现场三段 IQ 头 CRC 通过，载荷仍失败 |
 | EXP-0010 | [现场 SLAC 射频解码与采集修复](EXP-0010-slac-continuous-capture/README.md) | 三类 SLAC；修复 Windows 字节展开并完成独立复核 |
 | EXP-0011 | [扩大 SLAC 搜索与方向核对](EXP-0011-expanded-slac-decoding/README.md) | 13 条车辆侧 SLAC、5 类、11 份内容；9 个其他终端候选载荷失败 |
-| EXP-0012 | [无端点日志的双向接收对照](EXP-0012-bidirectional-slac-reception/README.md) | 已完成 120 秒新基线；18 个未加密载荷失败；16／20 MS/s 短测报告溢出 |
+| EXP-0012 | [无端点日志的双向接收对照](EXP-0012-bidirectional-slac-reception/README.md) | 最新保留录制验证 9 条 SLAC；双向与 V2GTP 证据不足；按用户要求暂缓 |
+| EXP-0013 | [PSD、条件性 SNR 与频偏测量](EXP-0013-psd-snr-frequency-offset/README.md) | 7–21 MHz 指定掩码内比值 4.32–5.45 dB；原始 PSD 已出图；频偏仍受谱线与方法影响 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

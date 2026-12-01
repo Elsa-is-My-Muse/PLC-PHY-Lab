@@ -1,0 +1,103 @@
+{
+  "schema": "plc-phy-lab.rf-measurement-profile.v1",
+  "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "source_byte_count": 3840000000,
+  "sample_rate_hz": 16000000,
+  "center_frequency_hz": 14000000,
+  "sample_semantics": "Offsets in the saved IQ file, not independently verified RF timestamps",
+  "selection": "Nine previously independently CRC-verified RF events; success-selected, one Ethernet source. No decoder run in this experiment.",
+  "selection_evidence": "EXP-0012/2026-12-01-payload-equalizer.md",
+  "window_selection": "After inspection of all nine envelope plots, same relative windows applied to all. Earlier [-600,-200] us background contained short bursts and was rejected.",
+  "intervals_relative_us": {
+    "before": [
+      -280,
+      -80
+    ],
+    "on": [
+      200,
+      800
+    ],
+    "after": [
+      1250,
+      1450
+    ]
+  },
+  "nfft": 1024,
+  "nfft_sensitivity": [
+    512,
+    1024,
+    2048
+  ],
+  "band_hz": [
+    7000000,
+    21000000
+  ],
+  "excluded_bands_hz": [
+    [
+      13875000,
+      14125000
+    ],
+    [
+      15875000,
+      16125000
+    ]
+  ],
+  "max_background_difference_db": 1.0,
+  "max_background_subband_difference_db": 3.0,
+  "cfo_min_coherence": 0.5,
+  "cfo_max_estimator_difference_hz": 500.0,
+  "cfo_notch_rf_hz": 16000000,
+  "cfo_idle_anchor_relative_us": -260,
+  "events": [
+    {
+      "id": "event-00",
+      "preamble_sample": 1534259758
+    },
+    {
+      "id": "event-01",
+      "preamble_sample": 1535258477
+    },
+    {
+      "id": "event-02",
+      "preamble_sample": 1535666960
+    },
+    {
+      "id": "event-03",
+      "preamble_sample": 1535701468
+    },
+    {
+      "id": "event-04",
+      "preamble_sample": 1536083630
+    },
+    {
+      "id": "event-05",
+      "preamble_sample": 1538163067
+    },
+    {
+      "id": "event-06",
+      "preamble_sample": 1538579509
+    },
+    {
+      "id": "event-07",
+      "preamble_sample": 1538997776
+    },
+    {
+      "id": "event-08",
+      "preamble_sample": 1539411982
+    }
+  ],
+  "contaminated_background_control_relative_us": [
+    -600,
+    -200
+  ],
+  "background_window_shift_sensitivity_us": [
+    -40,
+    0,
+    40
+  ],
+  "cfo_additional_notch_sensitivity_rf_hz": [
+    14000000,
+    13560000
+  ],
+  "cfo_additional_notch_selection": "Post-PSD sensitivity study: receiver-center line and line near 13.56 MHz. Same fixed frequencies and r=0.995 on all events; not optimized per event."
+}

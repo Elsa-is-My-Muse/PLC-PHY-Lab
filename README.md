@@ -4,6 +4,8 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
+> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0013](experiments/EXP-0013-psd-snr-frequency-offset/README.md) 复用保留 IQ，已生成原始 PSD／瀑布图；九个事件在 7–21 MHz 指定频率掩码内的条件性信号／背景比为 **4.32–5.45 dB，中位数 4.70 dB**。频偏对窄谱线敏感，两种方法仍不完全一致，尚不报告真实设备频偏或 ppm。没有新增 IQ 录制；109 项测试通过。
+
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
 > 2026-12-01 更新：[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)将同一份 120 秒 IQ 的已验证结果从 7 条补至 **9 条 SLAC、3 类消息、8 份不同内容**；新增两条 SOUND，仍有 14 个未加密候选载荷失败。此前已分类全部 7,780 个检测候选。尚无可确认的桩侧应答或 V2GTP；新旧录音分别统计。本轮解码未新增录制；后续经用户确认清理旧 IQ，现保留最新完整录制及旧关键片段，共 **4.08 GB**，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
@@ -12,18 +14,19 @@
 
 ## 从这里开始
 
-- [从射频解码 SLAC／V2GTP：接收器与本机结果](docs/reading/HPGP_SDR_RECEIVER.md)
+- [当前实验：原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
+- [从射频解码 SLAC／V2GTP：历史接收结果，当前暂缓](docs/reading/HPGP_SDR_RECEIVER.md)
 - [学习路线与完成条件](docs/LEARNING_PLAN.md)
 - [现有设备与待确认参数](docs/INVENTORY.md)
 - [测量链路与输入保护](docs/MEASUREMENT_CHAIN.md)
-- [接电脑测 PSD 与分频带 SNR](docs/PSD_SNR_GUIDE.md)
+- [接电脑测 PSD、分频带 SNR 与频偏](docs/PSD_SNR_GUIDE.md)
 - [PSD／SNR 实测范围与 SLAC／V2GTP 报文来源](docs/PROTOCOL_CAPTURE.md)
 - [实时查看 2–30／2–40 MHz 全频段扫频](sdr/live/README.md)
 - [整根充电电缆穿环：取样原理与接法确认](docs/reading/WHOLE_CABLE_COUPLING.md)
 - [实验目录与状态](experiments/README.md)
-- [最新 HackRF 复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
+- [此前 HackRF 分频带复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
 - [前期实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
-- [最新日志：双向接收基线与采集稳定性](journal/2026-12-01.md)
+- [最新日志：接收、存储清理与测量方向调整](journal/2026-12-01.md)
 - [设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
@@ -52,10 +55,11 @@
 | 旧 PCAP 解析工具 | 已有离线解析验证 | 与本次 IQ 无同步关系，不作为 RF 解调证据 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
 | 绝对功率标定与完整 PHY 解码 | 待实验 | 现场部分 SLAC 完整负载已验证；PLC SNR、绝对功率和 V2GTP 仍待验证 |
+| PSD／条件性 SNR／频偏 | EXP-0013：已完成本轮离线分析 | 指定频带掩码内 4.32–5.45 dB；频偏仍受干扰和方法影响，绝对值未确立 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
-最新进展见[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)：RAW_IO 新录音独立验证 9 条 SLAC；继续诊断剩余 14 个未加密载荷，不自动重新录制。[此前原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md) 的载荷失败尚未解决。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
+最新进展见[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)：RAW_IO 新录音独立验证 9 条 SLAC；剩余 14 个未加密载荷的诊断现已暂缓，转入 [PSD／SNR／频偏实验](experiments/EXP-0013-psd-snr-frequency-offset/README.md)。[此前原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md) 的载荷失败尚未解决。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
 
 ## 五分钟离线运行
 
