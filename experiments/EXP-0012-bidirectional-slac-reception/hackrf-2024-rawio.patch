@@ -1,0 +1,41 @@
+--- a/host/libhackrf/src/hackrf.c
++++ b/host/libhackrf/src/hackrf.c
+@@ -25,6 +25,7 @@
+ 
+ #include <stdlib.h>
+ #include <string.h>
++#include <stdio.h>
+ #ifndef _WIN32
+ 	#include <unistd.h>
+ 	#include <signal.h>
+@@ -728,6 +729,30 @@
+ 		return HACKRF_ERROR_NO_MEM;
+ 	}
+ 
++	/* PLC-PHY-Lab: controlled WinUSB RX RAW_IO experiment. */
++	const char* plc_raw_io = getenv("PLC_LAB_RAW_IO");
++	if (plc_raw_io == NULL ||
++	    (strcmp(plc_raw_io, "0") != 0 && strcmp(plc_raw_io, "1") != 0)) {
++		fprintf(stderr, "PLC_RAW_IO: explicit PLC_LAB_RAW_IO=0 or 1 required\n");
++		free(lib_device);
++		libusb_release_interface(usb_device, 0);
++		libusb_close(usb_device);
++		return HACKRF_ERROR_INVALID_PARAM;
++	}
++	int plc_supported = libusb_endpoint_supports_raw_io(usb_device, RX_ENDPOINT_ADDRESS);
++	int plc_enable = plc_raw_io[0] == '1';
++	int plc_result = plc_supported == 1 ?
++		libusb_endpoint_set_raw_io(usb_device, RX_ENDPOINT_ADDRESS, plc_enable) :
++		LIBUSB_ERROR_NOT_SUPPORTED;
++	fprintf(stderr, "PLC_RAW_IO: supported=%d requested=%d set_result=%d endpoint=0x%02x\n",
++		plc_supported, plc_enable, plc_result, RX_ENDPOINT_ADDRESS);
++	if (plc_result != LIBUSB_SUCCESS) {
++		free(lib_device);
++		libusb_release_interface(usb_device, 0);
++		libusb_close(usb_device);
++		return HACKRF_ERROR_LIBUSB;
++	}
++
+ 	lib_device->usb_device = usb_device;
+ 	lib_device->transfers = NULL;
+ 	lib_device->callback = NULL;
