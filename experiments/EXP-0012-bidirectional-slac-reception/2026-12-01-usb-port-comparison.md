@@ -50,3 +50,5 @@ python -m tools.audit_native_capture --session <closed-session> --output <new-au
 ```
 
 本轮仅新增实测证据和文档，采集及审计代码没有更改；代码哈希核对的是当前已提交的 LF 字节。
+
+后续用户再次报告更换 USB，实际枚举进入端口 1；最新结果见 [再次更换连接复测](2026-12-01-usb-connection-C.md)。由于端口再次改变且线缆替换未明确确认，后续轮次没有被记作固定端口的独立换线对照。

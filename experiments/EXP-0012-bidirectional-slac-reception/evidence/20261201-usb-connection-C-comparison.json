@@ -1,0 +1,237 @@
+{
+  "schema": "plc-phy-lab.usb-connection-comparison.v1",
+  "recorded_date": "2026-12-01",
+  "receive_only": true,
+  "user_report_verbatim": "我换了USB了",
+  "operator_initial_interpretation": "Interpreted in context as a data-cable replacement, then Windows showed a port change too.",
+  "physical_usb_cable_replacement_confirmed": null,
+  "physical_usb_cable_replacement_note": "User wording does not explicitly distinguish cable from port; no visual inspection. Do not label this a cable-only test.",
+  "observed_change": "Windows root-hub port 3 to port 1; same Intel USB 3.10 controller.",
+  "isolated_single_variable_cable_comparison": false,
+  "rf_configuration": {
+    "center_frequency_hz": 14000000,
+    "analog_bandwidth_hz": 8000000,
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "rf_amp": false,
+    "antenna_power": false
+  },
+  "rf_setup": {
+    "coupler": "MICU300A-S",
+    "limiter": "VLM-33W-2W-S+",
+    "retained_attenuator": "VAT-30A+",
+    "removed_attenuator": "VAT-10A+",
+    "geometry": "Whole intact charging cable, including CP and PE, through the clamp.",
+    "physical_verification": "Prior user reports; not independently inspected during this comparison."
+  },
+  "software_driver_firmware_or_power_management_changes_performed": false,
+  "old_usb_location": "Port_#0003.Hub_#0001",
+  "current_usb_topology": {
+    "observed_host_local": "2026-12-01T10:50:12.4219980+08:00",
+    "status": "OK",
+    "name": "HackRF One",
+    "properties": {
+      "DEVPKEY_Device_DriverVersion": "10.0.26100.9818",
+      "DEVPKEY_Device_Service": "WINUSB",
+      "DEVPKEY_Device_DriverProvider": "Microsoft",
+      "DEVPKEY_Device_LocationPaths": [
+        "PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(1)",
+        "ACPI(_SB_)#ACPI(PC00)#ACPI(XHCI)#ACPI(RHUB)#ACPI(HS01)"
+      ],
+      "DEVPKEY_Device_LocationInfo": "Port_#0001.Hub_#0001"
+    },
+    "parents": [
+      {
+        "class": "USB",
+        "name": "USB 根集线器(USB 3.0)"
+      },
+      {
+        "class": "USB",
+        "name": "Intel(R) USB 3.10 可扩展主机控制器 - 1.20 (Microsoft)"
+      },
+      {
+        "class": "System",
+        "name": "PCI Express 根复合体"
+      }
+    ]
+  },
+  "present_host_controllers": [
+    {
+      "status": "OK",
+      "name": "Intel(R) USB 3.20 可扩展主机控制器 - 1.20 (Microsoft)",
+      "location_paths": [
+        "PCIROOT(0)#PCI(0D00)",
+        "ACPI(_SB_)#ACPI(PC00)#ACPI(TXHC)"
+      ]
+    },
+    {
+      "status": "OK",
+      "name": "Intel(R) USB 3.10 可扩展主机控制器 - 1.20 (Microsoft)",
+      "location_paths": [
+        "PCIROOT(0)#PCI(1400)",
+        "ACPI(_SB_)#ACPI(PC00)#ACPI(XHCI)"
+      ]
+    }
+  ],
+  "different_usb_controller_tested": false,
+  "physical_socket_to_other_controller_mapping_verified": false,
+  "scheduling": "Sequential bounded recordings with lab sweep and decoder stopped; full audits followed all three closed captures.",
+  "recording_policy": "12 seconds of requested samples per rate, native binary file, no stop-on-overrun; elapsed-time/no-data/free-space limits enabled.",
+  "plc_state": "Unknown; no SLAC trigger requested for these transport tests.",
+  "code_sha256_committed_lf_bytes": {
+    "tools/record_stream.py": "6d5ef8d4c6c00dfd549f3b7818f190217ab96303a88684613e00403c56d3ffe2",
+    "tools/audit_native_capture.py": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+  },
+  "runs": [
+    {
+      "sample_rate_hz": 10000000,
+      "audit_evidence": "20261201-transport10-usbC-capture-audit.json",
+      "started_host_local": "2026-12-01T10:51:05.029506+08:00",
+      "closed_host_local": "2026-12-01T10:51:17.156944+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 240000000,
+      "source_sha256": "9382a2471ff336e5b01d49af57023e6408b102ee1a31c0f03de1f17668439e66",
+      "receiver_log_sha256": "29d635df66c6d9e0b3d015722177d39553f33db004b9bd9c20caceae5ae14859",
+      "reported_cumulative_overruns": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "consecutive_counter_increases": 0,
+      "maximum_reported_overruns": 0,
+      "longest_overrun_bytes": 0,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "rail_component_count": 0,
+      "rail_component_fraction": 0.0
+    },
+    {
+      "sample_rate_hz": 16000000,
+      "audit_evidence": "20261201-transport16-usbC-capture-audit.json",
+      "started_host_local": "2026-12-01T10:51:56.578986+08:00",
+      "closed_host_local": "2026-12-01T10:52:08.818996+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 384000000,
+      "source_sha256": "e69f1d1c3f9138f8f794634c4f864e4638eccd369481fe41d1ffabbf6df7b2b1",
+      "receiver_log_sha256": "e39c8bf32b2f21ccae1305ab5645288e0621da037b5f6cadf53e1f82b225e9c5",
+      "reported_cumulative_overruns": [
+        0,
+        1,
+        1,
+        6,
+        8,
+        9,
+        14,
+        20,
+        32,
+        45,
+        46,
+        56,
+        56,
+        56
+      ],
+      "consecutive_counter_increases": 10,
+      "maximum_reported_overruns": 56,
+      "longest_overrun_bytes": 909728,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "rail_component_count": 0,
+      "rail_component_fraction": 0.0
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "audit_evidence": "20261201-transport20-usbC-capture-audit.json",
+      "started_host_local": "2026-12-01T10:52:41.326546+08:00",
+      "closed_host_local": "2026-12-01T10:52:53.816994+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 480000000,
+      "source_sha256": "04e934be47841b01144b48dadb3f60e422b349e407e659517d8e3a493ba6651e",
+      "receiver_log_sha256": "e575b407febbfb25e7d4042e7d8c8a186789d2c360e1b10fdf4ea56ae37e013b",
+      "reported_cumulative_overruns": [
+        150,
+        300,
+        450,
+        596,
+        745,
+        893,
+        1041,
+        1188,
+        1332,
+        1481,
+        1620,
+        1764,
+        1794,
+        1794
+      ],
+      "consecutive_counter_increases": 12,
+      "maximum_reported_overruns": 1794,
+      "longest_overrun_bytes": 18272,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "rail_component_count": 67,
+      "rail_component_fraction": 1.3958333333333333e-07
+    }
+  ],
+  "comparisons": [
+    {
+      "sample_rate_hz": 10000000,
+      "prior_audit_evidence": "20261201-transport10-portB-capture-audit.json",
+      "current_audit_evidence": "20261201-transport10-usbC-capture-audit.json",
+      "prior_saved_seconds": 12.0,
+      "current_saved_seconds": 12.0,
+      "prior_overruns": 0,
+      "current_overruns": 0,
+      "prior_longest_overrun_bytes": 0,
+      "current_longest_overrun_bytes": 0
+    },
+    {
+      "sample_rate_hz": 16000000,
+      "prior_audit_evidence": "20261201-transport16-portB-capture-audit.json",
+      "current_audit_evidence": "20261201-transport16-usbC-capture-audit.json",
+      "prior_saved_seconds": 12.0,
+      "current_saved_seconds": 12.0,
+      "prior_overruns": 133,
+      "current_overruns": 56,
+      "prior_longest_overrun_bytes": 3808,
+      "current_longest_overrun_bytes": 909728
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "prior_audit_evidence": "20261201-transport20-portB-capture-audit.json",
+      "current_audit_evidence": "20261201-transport20-usbC-capture-audit.json",
+      "prior_saved_seconds": 12.0,
+      "current_saved_seconds": 12.0,
+      "prior_overruns": 1778,
+      "current_overruns": 1794,
+      "prior_longest_overrun_bytes": 12864,
+      "current_longest_overrun_bytes": 18272
+    }
+  ],
+  "conclusions": [
+    "Current USB connection still reports overruns at 16 and 20 MS/s; the 10 MS/s short capture reported zero.",
+    "The 16 MS/s overrun count decreased while the reported maximum overrun length increased substantially; fewer events do not establish better continuity.",
+    "Both high-rate counters increased after their first report, including the approximately second-interval large overrun in the 16 MS/s log.",
+    "All files reached requested byte counts and exited with code zero, which does not establish sample continuity.",
+    "The observed port change prevents attributing this comparison to the cable alone; cable replacement itself remains unconfirmed.",
+    "A second host controller is present, but HackRF has not been measured on it and its usable physical socket mapping is not established.",
+    "The root cause and the earlier zero-reported-overrun baseline payload failures remain unresolved."
+  ],
+  "new_slac_or_v2gtp_decode_performed": false,
+  "sample_continuity_independently_verified": false,
+  "final_receiver_state": "No hackrf_transfer or hackrf_sweep process found after capture audits.",
+  "next_step": "If an appropriate data connection is already available, try the computer USB-C socket and enumerate the actual parent controller before testing. It may still route this USB device to the same controller. Alternatively compare another host. A cable-only comparison requires explicit cable identity and a fixed port.",
+  "connection_label": "C is an experiment label, not a USB-C connector identification."
+}
