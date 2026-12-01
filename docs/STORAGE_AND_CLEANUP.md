@@ -10,7 +10,7 @@
 | `slac-key-window-20261130-54s-66s` | 240 MB | 旧恢复录制第 54–66 秒、10 MS/s 的精确字节片段；覆盖此前 13 条 SLAC 和旧独立报告中的全部候选位置 |
 | `psd-tuning-A-14mhz-20261201-162617` | 32 MB | 通信期间 14 MHz 中心 1 秒，调谐与强谱线对照 |
 | `psd-tuning-B-15mhz-20261201-162617` | 32 MB | 通信期间 15 MHz 中心 1 秒，调谐与强谱线对照 |
-| `psd-idle-C-14mhz-20261201-170231` | 32 MB | 用户报告通信空闲，14 MHz 中心 1 秒，与 A 的 PSD／功率对照 |
+| `psd-idle-C-14mhz-20261201-170231` | 32 MB | 用户报告 PLC 空闲、功率模块停机，14 MHz 中心 1 秒，与 A 的 PSD／功率对照 |
 
 九条已解报文在第一目录的 `analysis/equalizer-20261201-1359/verification/deduplicated-management.local.pcap`。相邻 `packet-sample-index.csv` 给出文件内样本位置；PCAP 时间戳为零，不作为实际射频时间。
 

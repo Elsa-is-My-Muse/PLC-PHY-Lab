@@ -1,6 +1,6 @@
 {
   "schema": "plc-phy-lab.active-idle-psd.v1",
-  "created_at_utc": "2026-12-01T09:07:17.467946+00:00",
+  "created_at_utc": "2026-12-01T09:21:00.864242+00:00",
   "captures": {
     "A": {
       "session_name": "psd-tuning-A-14mhz-20261201-162617",
@@ -212,7 +212,7 @@
       },
       "plc_state": "idle_user_reported",
       "operator_state_independently_verified": false,
-      "power_stage_state": "unknown",
+      "power_stage_state": "stopped_user_reported",
       "rawio_on_confirmed_in_receiver_log": true,
       "rawio_runtime_identity": {
         "upstream_hackrf_tag": "v2024.02.1",
