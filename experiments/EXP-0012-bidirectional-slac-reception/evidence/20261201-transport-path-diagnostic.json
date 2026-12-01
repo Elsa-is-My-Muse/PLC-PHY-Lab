@@ -1,0 +1,134 @@
+{
+  "schema": "plc-phy-lab.transport-path-diagnostic.v1",
+  "recorded_date": "2026-12-01",
+  "receive_only": true,
+  "rf_configuration": {
+    "center_frequency_hz": 14000000,
+    "sample_rate_hz": 20000000,
+    "analog_bandwidth_hz": 8000000,
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "rf_amp": false,
+    "antenna_power": false
+  },
+  "hardware_change_performed": false,
+  "firmware_or_driver_change_performed": false,
+  "installed_versions": {
+    "hackrf_info version": "2024.02.1",
+    "libhackrf version": "2024.02.1 (0.9)",
+    "Firmware Version": "2024.02.1 (API:1.08)",
+    "Hardware Revision": "older than r6"
+  },
+  "usb_topology": {
+    "status": "OK",
+    "name": "HackRF One",
+    "properties": {
+      "DEVPKEY_Device_LocationInfo": "Port_#0002.Hub_#0001",
+      "DEVPKEY_Device_BusReportedDeviceDesc": "HackRF One",
+      "DEVPKEY_Device_DriverVersion": "10.0.26100.9818",
+      "DEVPKEY_Device_DriverDate": "/Date(1150848000000)/",
+      "DEVPKEY_Device_DriverProvider": "Microsoft",
+      "DEVPKEY_Device_Service": "WINUSB"
+    },
+    "parents": [
+      {
+        "class": "USB",
+        "name": "USB 根集线器(USB 3.0)"
+      },
+      {
+        "class": "USB",
+        "name": "Intel(R) USB 3.10 可扩展主机控制器 - 1.20 (Microsoft)"
+      },
+      {
+        "class": "System",
+        "name": "PCI Express 根复合体"
+      },
+      {
+        "class": "System",
+        "name": "Microsoft ACPI-Compliant System"
+      },
+      {
+        "class": "Computer",
+        "name": "基于 ACPI x64 的电脑"
+      }
+    ]
+  },
+  "usb_speed": [
+    {
+      "device": "HackRF One",
+      "libusb_speed_enum": 3,
+      "speed_enum_meaning": "high speed"
+    }
+  ],
+  "disk_capture": {
+    "evidence": "20261201-transport20-steady-capture-audit.json",
+    "saved_sample_seconds": 12.0,
+    "bytes": 480000000,
+    "capture_complete": true,
+    "return_code": 0,
+    "log_sha256": "35d79307d02d36c7efb987a1a4fa06193fd89edf00e24f131923c7e25b56311c",
+    "reported_cumulative_overruns": [
+      148,
+      282,
+      423,
+      568,
+      716,
+      867,
+      1009,
+      1152,
+      1297,
+      1443,
+      1584,
+      1725,
+      1753,
+      1753
+    ],
+    "longest_overrun_bytes": 14912,
+    "maximum_reported_overruns": 1753,
+    "statistic_present": true,
+    "consecutive_counter_increases": 12
+  },
+  "null_sink": {
+    "requested_complex_samples": 240000000,
+    "nominal_requested_seconds": 12,
+    "iq_destination": "Windows NUL device; sample data discarded",
+    "no_raw_iq_available": true,
+    "receiver_return_code": null,
+    "return_code_note": "PowerShell process object returned no exit code; do not interpret as zero.",
+    "watchdog_timeout_reported": false,
+    "log_sha256": "0a36fe6bd8223787412cf334a568e418e9cd605c0beeeaaec60f05c795ec7e1a",
+    "reported_cumulative_overruns": [
+      151,
+      299,
+      450,
+      596,
+      745,
+      890,
+      1037,
+      1185,
+      1323,
+      1471,
+      1619,
+      1767,
+      1785,
+      1785
+    ],
+    "longest_overrun_bytes": 24928,
+    "maximum_reported_overruns": 1785,
+    "statistic_present": true,
+    "consecutive_counter_increases": 12
+  },
+  "inferences": [
+    "The receiver overrun counter increased throughout the disk capture, so an initial warm-up exclusion alone does not address these observed losses.",
+    "Overruns persisted when IQ was discarded, so avoiding IQ disk writes alone did not remove the issue.",
+    "The installed host tool, library and firmware report the same release; this does not rule out software defects.",
+    "The exact USB/controller/driver/cable/device cause remains unisolated."
+  ],
+  "next_controlled_change": "Move only the USB connection to another direct host port, then repeat short 10/16/20 MSps receive tests before widening RF bandwidth. No SLAC trigger is needed for transport tests.",
+  "binaries_sha256": {
+    "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+    "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+    "hackrf-0.dll": "cad362b69c25016cee099aa810a2b417c151a5d7c7062b5d8943ef58a24010e3",
+    "libusb-1.0.dll": "76a8186036fb3579ec1363d8f808deab1c73bdc95cf4756921841830be8e6bea"
+  }
+}
