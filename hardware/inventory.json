@@ -1,6 +1,6 @@
 {
   "schema": "plc-phy-lab.inventory.v1",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "sdr-01",
@@ -112,6 +112,19 @@
       "connection_status": "user_reported_connected",
       "connection_reported_on": "2026-11-30",
       "details_status": "not_individually_inventoried_or_verified"
+    },
+    {
+      "id": "termination-01",
+      "kind": "rf_termination",
+      "quantity": 0,
+      "ownership": "user_confirmed_absent",
+      "model": null,
+      "impedance_ohm_proposed": 50,
+      "connector_proposed": "standard SMA male",
+      "user_confirmed_on": "2026-12-01",
+      "evidence": "User explicitly states they do not have a standard SMA male 50 ohm termination",
+      "calibration_status": "not_applicable_not_owned",
+      "reading_note": "docs/TERMINATED_INPUT_CONTROL.md"
     }
   ],
   "current_receive_setup": {

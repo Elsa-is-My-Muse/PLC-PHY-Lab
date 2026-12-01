@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0016](experiments/EXP-0016-common-mask-event-bands/README.md) 已复用九个已验证事件，统一为 12 MHz RF 掩码：条件性信号／背景比 **6.70–7.10 dB，中位数 6.93 dB**；117 个小频带组合中 11 个因背景不稳拒绝。这是频点选择改变，不能解释为硬件改善。[此前空闲对照](experiments/EXP-0015-idle-background-psd/README.md) 的功率模块已停止，16 MHz 强线仍在，0.99 dB 状态均值差仍不是 SNR。下一步做 [50 Ω 端接本底对照](docs/TERMINATED_INPUT_CONTROL.md)，待确认实际有适配负载；绝对设备频偏未确立。没有新增 IQ，保留 5 份共 4.176 GB；126 项测试通过。
+> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0016](experiments/EXP-0016-common-mask-event-bands/README.md) 已复用九个已验证事件，统一为 12 MHz RF 掩码：条件性信号／背景比 **6.70–7.10 dB，中位数 6.93 dB**；117 个小频带组合中 11 个因背景不稳拒绝。这是频点选择改变，不能解释为硬件改善。[此前空闲对照](experiments/EXP-0015-idle-background-psd/README.md) 的功率模块已停止，16 MHz 强线仍在，0.99 dB 状态均值差仍不是 SNR。用户已确认没有独立 50 Ω 负载，下一步按 [本底对照方案](docs/TERMINATED_INPUT_CONTROL.md)用现有两只衰减器做临时近似端接检查，尚未接线或录制；绝对设备频偏未确立。没有新增 IQ，保留 5 份共 4.176 GB；126 项测试通过。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
@@ -16,7 +16,7 @@
 
 - [最新实验：统一掩码与分频带条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)
 - [原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
-- [下一项现场对照：50 Ω 端接本底](docs/TERMINATED_INPUT_CONTROL.md)
+- [下一项现场对照：已有衰减器临时近似端接](docs/TERMINATED_INPUT_CONTROL.md)
 - [从射频解码 SLAC／V2GTP：历史接收结果，当前暂缓](docs/reading/HPGP_SDR_RECEIVER.md)
 - [学习路线与完成条件](docs/LEARNING_PLAN.md)
 - [现有设备与待确认参数](docs/INVENTORY.md)
