@@ -1,0 +1,145 @@
+{
+  "schema": "plc-phy-lab.rawio-slac-notch-result.v1",
+  "recorded_date": "2026-12-01",
+  "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "rawio_setting_confirmed_in_receiver_log": true,
+  "rawio_configuration_sha256": "bf9330c6c16a016ca6053480c062ed23840dad033540133d852088e0fc7d8f2a",
+  "sample_rate_hz": 16000000,
+  "center_frequency_hz": 14000000,
+  "analog_bandwidth_hz": 15000000,
+  "full_scan": {
+    "schema": "plc-phy-lab.template-candidates.v1",
+    "selection": "Phase-invariant normalized native-rate preamble correlation; every sample start in declared interval searched",
+    "sample_semantics": "preamble_template_start",
+    "selection_is_exhaustive": false,
+    "requested_sample_interval": [
+      0,
+      1920000000
+    ],
+    "sample_rate_hz": 16000000,
+    "center_frequency_hz": 14000000,
+    "threshold": 0.2,
+    "prominence": 0.05,
+    "distance_us": 30.0,
+    "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+    "scan_complete": true,
+    "sources": [
+      {
+        "file": "stream.cs8",
+        "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+        "source_hash_verified": true
+      }
+    ],
+    "input_preprocessing": {
+      "method": "complex_first_order_iir_notch",
+      "rf_frequency_hz": 16000000.0,
+      "baseband_frequency_hz": 2000000.0,
+      "pole_radius": 0.995,
+      "warmup_samples": 8192,
+      "source_code_sha256": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+      "original_iq_modified": false,
+      "sample_indices_preserved": true,
+      "note": "Experimental linear filter; removes desired energy near notch too. Not an SNR measurement."
+    },
+    "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions."
+  },
+  "full_scan_candidate_count": 7780,
+  "full_scan_manifest_sha256": "2f0cff4369ca1c8bfc7227577865049450dc90e12e66222620c6602740d5e569",
+  "completed_classification_sample_interval": [
+    1504000000,
+    1568000000
+  ],
+  "completed_classification_candidate_count": 212,
+  "completed_classification_stage_counts": {
+    "non_SOF": 73,
+    "invalid_frame_control": 102,
+    "header_only_requested": 23,
+    "encrypted_SOF_skipped_for_SLAC_search": 14
+  },
+  "unencrypted_payload_candidates": 23,
+  "payload_stage_counts": {
+    "management_exported": 4,
+    "payload_crc_failure": 19
+  },
+  "same_59_candidate_comparison": {
+    "unfiltered": {
+      "valid_headers": 0,
+      "valid_payloads": 0
+    },
+    "notched": {
+      "valid_headers": 59,
+      "valid_payloads": 1
+    }
+  },
+  "public_verification": "20261201-rawio16-slac-verification.json",
+  "unique_slac_records": 4,
+  "by_type": [
+    {
+      "message_name": "CM_MNBC_SOUND.IND",
+      "rf_event_records": 2,
+      "distinct_contents": 2
+    },
+    {
+      "message_name": "CM_SLAC_PARM.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    }
+  ],
+  "roles_established_from_match_fields": false,
+  "bidirectional_slac_verified": false,
+  "v2gtp_decoded": false,
+  "snr_measured_this_run": false,
+  "rf_power_calibrated": false,
+  "failed_full_header_run": {
+    "exit_code": 1,
+    "error": "PermissionError / WinError 5 replacing progress JSON",
+    "run_complete": false,
+    "counted_as_completed_evidence": false,
+    "resolution": "New completed bounded [94,98) s run written outside sync folder; did not resume or relabel failed summary"
+  },
+  "raw_iq_deleted": false,
+  "new_capture_after_120_second_run": false,
+  "limitations": [
+    "Full 120 s candidate scan is complete; full 120 s header and payload classification is not.",
+    "Candidate counts are not transmitted frame counts. No endpoint logs or exact RF timestamps.",
+    "Spectrum notch source is unknown. Removed power and correlation are not SNR.",
+    "Same source address does not establish complete bilateral conversation or physical sender role."
+  ],
+  "decoder_code_sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+  "notch": {
+    "method": "complex_first_order_iir_notch",
+    "rf_frequency_hz": 16000000.0,
+    "baseband_frequency_hz": 2000000.0,
+    "pole_radius": 0.995,
+    "warmup_samples": 8192,
+    "source_code_sha256": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+    "original_iq_modified": false,
+    "sample_indices_preserved": true,
+    "note": "Experimental linear filter; removes desired energy near notch too. Not an SNR measurement."
+  },
+  "candidate_artifact_serialization": {
+    "note": "Run input hashes refer to the exact local bytes, which may use CRLF. Published artifacts use LF; JSON contents are unchanged.",
+    "artifacts": [
+      {
+        "name": "20261201-rawio16-original-candidates.json",
+        "local_input_sha256": "b30c0a52fc5921b29d609033f4ac2e43920a400685686a384f145bf0d1f4d1bd",
+        "public_lf_sha256": "b30c0a52fc5921b29d609033f4ac2e43920a400685686a384f145bf0d1f4d1bd"
+      },
+      {
+        "name": "20261201-rawio16-trigger-candidates.json",
+        "local_input_sha256": "0b7e39d6825f167de028740161812dab60dbca0652ddb147cbad0b7064e552f4",
+        "public_lf_sha256": "bc3124dafd968a76ba759356cf9668e83a78cf49b92be9f657c753388494868e"
+      },
+      {
+        "name": "20261201-rawio16-payload-candidates.json",
+        "local_input_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+        "public_lf_sha256": "430e6b381147d189d5ea6fad95f379e546d3afebb87e786b79eeed7183594c31"
+      }
+    ]
+  }
+}

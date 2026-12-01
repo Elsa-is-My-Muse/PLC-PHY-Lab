@@ -152,6 +152,7 @@ def main():
                      "preamble_radius_us": summary.get("preamble_radius_us"),
                      "cpo_mode": summary.get("cpo_mode"), "fc_cp_adjust_hz": summary.get("fc_cp_adjust_hz", 0),
                      "candidate_manifest_sha256": summary.get("candidate_manifest_sha256"),
+                     "input_preprocessing": summary.get("input_preprocessing"),
                      "decoder_source_sha256": summary.get("decoder_source_sha256"), "payload_cp_refine": summary.get("payload_cp_refine", False),
                      "keep_symbol_tail": summary.get("keep_symbol_tail", False),
                      "qpsk_phase_track": summary.get("qpsk_phase_track", False),

@@ -132,6 +132,7 @@ def main():
     parser.add_argument("--prominence", type=float, default=0.05)
     parser.add_argument("--distance-us", type=float, default=30.0)
     parser.add_argument("--template", type=Path, default=ROOT/".cache/hpgp-emis-rx/hpgprx/ref-data/HPAV1.1HybridPreamble.float")
+    parser.add_argument("--notch-rf-hz", type=float, help="Experimental offline notch; leaves original IQ unchanged")
     args = parser.parse_args()
     if not (0 <= args.start_seconds < args.stop_seconds and 0 < args.threshold <= 1 and args.prominence >= 0 and args.distance_us > 0):
         parser.error("Invalid interval or detection parameters")
@@ -142,6 +143,13 @@ def main():
     if stop > stream.samples:
         parser.error("Requested interval exceeds saved samples")
     template = template_at_rate(args.template, stream.rate, int(stream.metadata["center_frequency_hz"]))
+    preprocessing = None
+    if args.notch_rf_hz is not None:
+        from tools.iq_notch import ComplexNotch, NotchedIQStream
+        notch = ComplexNotch(stream.rate, stream.metadata["center_frequency_hz"], args.notch_rf_hz)
+        stream = NotchedIQStream(stream, notch)
+        template = notch.apply(template)
+        preprocessing = notch.description
     started = time.monotonic()
     last_report = [started]
     def progress(position, count):
@@ -167,6 +175,7 @@ def main():
               "threshold": args.threshold, "prominence": args.prominence,
               "distance_us": args.distance_us, "template_sha256": hashlib.sha256(args.template.read_bytes()).hexdigest(),
               "scan_complete": True, "sources": sources, "candidates": rows,
+              "input_preprocessing": preprocessing,
               "elapsed_seconds": round(time.monotonic()-started, 3),
               "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions."}
     args.output.parent.mkdir(parents=True, exist_ok=True)

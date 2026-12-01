@@ -1,0 +1,43 @@
+{
+  "schema": "plc-phy-lab.notch-psd-probe.v1",
+  "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "sample_rate_hz": 16000000,
+  "center_frequency_hz": 14000000,
+  "nfft": 4096,
+  "window": "hann",
+  "overlap_samples": 2048,
+  "normalization": "I/128+jQ/128; PSD relative to 1 FS^2/Hz, uncalibrated",
+  "input_preprocessing": {
+    "method": "complex_first_order_iir_notch",
+    "rf_frequency_hz": 16000000.0,
+    "baseband_frequency_hz": 2000000.0,
+    "pole_radius": 0.995,
+    "warmup_samples": 8192,
+    "source_code_sha256": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+    "original_iq_modified": false,
+    "sample_indices_preserved": true,
+    "note": "Experimental linear filter; removes desired energy near notch too. Not an SNR measurement."
+  },
+  "rows": [
+    {
+      "sample_start": 480000000,
+      "sample_stop": 480262144,
+      "raw_integrated_psd_fs_squared": 0.11701757460832596,
+      "filtered_integrated_psd_fs_squared": 0.002188977552577853,
+      "raw_power_fraction_within_20khz_of_16mhz": 0.9812101721763611,
+      "peak_rf_hz": 16000000.0
+    },
+    {
+      "sample_start": 1536000000,
+      "sample_stop": 1536262144,
+      "raw_integrated_psd_fs_squared": 0.11643292754888535,
+      "filtered_integrated_psd_fs_squared": 0.003338773502036929,
+      "raw_power_fraction_within_20khz_of_16mhz": 0.9712515473365784,
+      "peak_rf_hz": 16000000.0
+    }
+  ],
+  "is_snr_measurement": false,
+  "notch_origin_identified": false,
+  "scope": "Two sparse windows; neither a full-record spectrum nor verified noise-only reference",
+  "note": "No calibrated dBm, full-band coverage, analog-linearity proof or interference source attribution."
+}

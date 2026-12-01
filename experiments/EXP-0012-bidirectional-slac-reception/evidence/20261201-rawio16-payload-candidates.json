@@ -1,0 +1,183 @@
+{
+  "schema": "plc-phy-lab.template-candidates.v1",
+  "selection": "Phase-invariant normalized native-rate preamble correlation; every sample start in declared interval searched; all detected candidates restricted to saved seconds [94,98), covering observed unencrypted-header cluster; completed header classification selects all CRC24-valid unencrypted SOF",
+  "sample_semantics": "preamble_template_start",
+  "selection_is_exhaustive": false,
+  "requested_sample_interval": [
+    1504000000,
+    1568000000
+  ],
+  "sample_rate_hz": 16000000,
+  "center_frequency_hz": 14000000,
+  "threshold": 0.2,
+  "prominence": 0.05,
+  "distance_us": 30.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "scan_complete": true,
+  "sources": [
+    {
+      "file": "stream.cs8",
+      "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+      "source_hash_verified": true
+    }
+  ],
+  "candidates": [
+    {
+      "file": "stream.cs8",
+      "sample": 1534259676,
+      "stream_sample": 1534259676,
+      "correlation": 0.6214721035252028
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1534342499,
+      "stream_sample": 1534342499,
+      "correlation": 0.4130842163977725
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1535222167,
+      "stream_sample": 1535222167,
+      "correlation": 0.5726645439082043
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1535258395,
+      "stream_sample": 1535258395,
+      "correlation": 0.6168349591934611
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1535666878,
+      "stream_sample": 1535666878,
+      "correlation": 0.6325642320494026
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1535701386,
+      "stream_sample": 1535701386,
+      "correlation": 0.6291610260587407
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1536083548,
+      "stream_sample": 1536083548,
+      "correlation": 0.6220167059701963
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1536500440,
+      "stream_sample": 1536500440,
+      "correlation": 0.5188030747786069
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1536914655,
+      "stream_sample": 1536914655,
+      "correlation": 0.5682214505791672
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1537333932,
+      "stream_sample": 1537333932,
+      "correlation": 0.6361251284153843
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1537746924,
+      "stream_sample": 1537746924,
+      "correlation": 0.6151950084378612
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1537790446,
+      "stream_sample": 1537790446,
+      "correlation": 0.4302880151510769
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1538162986,
+      "stream_sample": 1538162986,
+      "correlation": 0.5244970492412919
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1538579427,
+      "stream_sample": 1538579427,
+      "correlation": 0.6363379407025862
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1538620885,
+      "stream_sample": 1538620885,
+      "correlation": 0.4157901746660983
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1538997695,
+      "stream_sample": 1538997695,
+      "correlation": 0.5694707054862757
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1539411901,
+      "stream_sample": 1539411901,
+      "correlation": 0.6200806689155135
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1539453932,
+      "stream_sample": 1539453932,
+      "correlation": 0.39897784460156765
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1539649252,
+      "stream_sample": 1539649252,
+      "correlation": 0.5642515426278559
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1539686054,
+      "stream_sample": 1539686054,
+      "correlation": 0.6094904028732615
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1543068941,
+      "stream_sample": 1543068941,
+      "correlation": 0.5333269496889023
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1543099086,
+      "stream_sample": 1543099086,
+      "correlation": 0.4033218006903005
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1543163162,
+      "stream_sample": 1543163162,
+      "correlation": 0.5393960263486883
+    }
+  ],
+  "input_preprocessing": {
+    "method": "complex_first_order_iir_notch",
+    "rf_frequency_hz": 16000000.0,
+    "baseband_frequency_hz": 2000000.0,
+    "pole_radius": 0.995,
+    "warmup_samples": 8192,
+    "source_code_sha256": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+    "original_iq_modified": false,
+    "sample_indices_preserved": true,
+    "note": "Experimental linear filter; removes desired energy near notch too. Not an SNR measurement."
+  },
+  "elapsed_seconds": 220.39,
+  "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions.",
+  "parent_manifest_sha256": "2f0cff4369ca1c8bfc7227577865049450dc90e12e66222620c6602740d5e569",
+  "parent_sample_interval": [
+    0,
+    1920000000
+  ],
+  "selection_header_summary_sha256": "5fd617332d1201613125997eac09ed56a957c1faf3b91e86445b93d16258967e"
+}

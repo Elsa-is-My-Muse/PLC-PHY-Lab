@@ -1,8 +1,10 @@
 # PSD、SNR 与 SLAC／V2GTP：当前能力和下一步
 
-核查日期：2026-11-30。此页区分已完成的射频分析、本机解析软件能力与尚未取得的实际报文。当前设备为 HackRF One、MICU300A-S（明确为 -S）、VLM-33W-2W-S+ 和 VAT-30A+；VAT-10A+ 已移除。整根充电电缆含 CP、PE 一起穿环。
+核查日期：2026-12-01。此页区分已完成的射频分析、本机解析软件能力与尚未取得的实际报文。当前设备为 HackRF One、MICU300A-S（明确为 -S）、VLM-33W-2W-S+ 和 VAT-30A+；VAT-10A+ 已移除。整根充电电缆含 CP、PE 一起穿环。
 
 最新 RF 进展见 [EXP-0010](../experiments/EXP-0010-slac-continuous-capture/README.md)：从本机 HackRF IQ 解出 CM_SLAC_PARM.REQ、CM_MNBC_SOUND.IND、CM_SLAC_MATCH.REQ，独立 PHY CRC 与 TShark 验证通过；尚未获得有效 NMK／NEK 或现场 V2GTP 明文。以下旧实验与既有 PCAP 的来源分别保留。
+
+2026-12-01 [独立新录制](../experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-rawio-slac-notch.md)在固定离线陷波后验证 4 条 SLAC（3 类），与旧 13 条分开统计；未确认桩侧身份，仍无完整双向 SLAC、现场 V2GTP 或新的可靠 SNR。
 
 ## 当前能得到什么
 

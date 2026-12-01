@@ -1,0 +1,19 @@
+{
+  "schema": "plc-phy-lab.default-decoder-regression.v1",
+  "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "candidate_manifest_sha256": "b30c0a52fc5921b29d609033f4ac2e43920a400685686a384f145bf0d1f4d1bd",
+  "candidate_count": 59,
+  "compared_fields": [
+    "candidate_stream_sample",
+    "preamble_stream_sample",
+    "frame_control_crc24_ok",
+    "payload_crc32_ok",
+    "decode_stage"
+  ],
+  "all_compared_fields_equal": true,
+  "before_decoder_sha256": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+  "after_decoder_sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+  "before_summary_sha256": "596eaa08d4710afee019a7534c14c3c1b220dd5754f2b4de9c0615142461574b",
+  "after_summary_sha256": "6bd49a474cb6e150e42b3bb54512a4bd1a61378e97e8d10cc2da169aa7b34bbe",
+  "scope": "One real recording with invalid unfiltered headers; not a general regression proof."
+}

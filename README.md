@@ -6,6 +6,8 @@
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。原始 IQ、PCAP、地址和密钥留在本地。
 
+> 2026-12-01 新录制：[RAW_IO 与离线陷波实验](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-rawio-slac-notch.md)从另一份 120 秒 IQ 验证 4 条 SLAC、3 类消息。仍未取得可确认的桩侧应答或 V2GTP；新旧录音分别统计。新增 [IQ 存储与清理](docs/STORAGE_AND_CLEANUP.md)，不会自动删除实验数据。
+
 2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
 ## 从这里开始
@@ -25,6 +27,7 @@
 - [设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
+- [IQ 保存位置、空间预算与定期清理](docs/STORAGE_AND_CLEANUP.md)
 - [参考项目与阅读入口](docs/REFERENCES.md)
 - [BROKENWIRE：耦合与功率测量阅读笔记](docs/reading/BROKENWIRE.md)
 - [Current Affairs：SLAC 与 PCAP 源码阅读](docs/reading/CURRENT_AFFAIRS.md)

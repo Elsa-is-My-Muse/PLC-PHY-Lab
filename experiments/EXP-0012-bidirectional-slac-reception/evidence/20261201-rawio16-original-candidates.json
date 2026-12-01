@@ -1,0 +1,382 @@
+{
+  "schema": "plc-phy-lab.template-candidates.v1",
+  "selection": "Phase-invariant normalized native-rate preamble correlation; every sample start in declared interval searched",
+  "sample_semantics": "preamble_template_start",
+  "selection_is_exhaustive": false,
+  "requested_sample_interval": [
+    0,
+    1920000000
+  ],
+  "sample_rate_hz": 16000000,
+  "center_frequency_hz": 14000000,
+  "threshold": 0.2,
+  "prominence": 0.05,
+  "distance_us": 30.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "scan_complete": true,
+  "sources": [
+    {
+      "file": "stream.cs8",
+      "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+      "source_hash_verified": true
+    }
+  ],
+  "candidates": [
+    {
+      "file": "stream.cs8",
+      "sample": 1535222167,
+      "stream_sample": 1535222167,
+      "correlation": 0.20154522410018078
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1535658433,
+      "stream_sample": 1535658433,
+      "correlation": 0.20463888057817584
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1536075103,
+      "stream_sample": 1536075103,
+      "correlation": 0.2048304812625557
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1536914655,
+      "stream_sample": 1536914655,
+      "correlation": 0.21092011301756333
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1537325487,
+      "stream_sample": 1537325487,
+      "correlation": 0.20868089357291153
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1538997695,
+      "stream_sample": 1538997695,
+      "correlation": 0.2079115037335912
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1539411901,
+      "stream_sample": 1539411901,
+      "correlation": 0.20161529185941915
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1543163162,
+      "stream_sample": 1543163162,
+      "correlation": 0.20293651072666724
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1543218370,
+      "stream_sample": 1543218370,
+      "correlation": 0.21179122258902522
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1555490506,
+      "stream_sample": 1555490506,
+      "correlation": 0.20755293766833258
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1558595237,
+      "stream_sample": 1558595237,
+      "correlation": 0.20507082113566463
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1558771808,
+      "stream_sample": 1558771808,
+      "correlation": 0.21190704751660372
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1569760819,
+      "stream_sample": 1569760819,
+      "correlation": 0.20295611890944
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1582360253,
+      "stream_sample": 1582360253,
+      "correlation": 0.20576573539453724
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1592680351,
+      "stream_sample": 1592680351,
+      "correlation": 0.20203875625509296
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1595960905,
+      "stream_sample": 1595960905,
+      "correlation": 0.20013684382604444
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1596297078,
+      "stream_sample": 1596297078,
+      "correlation": 0.20268570332690658
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1597106975,
+      "stream_sample": 1597106975,
+      "correlation": 0.20188723339150502
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1597293382,
+      "stream_sample": 1597293382,
+      "correlation": 0.20233176898418143
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1598872181,
+      "stream_sample": 1598872181,
+      "correlation": 0.20117662256573624
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1602608430,
+      "stream_sample": 1602608430,
+      "correlation": 0.20020375689782896
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1604959361,
+      "stream_sample": 1604959361,
+      "correlation": 0.20212841488429506
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1611832313,
+      "stream_sample": 1611832313,
+      "correlation": 0.20042768258700341
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1613919707,
+      "stream_sample": 1613919707,
+      "correlation": 0.20193381148384532
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1616503750,
+      "stream_sample": 1616503750,
+      "correlation": 0.2000330800166116
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1623736678,
+      "stream_sample": 1623736678,
+      "correlation": 0.2000953745741166
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1624696298,
+      "stream_sample": 1624696298,
+      "correlation": 0.20574616260146766
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1635604786,
+      "stream_sample": 1635604786,
+      "correlation": 0.20108927226262316
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1637876717,
+      "stream_sample": 1637876717,
+      "correlation": 0.20035651256222822
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1656339016,
+      "stream_sample": 1656339016,
+      "correlation": 0.20198898300257098
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1656659028,
+      "stream_sample": 1656659028,
+      "correlation": 0.20073677145863011
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1658732288,
+      "stream_sample": 1658732288,
+      "correlation": 0.20200439875990506
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1662558852,
+      "stream_sample": 1662558852,
+      "correlation": 0.2017198637558657
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1663987709,
+      "stream_sample": 1663987709,
+      "correlation": 0.20218291632904767
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1671155249,
+      "stream_sample": 1671155249,
+      "correlation": 0.20025504496221416
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1671519655,
+      "stream_sample": 1671519655,
+      "correlation": 0.20207990862746555
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1671607881,
+      "stream_sample": 1671607881,
+      "correlation": 0.20030599761517617
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1674228626,
+      "stream_sample": 1674228626,
+      "correlation": 0.20062009790699173
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1676168606,
+      "stream_sample": 1676168606,
+      "correlation": 0.20441326866005616
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1676472073,
+      "stream_sample": 1676472073,
+      "correlation": 0.20445765685698214
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1677128050,
+      "stream_sample": 1677128050,
+      "correlation": 0.2045158336779495
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1682835675,
+      "stream_sample": 1682835675,
+      "correlation": 0.20072780265405882
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1683304722,
+      "stream_sample": 1683304722,
+      "correlation": 0.20838499484932135
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1684788522,
+      "stream_sample": 1684788522,
+      "correlation": 0.20086583088926047
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1686387444,
+      "stream_sample": 1686387444,
+      "correlation": 0.20352945698639807
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1687700018,
+      "stream_sample": 1687700018,
+      "correlation": 0.20108245438477396
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1689432643,
+      "stream_sample": 1689432643,
+      "correlation": 0.20306406946370553
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1689619361,
+      "stream_sample": 1689619361,
+      "correlation": 0.20367720606853706
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1689942363,
+      "stream_sample": 1689942363,
+      "correlation": 0.2005256779556977
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1694584239,
+      "stream_sample": 1694584239,
+      "correlation": 0.20410413121125742
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1695197660,
+      "stream_sample": 1695197660,
+      "correlation": 0.20172514842177
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1695895846,
+      "stream_sample": 1695895846,
+      "correlation": 0.2002592369087557
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1712775769,
+      "stream_sample": 1712775769,
+      "correlation": 0.20070818352648503
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1757143344,
+      "stream_sample": 1757143344,
+      "correlation": 0.2008982886817101
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1777110983,
+      "stream_sample": 1777110983,
+      "correlation": 0.2004263985024837
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1780776171,
+      "stream_sample": 1780776171,
+      "correlation": 0.2001281753758922
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1780982691,
+      "stream_sample": 1780982691,
+      "correlation": 0.2015791208641194
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1822679255,
+      "stream_sample": 1822679255,
+      "correlation": 0.20104923574629058
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 1885467620,
+      "stream_sample": 1885467620,
+      "correlation": 0.2021453935348663
+    }
+  ],
+  "elapsed_seconds": 192.328,
+  "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions."
+}

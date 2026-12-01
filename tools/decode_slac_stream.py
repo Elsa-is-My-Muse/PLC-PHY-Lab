@@ -129,6 +129,7 @@ def main():
     parser.add_argument('--pre-ms',type=float,default=0.25)
     parser.add_argument('--post-ms',type=float,default=2.2)
     parser.add_argument('--seconds-limit',type=int,default=300)
+    parser.add_argument("--notch-rf-hz", type=float, help="Experimental offline notch; leaves original IQ unchanged")
     args=parser.parse_args()
     if args.payload_cp_refine and args.cpo_mode != 'fc-cp':
         parser.error('Payload CP refinement requires fc-cp mode')
@@ -339,6 +340,15 @@ def main():
         raise ValueError('Restricted synchronization requires template-start candidate metadata')
     from tools.find_slac_candidates import IQStream
     stream = IQStream(session)
+    preprocessing = None
+    if args.notch_rf_hz is not None:
+        from tools.iq_notch import ComplexNotch, NotchedIQStream
+        notch = ComplexNotch(rate, center, args.notch_rf_hz)
+        stream = NotchedIQStream(stream, notch)
+        preprocessing = notch.description
+    selected_preprocessing = candidate_manifest.get("input_preprocessing") if candidate_manifest else None
+    if selected_preprocessing is not None and selected_preprocessing != preprocessing:
+        raise ValueError("Filtered candidate manifest must use the same documented preprocessing")
     dedup = FrameDeduplicator(max(1, round(rate*10e-6)))
     verified_sources={}
     rows=[];stats=[];started=time.monotonic();stopped=False
@@ -348,6 +358,7 @@ def main():
     def save(complete=False):
         counts=Counter(row['decode_stage'] for row in rows)
         summary={'schema':'plc-phy-lab.slac-stream-search.v1','source':'local_hackrf_iq','upstream_commit':PIN,'decoder_source_sha256':decoder_source_sha256,'cpo_mode':args.cpo_mode,'preamble_radius_us':args.preamble_radius_us,'header_only':args.header_only,'payload_cp_refine':args.payload_cp_refine,'keep_symbol_tail':args.keep_symbol_tail,'qpsk_phase_track':args.qpsk_phase_track,'fc_cp_adjust_hz':args.fc_cp_adjust_hz,'candidate_crop_ms':[-args.pre_ms,args.post_ms],'erasure_band_hz':args.erasure_band_hz,'encrypted_payload_crc_attempted':args.check_encrypted_payload,
+            'input_preprocessing':preprocessing,
             'sample_rate_hz':rate,'center_frequency_hz':center,'candidate_detector':candidate_manifest['selection'] if candidate_manifest else '51.2 us energy bins above twice per-second median, merge gaps <0.3ms; strongest N per segment',
             'candidate_manifest_sha256':hashlib.sha256(args.candidates_json.read_bytes()).hexdigest() if args.candidates_json else None,
             'candidate_manifest_sample_interval':candidate_manifest.get('requested_sample_interval') if candidate_manifest else None,
