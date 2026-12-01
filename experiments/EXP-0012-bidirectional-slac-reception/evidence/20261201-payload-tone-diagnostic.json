@@ -1,0 +1,217 @@
+{
+  "input": "baseline post-common-phase payload FFT tones",
+  "not_snr": true,
+  "phase_delay_is_not_measured_clock_error": true,
+  "rows": [
+    {
+      "candidate_index": 0,
+      "telemetry_sha256": "c7ab7348174f1691576592979e949616e7392d9a3fbb57cb991f730315dcefef",
+      "median_common_coherence": 0.465000644126838,
+      "median_affine_coherence": 0.5474407413895921,
+      "median_phase_delay_samples_75mhz": 0.8213945130176743,
+      "delay_std_samples": 0.4396255900392027,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 1,
+      "telemetry_sha256": "c1c0450818dcd05cb3c85e8f67b313286f1040d48b7bbc10417c2d71457f290e",
+      "median_common_coherence": 0.3144626884374613,
+      "median_affine_coherence": 0.35788151381087463,
+      "median_phase_delay_samples_75mhz": 1.4097115050895015,
+      "delay_std_samples": 0.3775507845203222,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 2,
+      "telemetry_sha256": "b4b03e00a4dac55b40fef6932a35cfff11acdfc278c0653b9073a3aa5a263130",
+      "median_common_coherence": 0.42316106340205434,
+      "median_affine_coherence": 0.5020208371355942,
+      "median_phase_delay_samples_75mhz": 0.9501503630105678,
+      "delay_std_samples": 0.4710437585023993,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 3,
+      "telemetry_sha256": "1dce88dad9cb4426b3ff467c6498a75ab40109c5380cad78576d87cd19f2b788",
+      "median_common_coherence": 0.4516645570460608,
+      "median_affine_coherence": 0.5181566578903869,
+      "median_phase_delay_samples_75mhz": 0.7947597257403421,
+      "delay_std_samples": 0.4140088947345345,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 4,
+      "telemetry_sha256": "5e8ceaaba70ffeae42ee8cfdea85dc32294cccd501e6d1563ffb2a4ddb54dcc3",
+      "median_common_coherence": 0.44703415884789577,
+      "median_affine_coherence": 0.5185446696605719,
+      "median_phase_delay_samples_75mhz": 1.0209069250614093,
+      "delay_std_samples": 0.4342400686297151,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 5,
+      "telemetry_sha256": "01a27c1baf05e005733c5c4e9a0b74da15fd4388f58e5f4452b7bab475ecf8b9",
+      "median_common_coherence": 0.4777946297674164,
+      "median_affine_coherence": 0.5397761095191077,
+      "median_phase_delay_samples_75mhz": 0.8711718231474213,
+      "delay_std_samples": 0.3824719678916953,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 6,
+      "telemetry_sha256": "84b86044307effd9a826e6a50185990ac427dc1afcb4f7da3b4ebf04ff410747",
+      "median_common_coherence": 0.43691480049660314,
+      "median_affine_coherence": 0.521563295253462,
+      "median_phase_delay_samples_75mhz": 0.9593029262663577,
+      "delay_std_samples": 0.4246416387174493,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 7,
+      "telemetry_sha256": "703409d84902ba420018b81cf0d40db332492a0244ef8a4f26bf21ed2bc82d6b",
+      "median_common_coherence": 0.4210972907426044,
+      "median_affine_coherence": 0.5002902645122747,
+      "median_phase_delay_samples_75mhz": 0.9308043685840475,
+      "delay_std_samples": 0.407978242644635,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 8,
+      "telemetry_sha256": "a5dcd67f243695ac44e9c2f72bd22412f015ef4cb6bf3b605658788e1c5b0f83",
+      "median_common_coherence": 0.4307587413688275,
+      "median_affine_coherence": 0.531454995985291,
+      "median_phase_delay_samples_75mhz": 1.0387254513377595,
+      "delay_std_samples": 0.42342209823912574,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 9,
+      "telemetry_sha256": "3d3b14089d41fd9cf4bc79bff0dabb23af4e725e5984e9a0666b841e050b6937",
+      "median_common_coherence": 0.4622980923521428,
+      "median_affine_coherence": 0.529394658070099,
+      "median_phase_delay_samples_75mhz": 0.8963815588447238,
+      "delay_std_samples": 0.38994525339483394,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 10,
+      "telemetry_sha256": "19dc28b1c53b9ce7a404f1300f6652e8279f7dcb420885143b42b393a2189cc1",
+      "median_common_coherence": 0.42435440422156384,
+      "median_affine_coherence": 0.4983096472631366,
+      "median_phase_delay_samples_75mhz": 0.8555565496208549,
+      "delay_std_samples": 0.4584026915258282,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 11,
+      "telemetry_sha256": "a118814670a8c20e8efc2599b12a46933e220cdf3cae81316726d24a0145475d",
+      "median_common_coherence": 0.3270239923616076,
+      "median_affine_coherence": 0.3752465483906773,
+      "median_phase_delay_samples_75mhz": 1.4591901255140824,
+      "delay_std_samples": 0.48758438046603536,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 12,
+      "telemetry_sha256": "25c474105922de372261e7abdf76ece059a6a190082da912fd4ce80c8cc4cba2",
+      "median_common_coherence": 0.4649945714517818,
+      "median_affine_coherence": 0.5146888469479137,
+      "median_phase_delay_samples_75mhz": 0.7512829208703624,
+      "delay_std_samples": 0.4144919150940353,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 13,
+      "telemetry_sha256": "765f52833c9b6bda42859ae7dd7ae90969d0e24be0870967527d042bdaa68611",
+      "median_common_coherence": 0.4248503140742459,
+      "median_affine_coherence": 0.5325232917677396,
+      "median_phase_delay_samples_75mhz": 1.0408393914785798,
+      "delay_std_samples": 0.38900147647710726,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 14,
+      "telemetry_sha256": "e8d7bab9509cccc39bf0f60432096305664299073c26ceab7786854de54b4e5c",
+      "median_common_coherence": 0.31861537410182095,
+      "median_affine_coherence": 0.3466069410447271,
+      "median_phase_delay_samples_75mhz": 1.232295442836214,
+      "delay_std_samples": 0.8957896396177527,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 15,
+      "telemetry_sha256": "ca86722993fe12f3f791d59a00f1c0d8d4cb0e6fa131eaa1340736f748f0905f",
+      "median_common_coherence": 0.4648344889228255,
+      "median_affine_coherence": 0.506117561737455,
+      "median_phase_delay_samples_75mhz": 0.7302304706880218,
+      "delay_std_samples": 0.3524559205908221,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 16,
+      "telemetry_sha256": "269ce72ca6147e4163d2793e569e91ad6866bf895ba53931a3a448b65da7905f",
+      "median_common_coherence": 0.4592219663335886,
+      "median_affine_coherence": 0.508931680466539,
+      "median_phase_delay_samples_75mhz": 0.8142903266146271,
+      "delay_std_samples": 0.3883585593370247,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 17,
+      "telemetry_sha256": "069e2fa9bb87757a288a1f165683c44bcb36104632f8d7d0e7f1bdddcf95fdc4",
+      "median_common_coherence": 0.3565885162761943,
+      "median_affine_coherence": 0.3724280880491117,
+      "median_phase_delay_samples_75mhz": 0.49229085227830843,
+      "delay_std_samples": 0.592872301171587,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 18,
+      "telemetry_sha256": "727735c186eefc5bf3eb3b61b4c8c0abcf3f2cd2dc1739715437e14c214403a2",
+      "median_common_coherence": 0.4336488357645128,
+      "median_affine_coherence": 0.516095126548592,
+      "median_phase_delay_samples_75mhz": 0.8388701862394075,
+      "delay_std_samples": 0.4215398397656627,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 19,
+      "telemetry_sha256": "fdaae05d71abaf7d12cce5a03bc5ce2e278b7988d1b282c9f0a41376e47b8735",
+      "median_common_coherence": 0.41950574146111586,
+      "median_affine_coherence": 0.49912573787225356,
+      "median_phase_delay_samples_75mhz": 0.9939534474386044,
+      "delay_std_samples": 0.4171355963813713,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 20,
+      "telemetry_sha256": "bfd716e511b8bb89531f629f8d9fc776a26780148022a0c1a63053ea4eb96e8e",
+      "median_common_coherence": 0.4694311581013737,
+      "median_affine_coherence": 0.5062858315347492,
+      "median_phase_delay_samples_75mhz": 0.6844477963873314,
+      "delay_std_samples": 0.30034936902907106,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 21,
+      "telemetry_sha256": "316a2ff1dbca14d5e365b44ac739955e3c3484ade167fda4b443c654517ab5d8",
+      "median_common_coherence": 0.33727370042424765,
+      "median_affine_coherence": 0.36038099528256584,
+      "median_phase_delay_samples_75mhz": 0.9878542679492107,
+      "delay_std_samples": 0.5725191541280287,
+      "bound_fallback_symbols": 0
+    },
+    {
+      "candidate_index": 22,
+      "telemetry_sha256": "27d5272010e92081a17db4f88c03eadb1e1fa2036fe80c8d2dcf472c7d50945f",
+      "median_common_coherence": 0.5076287466669586,
+      "median_affine_coherence": 0.5612777206713018,
+      "median_phase_delay_samples_75mhz": 0.5770582372181857,
+      "delay_std_samples": 0.3853205786607885,
+      "bound_fallback_symbols": 0
+    }
+  ],
+  "telemetry_manifest_sha256": "b0ffaec65419a1bd752d177a598b042672dc370df0f27d4f5ea75e96b752e4ba",
+  "source_iq_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "diagnostic_code_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+}

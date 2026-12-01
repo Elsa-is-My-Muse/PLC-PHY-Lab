@@ -1,0 +1,1476 @@
+{
+  "schema": "plc-phy-lab.payload-equalizer-experiment.v1",
+  "recorded_date": "2026-12-01",
+  "source_iq_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "source_iq_bytes": 3840000000,
+  "source_saved_seconds": 120,
+  "payload_candidates": 23,
+  "previous_verified_events": 7,
+  "previous_control_indices": [
+    0,
+    3,
+    4,
+    6,
+    12,
+    13,
+    16
+  ],
+  "combined_verified_events": 9,
+  "combined_successful_candidate_indices": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    12,
+    13,
+    15,
+    16
+  ],
+  "remaining_failed_candidate_indices": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "remaining_candidates_without_valid_payload": 14,
+  "new_frames": [
+    {
+      "candidate": "affine-band-7-21/event-00005",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "source_file": "stream.cs8",
+      "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+      "preamble_stream_sample": 1535701468,
+      "saved_sample_seconds": 95.98134175,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "443d5bf77b8bd38f7dcefbc75ca42870437017342d5d71d4d0a511f15acfa656",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "sender_role": "unknown",
+      "direction": "unknown"
+    },
+    {
+      "candidate": "affine-turbo20/event-00015",
+      "source_terminal_id": 0,
+      "destination_terminal_id": 255,
+      "encryption_key_select": 15,
+      "source_file": "stream.cs8",
+      "source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+      "preamble_stream_sample": 1538997776,
+      "saved_sample_seconds": 96.187361,
+      "management_type": "0x6076",
+      "message_name": "CM_MNBC_SOUND.IND",
+      "is_slac": true,
+      "ethernet_sha256": "95d715ea09a7498c73c2bb8cb270c03da1e5dda087a474cdfa8897bd39460ef8",
+      "ethernet_length": 72,
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "sender_role": "unknown",
+      "direction": "unknown"
+    }
+  ],
+  "distinct_slac_contents": 8,
+  "by_type": [
+    {
+      "message_name": "CM_MNBC_SOUND.IND",
+      "rf_event_records": 6,
+      "distinct_contents": 6
+    },
+    {
+      "message_name": "CM_SLAC_PARM.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "rf_event_records": 2,
+      "distinct_contents": 1
+    }
+  ],
+  "variants": [
+    {
+      "name": "baseline-telemetry",
+      "summary_sha256": "612c37ce1ebba234b1f2d76bafe56fe21d58b6a4dad3474af2c353700a3435d1",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 4,
+      "stage_counts": {
+        "management_exported": 4,
+        "payload_crc_failure": 19
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        12,
+        16
+      ],
+      "retained_previous_seven_controls": 4,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": false,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+      "payload_equalizer_source_sha256": null
+    },
+    {
+      "name": "default-regression",
+      "summary_sha256": "5c081d909edcd690a02daf80a66e8796559a15af551436ab0601f4f5e898ff3f",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 4,
+      "stage_counts": {
+        "management_exported": 4,
+        "payload_crc_failure": 19
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        12,
+        16
+      ],
+      "retained_previous_seven_controls": 4,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": false,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250",
+      "payload_equalizer_source_sha256": null
+    },
+    {
+      "name": "affine",
+      "summary_sha256": "08cc4592d8698da4f55f6f7e8788f352b22fafd6bba6ced7d9a49e09a98fb7e7",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 6,
+      "stage_counts": {
+        "management_exported": 6,
+        "payload_crc_failure": 17
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        4,
+        12,
+        13,
+        16
+      ],
+      "retained_previous_seven_controls": 6,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "channel-power2",
+      "summary_sha256": "95763008ed95f2466233a16e9db263cc037f9a7021f5a8e562896b1694ad9009",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 0,
+      "stage_counts": {
+        "payload_crc_failure": 23
+      },
+      "successful_baseline_indices": [],
+      "retained_previous_seven_controls": 0,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": false,
+        "payload_channel_power": 2,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250",
+      "payload_equalizer_source_sha256": null
+    },
+    {
+      "name": "affine-power2",
+      "summary_sha256": "bbbf9f7f3810eb61213554893f94a2ab1a067693614e7b97890fb618f516c0de",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 2,
+      "stage_counts": {
+        "payload_crc_failure": 21,
+        "management_exported": 2
+      },
+      "successful_baseline_indices": [
+        12,
+        13
+      ],
+      "retained_previous_seven_controls": 2,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 2,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "combined-probes/affine-band-7-21",
+      "summary_sha256": "0da5b4ac9f0c75ebf2413d22a1c8da043d9400117a48777be9906e6ef66d4849",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 6,
+      "stage_counts": {
+        "management_exported": 6,
+        "payload_crc_failure": 17
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        4,
+        5,
+        13,
+        16
+      ],
+      "retained_previous_seven_controls": 5,
+      "new_candidate_indices": [
+        5
+      ],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": [
+          7000000.0,
+          21000000.0
+        ],
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "combined-probes/affine-turbo20",
+      "summary_sha256": "a90fc35cee0ffb3b644faefb06c10dcd96404896d782dc41fa3319755d8829f3",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 7,
+      "stage_counts": {
+        "management_exported": 7,
+        "payload_crc_failure": 16
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        4,
+        12,
+        13,
+        15,
+        16
+      ],
+      "retained_previous_seven_controls": 6,
+      "new_candidate_indices": [
+        15
+      ],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5,
+          20
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "softbit-probes/affine-llr025",
+      "summary_sha256": "79b530abdb154003987f3280c29421c17e1333c8331e47b1dd3a75a6ef485c48",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 2,
+      "stage_counts": {
+        "payload_crc_failure": 21,
+        "management_exported": 2
+      },
+      "successful_baseline_indices": [
+        3,
+        16
+      ],
+      "retained_previous_seven_controls": 2,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 0.25,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "softbit-probes/affine-llr010",
+      "summary_sha256": "2b394abb3054c284630cc913166c246744f38975632dbeafee9ee768f58b5a18",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 0,
+      "stage_counts": {
+        "payload_crc_failure": 23
+      },
+      "successful_baseline_indices": [],
+      "retained_previous_seven_controls": 0,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 0.1,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "softbit-probes/affine-band-turbo20",
+      "summary_sha256": "16fb352488ff50781c884d1a3bfae7e8879246c5d4d074591431acc727043c04",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 6,
+      "stage_counts": {
+        "management_exported": 6,
+        "payload_crc_failure": 17
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        4,
+        5,
+        13,
+        16
+      ],
+      "retained_previous_seven_controls": 5,
+      "new_candidate_indices": [
+        5
+      ],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": true,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5,
+          20
+        ],
+        "erasure_band_hz": [
+          7000000.0,
+          21000000.0
+        ],
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+      "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+    },
+    {
+      "name": "softbit-probes/final-default-regression",
+      "summary_sha256": "e3c2bb6a6a2b8bae9a9b6e2fbe8d5cd9dfc5e5a6d6ef00fd3b6045f42cf7f10c",
+      "candidate_manifest_sha256": "864fbb6ac6f14ab2409b796bc9fab333a56262e22b119afa850cb181e79244eb",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "valid_headers": 23,
+      "valid_payloads": 4,
+      "stage_counts": {
+        "management_exported": 4,
+        "payload_crc_failure": 19
+      },
+      "successful_baseline_indices": [
+        0,
+        3,
+        12,
+        16
+      ],
+      "retained_previous_seven_controls": 4,
+      "new_candidate_indices": [],
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "qpsk_phase_track": true,
+        "qpsk_affine_phase": false,
+        "payload_channel_power": 1,
+        "payload_llr_scale": 1.0,
+        "turbo_iterations": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "erasure_band_hz": null,
+        "fc_cp_adjust_hz": 0.0,
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false
+      },
+      "decoder_source_sha256": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+      "payload_equalizer_source_sha256": null
+    }
+  ],
+  "affine_with_previously_fixed_cfo": {
+    "input_report_sha256": "5f3cc56d5f348740dca3e5ce57f750c7919223e124d2e162881c2b41e74756c2",
+    "reuse_policy": "One previously blind-estimated CFO per candidate, unchanged for this combination; no CRC-guided CFO search",
+    "candidates": 23,
+    "successful_baseline_indices": [
+      0,
+      3,
+      4,
+      6,
+      12,
+      13,
+      16
+    ],
+    "retained_previous_controls": 7,
+    "new_candidates": 0,
+    "runs": [
+      {
+        "name": "combined-probes/affine-cfo-00000",
+        "summary_sha256": "01901a35d6f5d4c092131df05d8967bf5f466b72975646f6a9fe789f39cb1d58",
+        "candidate_manifest_sha256": "93a022e1d14443fbfbe2d176f940c815ec392ae82b881a4e97cdec090325f814",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          0
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -141.90520459227153,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00001",
+        "summary_sha256": "392b9d060ac06dfc86451588a999c09e5d2debcaa40feae4fe8e605ab507dfbb",
+        "candidate_manifest_sha256": "4c1ffe9a171b64afe66336a88c8c0f7816d814ebbbc02f0517859746f4212ce3",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -1077.1628959109967,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00002",
+        "summary_sha256": "651b088a12e340f2aaf094d2b7effa6dd5743f7722cd990cc8054f44b85d87b1",
+        "candidate_manifest_sha256": "bbde1a5bd2c62333eb2ac7d407838af5ff98b3dc743d14ed01171481f7b72b0e",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -334.5662821733951,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00003",
+        "summary_sha256": "d001843aa64352362446a1bb526194776eba3aa692127b06b3c2a1f70fc775a6",
+        "candidate_manifest_sha256": "3bcda477e7704840772c67ef6cfa6887cb84952d48472070a07aa9f976ec9b3a",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          3
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -58.818462651437635,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00004",
+        "summary_sha256": "9427885c89f441f72603bba1b6942cd65faa1301b731ad0b8a160ddef0053640",
+        "candidate_manifest_sha256": "4f7966076882a51444b9890540632d4117b3e9b72619f0c93ec92b5e4429f94f",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          4
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -786.5596296137857,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00005",
+        "summary_sha256": "861748fac57a9e21666a15ba9a2cc1824f6b4f5bc3e0675b5fd855b9088fdd3b",
+        "candidate_manifest_sha256": "2328ff70dc58b3dd68d760b1f01fe0b2c297cd10444fb40a50ebd65a2a8738a5",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -701.9809457185963,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00006",
+        "summary_sha256": "4349e71be541ed9603a3f656062c1398275b2cec168022c8aa8ccb1b9773f71d",
+        "candidate_manifest_sha256": "5ae31bc211c70f5a884b973d853d46300f8cc32e90e164a5a3dffb9a43e02a2f",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          6
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -478.1436533407835,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00007",
+        "summary_sha256": "a193642247d33d1b562a30d504910b4f7c85cf2351676f1b8a085780be2e69cd",
+        "candidate_manifest_sha256": "b74390a9aeb221603961a156ef5f5de29af10a3a5b0af6046b6fcc84c25f1f02",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -441.96204068241866,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00008",
+        "summary_sha256": "a682e6b4d16bf94ba010fcea874e5fe7b16ff7f30d576019773229584e53ef31",
+        "candidate_manifest_sha256": "e8b55b750ed29f8b1cee24ce7e7f0ef4a27d411d0bf608c55146893e788c1376",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -732.2127585384438,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00009",
+        "summary_sha256": "9b568ff2f20c388bc4ca0ceeba821a61f0bf94fc892c1c3023f77d5b6393d42b",
+        "candidate_manifest_sha256": "493b3d6c76030c3aae3858b51bed062a74ccb0ce1adae0cf7ed7f974d517edcf",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": 446.16980688885803,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00010",
+        "summary_sha256": "c473228797c9d93ee7878e6378c8a38495f92374bd7f2f821a01a66704a3909f",
+        "candidate_manifest_sha256": "2db82801a53ce0e8b1dcf424538048ca29bc2b521aace2e84f54c7bf0e5e29c9",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -893.4022162828309,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00011",
+        "summary_sha256": "a7e8c9c505713c58566d31aaedd00db4e75569dba7d0db2599e5f6c2570eab41",
+        "candidate_manifest_sha256": "2f67b18ba9d2cf3c79c8e83d862889a3216fa407279ae45b7be9550608ee2479",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -1448.2468257208436,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00012",
+        "summary_sha256": "f857a2bcbe4c7c726726ad24bd46ce6f168dec2275d2918a449473e346064fb7",
+        "candidate_manifest_sha256": "8e4af2ac2db23e97cee3749b1cb60d49ae9548a55b84597226d4814519cdb690",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          12
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -498.02511307034763,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00013",
+        "summary_sha256": "3273364127e9a1ac28af01aacc8f669ec455b31c119f99be3fefb66a0b6d2f03",
+        "candidate_manifest_sha256": "5ee762b02028fdbc2be32eb5a69d4a9fb52d886a1dbefe64384d8f392b4bb728",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          13
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -692.3935744967317,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00014",
+        "summary_sha256": "3baec5fb925e4e38bffa60417c18d17a3a6bd4acfd1d6bf49eef8f38fdc0bf6a",
+        "candidate_manifest_sha256": "b311037c7fd6dedf46600fb4672afc32b8d77a9e92d2ba0179a1be6827c0c5ad",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -906.7913586656829,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00015",
+        "summary_sha256": "feb56353715b7799f90f56c3b7a166e69f4824d04fb288f8a871f5e338cd6f34",
+        "candidate_manifest_sha256": "5fe1b782376e9426c3b734bc3db978464702bbeba627691e8c5595a0001e2f9e",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -173.67301984861214,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00016",
+        "summary_sha256": "ed13c88509f6449a4f7a3cdfea05448e5ff5acee9dd0913f1196b7d79826c320",
+        "candidate_manifest_sha256": "ad1de928f26527273f72cd60286c9359ca81e3c6965df3172ab38dcc66b259c3",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 1,
+        "stage_counts": {
+          "management_exported": 1
+        },
+        "successful_baseline_indices": [
+          16
+        ],
+        "retained_previous_seven_controls": 1,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -803.5070138187184,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00017",
+        "summary_sha256": "825ebbb6a0403c9d4ce0b0d48a83d5e8e34d13b5b741540c082fcc52e5347539",
+        "candidate_manifest_sha256": "920c749677f17e1cd8f7bffbbbf2f209ba49e5e266e817d970b75be53a34002e",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -1256.4402979090337,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00018",
+        "summary_sha256": "b69ff6fc3d8db58860886d1bf1682e51a5a8bc17dc391e40c39c1265229578e8",
+        "candidate_manifest_sha256": "5d02dde5efc617b4028c6d86243efa906290545529758317a56082bab5400b7a",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -660.4028154333972,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00019",
+        "summary_sha256": "96b4e3c9116d2c22eb18cea8c309b476f3bc34227a5e94d13736fd92948bc000",
+        "candidate_manifest_sha256": "b4002708d87c2955763b69549e7c0a5b4f0ab12dbcc70e151c6f732aa8f28636",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -921.618226251765,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00020",
+        "summary_sha256": "30e00703b9ae29fb1c0bed5ce70b68c5b6b5eb78ff6df858be6fde0cbf410ed6",
+        "candidate_manifest_sha256": "981a549dcdc965a3412bdda022050d94d655566cd763fa2c50f85e54cbcd73e5",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -495.26155617579946,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00021",
+        "summary_sha256": "120363aca85f6c606964487cc1692e52a6e75d49cd1742b8e48b41258df6c81b",
+        "candidate_manifest_sha256": "bfd26bca2a2587aba927f792dd7249d6b6066b5a686b4092cd4b10ffeaff0829",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -1052.0649858560068,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      },
+      {
+        "name": "combined-probes/affine-cfo-00022",
+        "summary_sha256": "8385c50b98a9616d8ebe14a1a605bc93744ee82db4e06b0cc1a1cedcab477640",
+        "candidate_manifest_sha256": "f0987eee091130128bcbd7331f62805f25cc3b3054e608e0b571f5624e3b4160",
+        "candidates_processed": 1,
+        "run_complete": true,
+        "time_limit_reached": false,
+        "valid_headers": 1,
+        "valid_payloads": 0,
+        "stage_counts": {
+          "payload_crc_failure": 1
+        },
+        "successful_baseline_indices": [],
+        "retained_previous_seven_controls": 0,
+        "new_candidate_indices": [],
+        "settings": {
+          "cpo_mode": "fc-cp",
+          "qpsk_phase_track": true,
+          "qpsk_affine_phase": true,
+          "payload_channel_power": 1,
+          "payload_llr_scale": 1.0,
+          "turbo_iterations": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "erasure_band_hz": null,
+          "fc_cp_adjust_hz": -515.871410299339,
+          "payload_cp_refine": false,
+          "keep_symbol_tail": false
+        },
+        "decoder_source_sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+        "payload_equalizer_source_sha256": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da"
+      }
+    ]
+  },
+  "regression": {
+    "original_baseline_summary_sha256": "a5284118ddd0bfef80a30954e90cbb7eac9951067ea763ffc47efd1a6d770bec",
+    "identical_23_candidate_header_and_payload_results": [
+      "baseline-telemetry",
+      "default-regression",
+      "softbit-probes/final-default-regression"
+    ],
+    "all_seven_previously_verified_events_retained_with_identical_samples_and_hashes": true
+  },
+  "independent_verification": {
+    "runs": 58,
+    "candidate_attempts": 322,
+    "verified_management_decodes": 57,
+    "overlapping_decodes_removed": 48,
+    "exported_slac_records": 9,
+    "tshark_validated": true,
+    "scope": "baseline + all previous per-candidate phase probes + telemetry regression + all current equalizer and soft-bit probes",
+    "input_manifest_sha256": "234c94c38b8c7eb3bf52c8c8e3253f9cb7dc47144309c1c80f5b7505eb458168",
+    "local_report_sha256": "dc6bf778b6fee08b8ade8d5b2cb71567c60d37502892929c1c96880e3c953359",
+    "local_pcap_sha256": "36a53f296efa728c55dd3fe3dc9432ea9c489c30479422bd1cfca971349d1885",
+    "public_report": "20261201-payload-equalizer-verification.json"
+  },
+  "decoder_snapshots": [
+    {
+      "local_file": "code-snapshots/0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071.decode_slac_stream.py",
+      "sha256": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+      "matches_published_decoder": true
+    },
+    {
+      "local_file": "code-snapshots/28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca.decode_slac_stream.py",
+      "sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+      "matches_published_decoder": false
+    },
+    {
+      "local_file": "code-snapshots/a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250.decode_slac_stream.py",
+      "sha256": "a2312440a77b430823d1d47d52abf000f8c69781a3ff6cd6556719915aeaf250",
+      "matches_published_decoder": false
+    },
+    {
+      "local_file": "code-snapshots/a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89.decode_slac_stream.py",
+      "sha256": "a75dd9a52bcba2d88bf0a3c38df1c8908bcc38c4e4b814ad67fc7c2ee05a3b89",
+      "matches_published_decoder": false
+    }
+  ],
+  "upstream_receiver_commit": "bb808003ed110eb63ddc5a9695dd117604ff811f",
+  "noise_variance_is_measured": false,
+  "upstream_fixed_noisevar": 0.01,
+  "quality_metric_is_snr": false,
+  "fitted_phase_delay_is_measured_clock_error": false,
+  "new_capture": false,
+  "raw_iq_modified": false,
+  "raw_iq_deleted": false,
+  "v2gtp_decoded": false,
+  "full_bidirectional_slac_recovered": false,
+  "calibrated_psd_or_new_snr_measured": false,
+  "public_contains_endpoint_addresses_keys_packet_bytes": false,
+  "storage": {
+    "measured_at_local": "2026-12-01T14:25:03+08:00",
+    "diagnostic_subtree_bytes": 21695293,
+    "free_D_bytes": 24324296704
+  },
+  "code_sha256": {
+    "tools/payload_equalizer.py": "da8e04efcb73ce8d37c3c6b5da94eb1169d9449f7ba760862a916875901ef3da",
+    "tools/decode_slac_stream.py": "0960f7c88e5afc06afce8a743feffaab0941f57f6cdb6bfcf0ae01502a342071",
+    "tools/report_slac_search.py": "a76dd70093f558c1163ff447938f2ca2b637d93d36faab8d96e31ff8dd513b34",
+    "experiments/EXP-0012-bidirectional-slac-reception/probe_phase_slope.py": "b907bc7752c965c7551e1806477af2ae8c2357a8ebd4b8902f7cafb6ae7a36d5",
+    "tests/test_payload_equalizer.py": "b62073a4337ed86840641b827b4b83dff58b5556e454efb7d9e2888500efda34"
+  },
+  "local_orchestrator_sha256": {
+    "instrument_equalizer.local.py": "05f2446d9649580bbd72de8257aee23470c62a3bcaa5c93d4258c339c6e2710b",
+    "run_equalizer.local.py": "e7a6923d25dad8045e056f719436d9c63aa405a5a577a6a1ae25eb748a64cb1d",
+    "run_equalizer_combined.local.py": "b24ad27bc9e01bde55f5d05c42e64e67beb4209069b8758ebdd26ebc315e2ef9",
+    "run_softbits.local.py": "540a83c7ad7e13b54232f6c79267c8e09389f670c8d4a094dba34e7bdda9e50a"
+  }
+}

@@ -72,7 +72,7 @@ def main():
     digest = hashlib.sha256(decoder.read_bytes()).hexdigest()
     if not baseline.get("run_complete") or baseline.get("time_limit_reached") or not baseline.get("qpsk_phase_track") or baseline.get("decoder_source_sha256") != digest:
         raise ValueError("Require a completed phase-tracked baseline with this exact decoder")
-    if baseline["cpo_mode"] != "fc-cp" or baseline.get("payload_cp_refine") or baseline.get("keep_symbol_tail") or baseline.get("erasure_band_hz"):
+    if baseline["cpo_mode"] != "fc-cp" or baseline.get("payload_cp_refine") or baseline.get("keep_symbol_tail") or baseline.get("erasure_band_hz") or baseline.get("qpsk_affine_phase") or baseline.get("payload_channel_power", 1) != 1 or baseline.get("payload_llr_scale", 1.0) != 1.0 or baseline.get("turbo_iterations", [0, 1, 3, 5]) != [0, 1, 3, 5]:
         raise ValueError("This probe expects the baseline receiver settings")
     args.output_dir.mkdir(parents=True, exist_ok=False)
     # All failed payloads plus every verified SLAC control; no selective omission.

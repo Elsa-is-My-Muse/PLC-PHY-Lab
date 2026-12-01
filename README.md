@@ -6,7 +6,7 @@
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。原始 IQ、PCAP、地址和密钥留在本地。
 
-> 2026-12-01 补完：[全段候选与离线载荷对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-expanded-replay.md)已处理同一份 120 秒 IQ 的全部 7,780 个检测候选，从初始 4 条增加到 **7 条 SLAC、3 类消息、6 份不同内容**。仍未取得可确认的桩侧应答或 V2GTP；新旧录音分别统计。没有重新录制或删除 IQ，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
+> 2026-12-01 更新：[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)将同一份 120 秒 IQ 的已验证结果从 7 条补至 **9 条 SLAC、3 类消息、8 份不同内容**；新增两条 SOUND，仍有 14 个未加密候选载荷失败。此前已分类全部 7,780 个检测候选。尚无可确认的桩侧应答或 V2GTP；新旧录音分别统计。没有重新录制或删除 IQ，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
 
 2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
@@ -47,6 +47,7 @@
 | 现场 HackRF 射频解码 | EXP-0011：13 条 SLAC、5 类、11 份不同内容 | 全部车辆侧；9 个其他终端候选载荷失败；无完整双向会话或 V2GTP |
 | 新原生采集基线 | EXP-0012：120 秒，报告零溢出 | 213 个有效帧头，所选 18 个未加密载荷失败；没有新增 SLAC |
 | Windows 高采样率传输改进 | RAW_IO＋32 缓冲、16 MS/s | 8／15 MHz 带宽各 60 秒报告零溢出；20 MS/s 长测仍有溢出；未证明完整连续或解码成功 |
+| RAW_IO 新录音射频解码 | EXP-0012：9 条 SLAC、3 类、8 份不同内容 | 仍为同一以太网来源；14 个未加密载荷失败，未确认桩侧应答或 V2GTP |
 | 连续采集与 Windows 格式修复 | 20 分钟实测，恢复受 stdout 文本转换影响的 IQ | 原始数据保留；55 次 USB 溢出不能靠格式修复补回；后续已改原生二进制文件输出 |
 | 旧 PCAP 解析工具 | 已有离线解析验证 | 与本次 IQ 无同步关系，不作为 RF 解调证据 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
@@ -54,7 +55,7 @@
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
-最新进展见[全段候选与离线载荷对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-expanded-replay.md)：RAW_IO 新录音的全部检测候选已分类，独立验证 7 条 SLAC；继续诊断剩余载荷，不自动重新录制。[此前原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md) 的载荷失败尚未解决。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
+最新进展见[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)：RAW_IO 新录音独立验证 9 条 SLAC；继续诊断剩余 14 个未加密载荷，不自动重新录制。[此前原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md) 的载荷失败尚未解决。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
 
 ## 五分钟离线运行
 

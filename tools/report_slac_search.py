@@ -156,6 +156,11 @@ def main():
                      "decoder_source_sha256": summary.get("decoder_source_sha256"), "payload_cp_refine": summary.get("payload_cp_refine", False),
                      "keep_symbol_tail": summary.get("keep_symbol_tail", False),
                      "qpsk_phase_track": summary.get("qpsk_phase_track", False),
+                     "qpsk_affine_phase": summary.get("qpsk_affine_phase", False),
+                     "payload_channel_power": summary.get("payload_channel_power", 1),
+                     "payload_llr_scale": summary.get("payload_llr_scale", 1.0),
+                     "turbo_iterations": summary.get("turbo_iterations", [0, 1, 3, 5]),
+                     "payload_equalizer_source_sha256": summary.get("payload_equalizer_source_sha256"),
                      "nmk_available_in_memory": summary["nmk_available_in_memory"],
                      "nek_available_in_memory": summary["nek_available_in_memory"]})
         declared_sources = {row["file"]: row["sha256"] for row in summary["segments_scanned"]}

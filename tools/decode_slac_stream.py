@@ -121,6 +121,10 @@ def main():
     parser.add_argument('--payload-cp-refine',action='store_true',help='Refine common CFO using CRC-validated symbol layout and all available cyclic prefixes')
     parser.add_argument('--qpsk-phase-track',action='store_true',help='Experimental payload-only common phase tracking from fourth-order QPSK symmetry')
     parser.add_argument('--keep-symbol-tail',action='store_true',help='Use the received FFT symbol tail instead of replacing it with the cyclic prefix')
+    parser.add_argument('--qpsk-affine-phase',action='store_true',help='Experimental payload-only blind common and frequency-linear phase correction')
+    parser.add_argument('--payload-channel-power',type=int,choices=[1,2],default=1,help='Experimental payload soft-bit channel weighting exponent; default unchanged')
+    parser.add_argument('--payload-llr-scale',type=float,choices=[0.1,0.25,1.0],default=1.0,help='Bounded payload-only soft-bit scale sensitivity; not noise or SNR calibration')
+    parser.add_argument('--max-turbo-iterations',type=int,choices=[5,10,20],default=5,help='Retain default decoding checkpoints, optionally append a bounded longer FEC pass')
     parser.add_argument('--fc-cp-adjust-hz',type=float,default=0.0,help='Offline frequency-offset sensitivity check')
     parser.add_argument('--erasure-band-hz', nargs=2, type=float, metavar=('LOW', 'HIGH'))
     parser.add_argument('--first-segment',type=int,default=0)
@@ -131,6 +135,8 @@ def main():
     parser.add_argument('--seconds-limit',type=int,default=300)
     parser.add_argument("--notch-rf-hz", type=float, help="Experimental offline notch; leaves original IQ unchanged")
     args=parser.parse_args()
+    if args.qpsk_affine_phase and not args.qpsk_phase_track:
+        parser.error('Affine phase requires qpsk-phase-track')
     if args.payload_cp_refine and args.cpo_mode != 'fc-cp':
         parser.error('Payload CP refinement requires fc-cp mode')
     if args.preamble_radius_us is not None and not (0 < args.preamble_radius_us <= 100):
@@ -191,7 +197,7 @@ def main():
             pairs[unavailable] = 0.0
             return list(map(tuple, pairs))
         HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel = masked_soft
-    if args.qpsk_phase_track:
+    if args.qpsk_phase_track or args.payload_channel_power != 1 or args.payload_llr_scale != 1.0:
         original_demod = HPAVrxphy.Demodulator.demodulateSymbol
         original_qpsk_soft = HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel
         tone_indices=np.flatnonzero(HPAVrxphy.MAIN_TONE_MASK)
@@ -203,16 +209,32 @@ def main():
                 self._previous_phase=0.0
             return original_demod(self,symbol,env,section)
         def tracking_soft(self, frequencies, noisevar, channel):
-            if getattr(self,'_track_payload',False):
+            if getattr(self,'_track_payload',False) and args.qpsk_phase_track:
                 z=frequencies[usable]
                 weights=np.abs(channel[usable])**2
                 previous=getattr(self,'_previous_phase',0.0)
-                phase,coherence=qpsk_common_phase(z,weights,previous)
+                if args.qpsk_affine_phase:
+                    from tools.payload_equalizer import qpsk_affine_phase
+                    reference=center*3072/75_000_000
+                    fit=qpsk_affine_phase(z,weights,usable,reference,previous)
+                    phase,coherence=fit['phase_radians'],fit['coherence']
+                    slope=2*np.pi*(np.arange(len(frequencies))-reference)/3072*fit['delay_samples_at_75mhz']
+                    active.setdefault('payload_affine_phase_fits',[]).append(fit)
+                else:
+                    phase,coherence=qpsk_common_phase(z,weights,previous)
+                    slope=0.0
                 self._previous_phase=float(phase)
                 active.setdefault('payload_common_phase_radians',[]).append(float(phase))
                 active.setdefault('payload_phase_coherence',[]).append(coherence)
-                frequencies=frequencies*np.exp(-1j*phase)
-            return original_qpsk_soft(self,frequencies,noisevar,channel)
+                frequencies=frequencies*np.exp(-1j*(phase+slope))
+            if getattr(self,'_track_payload',False) and args.payload_channel_power == 2:
+                # After equalization, |H|^2 gives matched-filter relative weights.
+                # The upstream noise variance remains uncalibrated; not an SNR.
+                channel=np.abs(channel)**2
+            pairs=original_qpsk_soft(self,frequencies,noisevar,channel)
+            if getattr(self,'_track_payload',False) and args.payload_llr_scale != 1.0:
+                pairs=list(map(tuple,np.asarray(pairs)*args.payload_llr_scale))
+            return pairs
         HPAVrxphy.Demodulator.demodulateSymbol=tracking_demod
         HPAVrxphy.Demodulator.softDemodulateQPSKwithBWAndChannel=tracking_soft
     if args.keep_symbol_tail:
@@ -277,7 +299,7 @@ def main():
                 return super().rx(src)
         HPAVrxphy.HPAVRXPHY = FrameCPCorrected
     config.resultsdir=str(output)
-    config.turboiterations=[0,1,3,5]
+    config.turboiterations=[0,1,3,5]+([args.max_turbo_iterations] if args.max_turbo_iterations>5 else [])
     original_fc=HPAVrxphy.AVFrameControl
     active={}
     class HeaderOnly(Exception):
@@ -359,6 +381,10 @@ def main():
         counts=Counter(row['decode_stage'] for row in rows)
         summary={'schema':'plc-phy-lab.slac-stream-search.v1','source':'local_hackrf_iq','upstream_commit':PIN,'decoder_source_sha256':decoder_source_sha256,'cpo_mode':args.cpo_mode,'preamble_radius_us':args.preamble_radius_us,'header_only':args.header_only,'payload_cp_refine':args.payload_cp_refine,'keep_symbol_tail':args.keep_symbol_tail,'qpsk_phase_track':args.qpsk_phase_track,'fc_cp_adjust_hz':args.fc_cp_adjust_hz,'candidate_crop_ms':[-args.pre_ms,args.post_ms],'erasure_band_hz':args.erasure_band_hz,'encrypted_payload_crc_attempted':args.check_encrypted_payload,
             'input_preprocessing':preprocessing,
+            'qpsk_affine_phase':args.qpsk_affine_phase,'payload_channel_power':args.payload_channel_power,
+            'payload_llr_scale':args.payload_llr_scale,
+            'turbo_iterations':list(config.turboiterations),
+            'payload_equalizer_source_sha256':hashlib.sha256((ROOT/'tools/payload_equalizer.py').read_bytes()).hexdigest() if args.qpsk_affine_phase else None,
             'sample_rate_hz':rate,'center_frequency_hz':center,'candidate_detector':candidate_manifest['selection'] if candidate_manifest else '51.2 us energy bins above twice per-second median, merge gaps <0.3ms; strongest N per segment',
             'candidate_manifest_sha256':hashlib.sha256(args.candidates_json.read_bytes()).hexdigest() if args.candidates_json else None,
             'candidate_manifest_sample_interval':candidate_manifest.get('requested_sample_interval') if candidate_manifest else None,
