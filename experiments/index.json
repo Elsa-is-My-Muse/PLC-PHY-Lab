@@ -146,6 +146,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0016-common-mask-event-bands/README.md"
+    },
+    {
+      "id": "EXP-0017",
+      "slug": "pad-receiver-background",
+      "title": "开路40dB衰减器近似端接与现场背景的PSD对照",
+      "status": "completed",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0017-pad-receiver-background/README.md"
     }
   ]
 }

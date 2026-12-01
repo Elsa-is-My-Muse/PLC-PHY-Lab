@@ -128,6 +128,29 @@
     }
   ],
   "current_receive_setup": {
+    "reported_on": "2026-12-01",
+    "source": "user_confirmation_of_immediately_preceding_temporary_setup_instructions",
+    "role": "open_ended_40db_pad_receiver_background",
+    "rf_chain_item_ids": [
+      "attenuator-02",
+      "attenuator-01",
+      "sdr-01"
+    ],
+    "geometry": "HackRF ANT directly connected to VAT-30A+ then VAT-10A+, far end open",
+    "far_end": "open",
+    "disconnected_from_receiver_item_ids": [
+      "coupler-01",
+      "limiter-01",
+      "coax-set"
+    ],
+    "external_attenuation_db_nominal": 40,
+    "independent_50ohm_load": false,
+    "actual_match_verified": false,
+    "independently_verified_connections": false,
+    "capture_evidence": "experiments/EXP-0017-pad-receiver-background/README.md",
+    "restoration_note": "Before field reception, restore VAT-30A+ to the previous field protection chain; keep VAT-10A+ removed"
+  },
+  "last_field_receive_setup": {
     "reported_on": "2026-11-30",
     "source": "user_reports_10db_attenuator_removed",
     "coupler_id": "coupler-01",

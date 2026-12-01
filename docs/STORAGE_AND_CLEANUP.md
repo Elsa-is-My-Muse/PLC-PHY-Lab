@@ -2,7 +2,7 @@
 
 ## 当前保留的波形
 
-2026-12-01 14:51（UTC+8）完成旧 IQ 清理后保留 4.08 GB；16:26 增加两份通信期间短录制，17:02 又补一份空闲背景。17:07 只读清单确认 `D:/PLC-PHY-Lab-Captures/` 中现有 **5 个 IQ 文件，合计 4.176 GB**，D 盘可用约 **86.51 GiB**。本轮仅新增 32 MB，没有删除旧文件。下表的文件名均为 `stream.cs8`：
+2026-12-01 14:51（UTC+8）完成旧 IQ 清理后保留 4.08 GB；16:26 增加两份通信期间短录制，17:02 又补一份空闲背景。18:31 再增加一份近似端接背景 D。随后只读清单确认 `D:/PLC-PHY-Lab-Captures/` 中现有 **6 个 IQ 文件，合计 4.208 GB**，D 盘可用约 **86.34 GiB**。本轮仅新增 32 MB，没有删除旧文件。下表的文件名均为 `stream.cs8`：
 
 | 会话目录 | IQ 大小 | 保留用途 |
 | --- | ---: | --- |
@@ -11,12 +11,13 @@
 | `psd-tuning-A-14mhz-20261201-162617` | 32 MB | 通信期间 14 MHz 中心 1 秒，调谐与强谱线对照 |
 | `psd-tuning-B-15mhz-20261201-162617` | 32 MB | 通信期间 15 MHz 中心 1 秒，调谐与强谱线对照 |
 | `psd-idle-C-14mhz-20261201-170231` | 32 MB | 用户报告 PLC 空闲、功率模块停机，14 MHz 中心 1 秒，与 A 的 PSD／功率对照 |
+| `psd-pad-D-14mhz-20261201-183123` | 32 MB | 40 dB 衰减器串联、远端开路的近似端接背景；16 MHz 强线仍在 |
 
 九条已解报文在第一目录的 `analysis/equalizer-20261201-1359/verification/deduplicated-management.local.pcap`。相邻 `packet-sample-index.csv` 给出文件内样本位置；PCAP 时间戳为零，不作为实际射频时间。
 
 旧片段自身的样本零点对应原恢复录制的第 540,000,000 个样本：**原始样本位置 = 片段位置 + 540,000,000**。片段目录内的 `session.json`、`excerpt-verification.local.json`、`retained-events.local.json` 记录映射、来源与哈希。清理前已复核相关完整源段哈希、拼接范围哈希，并核对旧成功事件周围样本；这次提取没有重新运行解码器。旧候选清单的文件名和偏移需转换后才能用于片段，不能直接套用原整段路径。
 
-两份通信 IQ 的哈希、PSD 与运行库参数见 [EXP-0014](../experiments/EXP-0014-psd-tuning-controls/README.md)；新空闲 C 及通信／空闲对照见 [EXP-0015](../experiments/EXP-0015-idle-background-psd/README.md)。录制均已结束，不自动持续采集。
+两份通信 IQ 的哈希、PSD 与运行库参数见 [EXP-0014](../experiments/EXP-0014-psd-tuning-controls/README.md)；新空闲 C 及通信／空闲对照见 [EXP-0015](../experiments/EXP-0015-idle-background-psd/README.md)。近似端接 D 的哈希、临时接线及与 A／C 比较见 [EXP-0017](../experiments/EXP-0017-pad-receiver-background/README.md)。录制均已结束，不自动持续采集。
 
 ## 已执行的清理
 
