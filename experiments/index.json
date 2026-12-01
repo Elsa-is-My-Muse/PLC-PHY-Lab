@@ -128,6 +128,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0014-psd-tuning-controls/README.md"
+    },
+    {
+      "id": "EXP-0015",
+      "slug": "idle-background-psd",
+      "title": "空闲背景与通信状态的 PSD 对照",
+      "status": "completed",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0015-idle-background-psd/README.md"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # EXP-0014：PLC 通信期间的调谐与强谱线对照
 
-日期：2026-12-01，时间为 UTC+8。本轮完成通信状态下的 A／B 短录制；空闲背景 C 尚未采集。继续暂缓解码。
+日期：2026-12-01，时间为 UTC+8。本轮于 16:26 完成通信状态下的 A／B 短录制，C 当时尚未采集。后续 17:02 已补采空闲背景并完成 [EXP-0015](../EXP-0015-idle-background-psd/README.md) 对照。继续暂缓解码。
 
 ## 问题与现场状态
 
@@ -87,7 +87,9 @@ python -m tools.check_project
 
 方法参考 [SciPy Welch 官方文档](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.welch.html)，2026-12-01 核对双边复数密度与不去趋势设置。无 IQ、PCAP、载荷、地址或密钥提交到 GitHub。
 
-## 下一步：通信空闲背景 C
+## 后续：通信空闲背景 C
+
+**17:02 已补采，结果见 [EXP-0015](../EXP-0015-idle-background-psd/README.md)。以下保留 A／B 结束时的原计划。**
 
 A／B 已结束，没有持续录制进程。保持现有接线、保护链与增益，待用户明确确认通信空闲，**再在 14 MHz 中心录 1 秒**，新增约 32 MB，并记录充电功率级是否运行。停止通信同时停止功率级会改变背景，不能把差值全部归因于 PLC。
 
