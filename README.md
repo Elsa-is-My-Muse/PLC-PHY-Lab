@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0015](experiments/EXP-0015-idle-background-psd/README.md) 已补采 14 MHz 中心 1 秒空闲背景，新增 32 MB IQ。16 MHz 强线在用户报告空闲时仍占数字全带功率约 98%；通信／空闲在相同 12 MHz 掩码内平均功率相差约 0.99 dB。用户后续确认空闲 C 的功率模块已停止；通信 A 的功率状态仍未知，C 仍有功率突发，尚不把这个差值当作 SNR，也未确立设备频偏。现保留 5 份 IQ、4.176 GB；120 项测试通过。
+> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0016](experiments/EXP-0016-common-mask-event-bands/README.md) 已复用九个已验证事件，统一为 12 MHz RF 掩码：条件性信号／背景比 **6.70–7.10 dB，中位数 6.93 dB**；117 个小频带组合中 11 个因背景不稳拒绝。这是频点选择改变，不能解释为硬件改善。[此前空闲对照](experiments/EXP-0015-idle-background-psd/README.md) 的功率模块已停止，16 MHz 强线仍在，0.99 dB 状态均值差仍不是 SNR。下一步做 [50 Ω 端接本底对照](docs/TERMINATED_INPUT_CONTROL.md)，待确认实际有适配负载；绝对设备频偏未确立。没有新增 IQ，保留 5 份共 4.176 GB；126 项测试通过。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
@@ -14,7 +14,9 @@
 
 ## 从这里开始
 
-- [当前实验：原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
+- [最新实验：统一掩码与分频带条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)
+- [原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
+- [下一项现场对照：50 Ω 端接本底](docs/TERMINATED_INPUT_CONTROL.md)
 - [从射频解码 SLAC／V2GTP：历史接收结果，当前暂缓](docs/reading/HPGP_SDR_RECEIVER.md)
 - [学习路线与完成条件](docs/LEARNING_PLAN.md)
 - [现有设备与待确认参数](docs/INVENTORY.md)
@@ -58,6 +60,7 @@
 | PSD／条件性 SNR／频偏 | EXP-0013：已完成本轮离线分析 | 指定频带掩码内 4.32–5.45 dB；频偏仍受干扰和方法影响，绝对值未确立 |
 | 调谐与强谱线对照 | EXP-0014：14／15 MHz 中心各 1 秒 | 16 MHz 附近占全数字带功率 97.67%／94.15%；来源未明；空闲背景待采 |
 | 通信／空闲 PSD 对照 | EXP-0015：补采 14 MHz 中心 1 秒空闲 | 16 MHz 强线仍在；指定掩码平均功率差 0.99 dB；空闲非已验证纯噪声，SNR 留空 |
+| 统一掩码与分频带比值 | EXP-0016：相同九事件与相邻背景 | 12 MHz 掩码内 6.70–7.10 dB；小频带背景变化拒绝 11/117；不代表硬件改善 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 

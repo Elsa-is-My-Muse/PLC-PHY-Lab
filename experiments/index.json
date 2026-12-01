@@ -137,6 +137,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0015-idle-background-psd/README.md"
+    },
+    {
+      "id": "EXP-0016",
+      "slug": "common-mask-event-bands",
+      "title": "统一频率掩码下的逐事件与分频带信号背景测量",
+      "status": "completed",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0016-common-mask-event-bands/README.md"
     }
   ]
 }

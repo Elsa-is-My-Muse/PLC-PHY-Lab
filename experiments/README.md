@@ -25,5 +25,6 @@
 | EXP-0013 | [PSD、条件性 SNR 与频偏测量](EXP-0013-psd-snr-frequency-offset/README.md) | 7–21 MHz 指定掩码内比值 4.32–5.45 dB；原始 PSD 已出图；频偏仍受谱线与方法影响 |
 | EXP-0014 | [PLC 通信期间的调谐与强谱线对照](EXP-0014-psd-tuning-controls/README.md) | 两段 1 秒新 IQ；16 MHz 保留 RF 位置、中心尖峰随调谐移动；后续空闲对照见 EXP-0015 |
 | EXP-0015 | [空闲背景与通信状态的 PSD 对照](EXP-0015-idle-background-psd/README.md) | 新增 1 秒空闲 IQ；16 MHz 强线仍在；指定掩码均值功率差 0.99 dB，SNR 仍未确立 |
+| EXP-0016 | [统一掩码与逐频带信号背景测量](EXP-0016-common-mask-event-bands/README.md) | 同九事件，12 MHz 掩码内 6.70–7.10 dB；117 个小频带组合中 11 个因背景变化拒绝；没有新增 IQ |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

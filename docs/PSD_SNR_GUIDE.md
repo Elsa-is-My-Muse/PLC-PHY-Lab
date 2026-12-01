@@ -198,3 +198,9 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 - [MathWorks SNR 的功率比定义](https://www.mathworks.com/help/signal/ref/snr.html)
 - [整缆取样原理、Vector 官方监听示例及 Fluke／Tekbox 原理来源](reading/WHOLE_CABLE_COUPLING.md)
 - [用户随件说明书照片阅读](reading/MICU300A_S_MANUAL.md)
+
+## 11. 统一频率掩码与逐小段筛选：2026-12-01
+
+[EXP-0016](../experiments/EXP-0016-common-mask-event-bands/README.md) 复用同九事件并使用与 EXP-0014／0015 相同的 `[8,21) MHz` 四段排除掩码，保留 12 MHz。条件性比值为 6.70–7.10 dB，中位数 6.93 dB；旧定义逐事件复算一致。只是 RF 频点选择改变，采样、硬件与事件没有改善。FFT 与窗口定义仍区别于状态均值实验，不把统一频点误当成全部测量口径相同。
+
+逐 1 MHz 执行背景筛选，117 个组合中有 11 个被拒绝。通过者在 11–16 MHz 小段中位数约 9–12 dB，18–19 MHz 为 −1.45 dB。比值包含发射谱、线路、耦合及接收链响应，不是逐载波 SNR、S21 或芯片均衡指标。下一项现场操作见 [50 Ω 端接本底对照](TERMINATED_INPUT_CONTROL.md)；尚未确认有负载，未执行。频偏绝对值继续留空。
