@@ -1,0 +1,138 @@
+{
+  "schema": "plc-phy-lab.template-candidates.v1",
+  "selection": "All 18 CRC24-valid unencrypted SOF candidates in completed baseline saved-sample interval [15,22) seconds",
+  "sample_semantics": "preamble_template_start",
+  "selection_is_exhaustive": false,
+  "requested_sample_interval": [
+    150000000,
+    220000000
+  ],
+  "sample_rate_hz": 10000000,
+  "center_frequency_hz": 14000000,
+  "threshold": 0.2,
+  "prominence": 0.05,
+  "distance_us": 30.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "scan_complete": true,
+  "sources": [
+    {
+      "file": "stream.cs8",
+      "sha256": "e22a300cb40b9610c5bdbf1656b86fc1033c2c3ba875329827ed6669d83f36e6",
+      "source_hash_verified": true
+    }
+  ],
+  "candidates": [
+    {
+      "file": "stream.cs8",
+      "sample": 183039247,
+      "stream_sample": 183039247,
+      "correlation": 0.7067664622465845
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 183639447,
+      "stream_sample": 183639447,
+      "correlation": 0.6126630494279792
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 183662806,
+      "stream_sample": 183662806,
+      "correlation": 0.7053960966623749
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 183919053,
+      "stream_sample": 183919053,
+      "correlation": 0.6814866548621258
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 183939904,
+      "stream_sample": 183939904,
+      "correlation": 0.6030536222101129
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 184179366,
+      "stream_sample": 184179366,
+      "correlation": 0.7185293620722654
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 184439149,
+      "stream_sample": 184439149,
+      "correlation": 0.5904574799867426
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 184699303,
+      "stream_sample": 184699303,
+      "correlation": 0.7319944249830455
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 184959508,
+      "stream_sample": 184959508,
+      "correlation": 0.6024700730389289
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 185220412,
+      "stream_sample": 185220412,
+      "correlation": 0.6436680414716922
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 185481203,
+      "stream_sample": 185481203,
+      "correlation": 0.6091479473254977
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 185741098,
+      "stream_sample": 185741098,
+      "correlation": 0.675899832916764
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 186000198,
+      "stream_sample": 186000198,
+      "correlation": 0.6900539795599205
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 186261387,
+      "stream_sample": 186261387,
+      "correlation": 0.6503856839596804
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 186408084,
+      "stream_sample": 186408084,
+      "correlation": 0.694798956323098
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 186430368,
+      "stream_sample": 186430368,
+      "correlation": 0.6911892995517936
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 187900452,
+      "stream_sample": 187900452,
+      "correlation": 0.6714137858531517
+    },
+    {
+      "file": "stream.cs8",
+      "sample": 187958623,
+      "stream_sample": 187958623,
+      "correlation": 0.7124853601746312
+    }
+  ],
+  "elapsed_seconds": 99.954,
+  "note": "Complete sample scan does not guarantee every RF frame is detected; offsets are saved-sample positions.",
+  "parent_manifest_sha256": "06dd057357a0cc463820ec5223c128eaee27239160fcb5c409ecbdd8ef3aa37d",
+  "header_summary_sha256": "6ad33f5a0a5d538c61f5c338c30fcb03930e4fb32240653022b65ddfea6358b1"
+}

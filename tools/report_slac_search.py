@@ -251,7 +251,7 @@ def main():
         return [{"message_name": name, "rf_event_records": count,
                  "distinct_contents": len({row["ethernet_sha256"] for row in rows if row["message_name"] == name})}
                 for name, count in sorted(counts.items())]
-    result = {"schema": "plc-phy-lab.expanded-slac-search.v1", "source": "local_recovered_HackRF_IQ",
+    result = {"schema": "plc-phy-lab.expanded-slac-search.v1", "source": "local_HackRF_IQ",
         "sample_rate_hz": rate, "runs": runs, "candidate_attempts": len(attempts),
         "verified_management_decodes": len(records), "overlapping_decodes_removed": duplicates,
         "exported_management_records": len(accepted), "exported_slac_records": sum(row["is_slac"] for row in accepted),

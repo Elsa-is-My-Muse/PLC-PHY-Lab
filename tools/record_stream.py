@@ -104,7 +104,7 @@ def record(args):
             "geometry": "whole charging cable including CP and PE through clamp",
             "evidence": "last user report; not physically reverified"},
         "capture_clock": "host wall clock, not RF timestamps", "sample_continuity_independently_verified": False,
-        "plc_state_at_start": "user reports charging; no synchronized protocol log",
+        "plc_state_at_start": "unknown; use per-session operator observations",
         "stop_control": "Create a STOP file in this session directory; do not unplug the SDR to stop."}
     atomic_json(destination/"session.json", metadata)
     if shutil.disk_usage(destination).free < args.min_free_bytes + min(requested_samples*2, rate*20):

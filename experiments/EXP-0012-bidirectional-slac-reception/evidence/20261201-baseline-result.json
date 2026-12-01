@@ -1,0 +1,95 @@
+{
+  "schema": "plc-phy-lab.native-baseline-result.v1",
+  "recorded_date": "2026-12-01",
+  "source": "new native HackRF IQ; no byte-format recovery applied",
+  "operator_evidence": "User reported ready, then done after recording-active trigger prompt; device visible outcome and exact trigger time not reported.",
+  "endpoint_logs_available": false,
+  "settings_physically_reverified": false,
+  "capture_audit": "20261201-baseline-capture-audit.json",
+  "detection": {
+    "full_saved_sample_seconds": [
+      0,
+      120
+    ],
+    "candidate_count": 25499,
+    "threshold": 0.2,
+    "selection_is_exhaustive": false,
+    "detector_manifest_sha256": "06dd057357a0cc463820ec5223c128eaee27239160fcb5c409ecbdd8ef3aa37d"
+  },
+  "header_classification": {
+    "saved_sample_seconds": [
+      15,
+      22
+    ],
+    "candidate_count": 520,
+    "valid_frame_controls": 213,
+    "unencrypted_SOF": 18,
+    "stage_counts": {
+      "invalid_frame_control": 307,
+      "non_SOF": 112,
+      "header_only_requested": 18,
+      "encrypted_SOF_skipped_for_SLAC_search": 83
+    },
+    "summary_sha256": "6ad33f5a0a5d538c61f5c338c30fcb03930e4fb32240653022b65ddfea6358b1"
+  },
+  "payload_replay": {
+    "selected_unencrypted_candidates": 18,
+    "valid_payloads": 0,
+    "valid_slac": 0,
+    "summary_sha256": "b16df279df9e0c1c3586f115e8e3e0ca15d82bf5a161c5404e13ae5834f60e14",
+    "first_candidate_saved_seconds": 18.3039247,
+    "last_candidate_saved_seconds": 18.7958623
+  },
+  "phase_slope_probe": {
+    "candidate_count": 18,
+    "new_valid_payloads": 0,
+    "valid_headers": 18,
+    "controls": 0,
+    "report": "20261201-baseline-phase-probe.json"
+  },
+  "independent_verification": {
+    "report": "20261201-baseline-verification.json",
+    "candidate_attempts": 556,
+    "valid_frame_control_attempts": 249,
+    "attempt_count_includes_replays": true,
+    "management_records": 0,
+    "slac_records": 0,
+    "pcap_contains_no_packets": true,
+    "note": "TShark accepted an empty PCAP; this does not verify any new packet."
+  },
+  "physical_sender_roles_identified": false,
+  "v2gtp_decoded": false,
+  "new_nmk_or_nek_recovered": false,
+  "transport_comparison": [
+    {
+      "label": "20MSps_during_offline_probe",
+      "evidence": "20261201-transport20-busy-capture-audit.json"
+    },
+    {
+      "label": "20MSps_without_lab_decoder",
+      "evidence": "20261201-transport20-idle-capture-audit.json"
+    },
+    {
+      "label": "16MSps_without_lab_decoder",
+      "evidence": "20261201-transport16-idle-capture-audit.json"
+    },
+    {
+      "label": "10MSps_without_lab_decoder",
+      "evidence": "20261201-transport10-idle-capture-audit.json"
+    }
+  ],
+  "scope_limits": [
+    "Full candidate detection is not full header/payload decoding. Only saved-sample seconds 15-22 were classified.",
+    "A valid header with failed payload cannot identify a SLAC message or physical EVSE.",
+    "Payload failures here are unencrypted; missing NMK/NEK does not explain their CRC failure.",
+    "No endpoint transmission counts or true packet-loss rate are available.",
+    "Zero reported transport overruns is not independent proof of continuous RF time.",
+    "No wider-bandwidth or clamp-position comparison has yet been performed."
+  ],
+  "code_sha256": {
+    "tools/decode_slac_stream.py": "d99bbaa9afc923b18f6d03ec9a1e34f208d17251d3530f658be46c00b9a395c0",
+    "tools/find_slac_candidates.py": "b8a24471bdd877101d6bf361fd5c3af78e1a7ee1f70476110e7206ff356a8a78",
+    "tools/report_slac_search.py": "5a14da4da731e3e9c7c81a0a0779d18431728550ef53beb2bf77de2e5a8debd7",
+    "tools/audit_native_capture.py": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+  }
+}

@@ -21,7 +21,8 @@
 - [实验目录与状态](experiments/README.md)
 - [最新 HackRF 复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
 - [前期实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
-- [最新日志：设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
+- [最新日志：双向接收基线与采集稳定性](journal/2026-12-01.md)
+- [设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
 - [参考项目与阅读入口](docs/REFERENCES.md)
@@ -41,6 +42,7 @@
 | 全频段实时频谱／瀑布图 | 已实测并启动 | 分时扫频显示 2–30／2–40 MHz；不能同时捕获整频段同一帧，未解码协议 |
 | SLAC 射频接收器复现 | 作者波形已解出 CM_SLAC_MATCH.CNF | EXP-0009，从波形生成 PCAP；不是本机现场成功 |
 | 现场 HackRF 射频解码 | EXP-0011：13 条 SLAC、5 类、11 份不同内容 | 全部车辆侧；9 个其他终端候选载荷失败；无完整双向会话或 V2GTP |
+| 新原生采集基线 | EXP-0012：120 秒，报告零溢出 | 213 个有效帧头，所选 18 个未加密载荷失败；本轮无新增 SLAC；16／20 MS/s 短测未通过 |
 | 连续采集与 Windows 格式修复 | 20 分钟实测，恢复受 stdout 文本转换影响的 IQ | 原始数据保留；55 次 USB 溢出不能靠格式修复补回；后续已改原生二进制文件输出 |
 | 旧 PCAP 解析工具 | 已有离线解析验证 | 与本次 IQ 无同步关系，不作为 RF 解调证据 |
 | HomePlug 候选时间结构 | 已完成离线分析 | 15 个所选强突发均有 5.12 µs 相关峰；与 AV 前导时间相符，未确认 Green PHY 或 SLAC |
@@ -48,7 +50,7 @@
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
-最新离线解码见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
+最新采集与失败对照见 [EXP-0012 原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md)。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
 
 ## 五分钟离线运行
 
