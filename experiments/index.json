@@ -99,6 +99,15 @@
       "recorded_date": "2026-11-30",
       "performed_date": "2026-11-30",
       "path": "EXP-0011-expanded-slac-decoding/README.md"
+    },
+    {
+      "id": "EXP-0012",
+      "slug": "bidirectional-slac-reception",
+      "title": "同步端点日志与双向 SLAC 接收对照",
+      "status": "planned",
+      "recorded_date": "2026-12-01",
+      "performed_date": null,
+      "path": "EXP-0012-bidirectional-slac-reception/README.md"
     }
   ]
 }
