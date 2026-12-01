@@ -119,6 +119,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0013-psd-snr-frequency-offset/README.md"
+    },
+    {
+      "id": "EXP-0014",
+      "slug": "psd-tuning-controls",
+      "title": "PLC 通信期间的调谐与强谱线对照",
+      "status": "completed",
+      "recorded_date": "2026-12-01",
+      "performed_date": "2026-12-01",
+      "path": "EXP-0014-psd-tuning-controls/README.md"
     }
   ]
 }
