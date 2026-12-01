@@ -1,0 +1,206 @@
+{
+  "schema": "plc-phy-lab.expanded-offline-replay-result.v1",
+  "recorded_date": "2026-12-01",
+  "source_iq_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "source_iq_bytes": 3840000000,
+  "source_saved_seconds": 120,
+  "classification_coverage": {
+    "detected_candidates": 7780,
+    "candidate_set_exactly_covered": true,
+    "unique_header_candidates": 7780,
+    "valid_frame_controls": 7452,
+    "stage_counts": {
+      "non_SOF": 5086,
+      "invalid_frame_control": 328,
+      "header_only_requested": 23,
+      "encrypted_SOF_skipped_for_SLAC_search": 2343
+    },
+    "outside_previous_window_candidates": 7568,
+    "additional_unencrypted_SOF_outside_window": 0
+  },
+  "payload_candidates": 23,
+  "baseline_valid_payloads": 4,
+  "combined_valid_rf_events": 7,
+  "remaining_candidates_without_valid_payload": 16,
+  "distinct_slac_contents": 6,
+  "by_type": [
+    {
+      "message_name": "CM_MNBC_SOUND.IND",
+      "rf_event_records": 4,
+      "distinct_contents": 4
+    },
+    {
+      "message_name": "CM_SLAC_PARM.REQ",
+      "rf_event_records": 1,
+      "distinct_contents": 1
+    },
+    {
+      "message_name": "CM_START_ATTEN_CHAR.IND",
+      "rf_event_records": 2,
+      "distinct_contents": 1
+    }
+  ],
+  "variants": [
+    {
+      "name": "cp-refine",
+      "summary_sha256": "46eecfff968ed789d2d066bcd09a7063edc814a04e4f7a3721195b2ff2b7d5be",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "stage_counts": {
+        "payload_crc_failure": 17,
+        "invalid_frame_control": 5,
+        "management_exported": 1
+      },
+      "valid_payloads": 1,
+      "retained_baseline_controls": 1,
+      "new_valid_candidates": 0,
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "payload_cp_refine": true,
+        "keep_symbol_tail": false,
+        "qpsk_phase_track": true,
+        "erasure_band_hz": null
+      }
+    },
+    {
+      "name": "keep-tail",
+      "summary_sha256": "636fa6882c6df91df5c43c75fc898890e18704e49ccd66abb62fa9a76ae30d02",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "stage_counts": {
+        "payload_crc_failure": 17,
+        "invalid_frame_control": 5,
+        "management_exported": 1
+      },
+      "valid_payloads": 1,
+      "retained_baseline_controls": 1,
+      "new_valid_candidates": 0,
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "payload_cp_refine": false,
+        "keep_symbol_tail": true,
+        "qpsk_phase_track": true,
+        "erasure_band_hz": null
+      }
+    },
+    {
+      "name": "cp-refine-keep-tail",
+      "summary_sha256": "16141a6083e124b955d8109bd9a405dc064cf99f0b85862571f80969a2fe94f5",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "stage_counts": {
+        "payload_crc_failure": 15,
+        "invalid_frame_control": 7,
+        "management_exported": 1
+      },
+      "valid_payloads": 1,
+      "retained_baseline_controls": 1,
+      "new_valid_candidates": 0,
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "payload_cp_refine": true,
+        "keep_symbol_tail": true,
+        "qpsk_phase_track": true,
+        "erasure_band_hz": null
+      }
+    },
+    {
+      "name": "band-7-21",
+      "summary_sha256": "f22b6f215f77f10ca13fc3762f5affad2805844f00ac33d581ca74fed12e87ed",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "stage_counts": {
+        "management_exported": 4,
+        "payload_crc_failure": 19
+      },
+      "valid_payloads": 4,
+      "retained_baseline_controls": 3,
+      "new_valid_candidates": 1,
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false,
+        "qpsk_phase_track": true,
+        "erasure_band_hz": [
+          7000000.0,
+          21000000.0
+        ]
+      }
+    },
+    {
+      "name": "band-8p4-19p6",
+      "summary_sha256": "ba007b5f033571462e59aba20b8c5e529bd95d54ba3ff38c09f350c37a63f41a",
+      "candidates_processed": 23,
+      "run_complete": true,
+      "time_limit_reached": false,
+      "stage_counts": {
+        "payload_crc_failure": 21,
+        "invalid_frame_control": 2
+      },
+      "valid_payloads": 0,
+      "retained_baseline_controls": 0,
+      "new_valid_candidates": 0,
+      "settings": {
+        "cpo_mode": "fc-cp",
+        "payload_cp_refine": false,
+        "keep_symbol_tail": false,
+        "qpsk_phase_track": true,
+        "erasure_band_hz": [
+          8400000.0,
+          19600000.0
+        ]
+      }
+    }
+  ],
+  "phase_slope_probe": {
+    "run_complete": true,
+    "baseline_summary_sha256": "a5284118ddd0bfef80a30954e90cbb7eac9951067ea763ffc47efd1a6d770bec",
+    "decoder_sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+    "probe_script_sha256": "e7c56430735cbd51c553923bcb617bc852cbd5cee58db8af501ae9b5684c0c0f",
+    "failed_baseline_candidates": 19,
+    "new_valid_payloads": 2,
+    "controls": 4,
+    "controls_retained": 3,
+    "hypothesis_is_measured_oscillator_cfo": false
+  },
+  "independent_verification": {
+    "completed_runs": 40,
+    "candidate_attempts": 8059,
+    "successful_replay_attempts": 17,
+    "overlapping_replays_removed": 10,
+    "exported_rf_event_records": 7,
+    "tshark_validated": true,
+    "full_private_report_sha256": "bd3ae97e493d138f1aa3a99543f1afa59c242bf7f7504944372f3c08935c12a7"
+  },
+  "limitations": [
+    "Candidate detector threshold and restricted synchronization do not prove capture of every transmitted frame.",
+    "2343 encrypted SOF header candidates are not 2343 decoded V2GTP messages.",
+    "All seven validated SLAC events share one Ethernet source; endpoint role unknown without a validated MATCH.REQ.",
+    "No validated EVSE response, complete bilateral SLAC, V2GTP, or new trustworthy SNR.",
+    "Each successful variant loses at least one original control: retain baseline and alternatives; do not replace defaults.",
+    "No new recording, complete filtered IQ copy, source deletion or wiring/gain change."
+  ],
+  "raw_iq_modified": false,
+  "new_capture": false,
+  "raw_iq_deleted": false,
+  "snr_measured": false,
+  "absolute_rf_power_calibrated": false,
+  "public_contains_endpoint_addresses_keys_packet_bytes": false,
+  "free_D_bytes_at_close": 24348483584,
+  "code_sha256": {
+    "tools/decode_slac_stream.py": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+    "tools/iq_notch.py": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+    "tools/report_slac_search.py": "55cd5c312815451cfc6927e493cd86ec0856bf10b23b2722bd3f5d9b5a829b82",
+    "experiments/EXP-0012-bidirectional-slac-reception/probe_phase_slope.py": "e7c56430735cbd51c553923bcb617bc852cbd5cee58db8af501ae9b5684c0c0f",
+    "tests/test_slac_phase_probe.py": "8c4e871b412b53998240ca9e60bc5596d4edd619fc25bb312908d7b126b3ee4b"
+  },
+  "local_orchestrator_sha256": {
+    "run_remainder.local.py": "f1e274b5afb66df349af1bcf3209c40c806267a69af218de5d352637eab951af",
+    "run_sensitivity.local.py": "627f6e2d17016528ef5e06cb22c298235e2fcbd2883e43a1c70942e01105c8ad",
+    "run_band_erasure.local.py": "a34ef7274bb0d62c771d43a2c1d6e2486debc838317598045d4697d3415f81ef"
+  }
+}

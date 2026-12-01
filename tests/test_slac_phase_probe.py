@@ -11,6 +11,37 @@ spec.loader.exec_module(probe)
 
 
 class PhaseSlopeTests(unittest.TestCase):
+    def candidate_inputs(self):
+        baseline = {"sample_rate_hz": 16000000, "center_frequency_hz": 14000000}
+        row = {"file": "stream.cs8", "candidate_sample": 1234,
+               "candidate_stream_sample": 1234, "candidate_score": 0.4,
+               "source_segments": [{"file": "stream.cs8", "sha256": "test-digest"}]}
+        return baseline, row
+
+    def test_probe_keeps_default_path_without_notch(self):
+        baseline, row = self.candidate_inputs()
+        manifest, options = probe.probe_candidate(baseline, row)
+        self.assertEqual(options, [])
+        self.assertNotIn("input_preprocessing", manifest)
+        self.assertEqual(manifest["sources"], row["source_segments"])
+        self.assertEqual(manifest["candidates"][0]["stream_sample"], 1234)
+
+    def test_probe_replays_exact_notch_metadata(self):
+        from tools.iq_notch import ComplexNotch
+        baseline, row = self.candidate_inputs()
+        baseline["input_preprocessing"] = ComplexNotch(16000000, 14000000, 16000000).description
+        manifest, options = probe.probe_candidate(baseline, row)
+        self.assertEqual(manifest["input_preprocessing"], baseline["input_preprocessing"])
+        self.assertEqual(options, ["--notch-rf-hz", "16000000.0"])
+
+    def test_probe_rejects_changed_preprocessing(self):
+        from tools.iq_notch import ComplexNotch
+        baseline, row = self.candidate_inputs()
+        baseline["input_preprocessing"] = ComplexNotch(16000000, 14000000, 16000000).description
+        baseline["input_preprocessing"]["pole_radius"] = 0.9
+        with self.assertRaisesRegex(ValueError, "exactly"):
+            probe.probe_candidate(baseline, row)
+
     def test_known_frequency_with_unknown_phase_and_initial_quadrant(self):
         for mode in (0, 1, 2):
             # Form actual sample times independently of the fitting routine.

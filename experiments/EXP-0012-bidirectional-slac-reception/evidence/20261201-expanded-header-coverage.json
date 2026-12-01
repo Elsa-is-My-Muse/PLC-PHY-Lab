@@ -1,0 +1,124 @@
+{
+  "schema": "plc-phy-lab.candidate-coverage.v1",
+  "parent_manifest_sha256": "2f0cff4369ca1c8bfc7227577865049450dc90e12e66222620c6602740d5e569",
+  "candidate_set_exactly_covered": true,
+  "detected_candidates": 7780,
+  "all_header_processes_exited_zero": true,
+  "stage_counts": {
+    "non_SOF": 5086,
+    "invalid_frame_control": 328,
+    "header_only_requested": 23,
+    "encrypted_SOF_skipped_for_SLAC_search": 2343
+  },
+  "valid_header_delimiter_types": {
+    "0": 2734,
+    "3": 21,
+    "1": 2366,
+    "2": 2331
+  },
+  "ten_second_bins": {
+    "0": {
+      "non_SOF": 248,
+      "invalid_frame_control": 2,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "10": {
+      "non_SOF": 250,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "20": {
+      "non_SOF": 248,
+      "encrypted_SOF_skipped_for_SLAC_search": 1,
+      "invalid_frame_control": 2
+    },
+    "30": {
+      "non_SOF": 250,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "40": {
+      "non_SOF": 250,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "50": {
+      "non_SOF": 249,
+      "invalid_frame_control": 1,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "60": {
+      "non_SOF": 250,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "70": {
+      "non_SOF": 250,
+      "encrypted_SOF_skipped_for_SLAC_search": 1
+    },
+    "80": {
+      "non_SOF": 132,
+      "invalid_frame_control": 119
+    },
+    "90": {
+      "non_SOF": 276,
+      "invalid_frame_control": 186,
+      "header_only_requested": 23,
+      "encrypted_SOF_skipped_for_SLAC_search": 148
+    },
+    "100": {
+      "encrypted_SOF_skipped_for_SLAC_search": 1097,
+      "non_SOF": 1344,
+      "invalid_frame_control": 6
+    },
+    "110": {
+      "encrypted_SOF_skipped_for_SLAC_search": 1090,
+      "non_SOF": 1339,
+      "invalid_frame_control": 12
+    }
+  },
+  "runs": [
+    {
+      "name": "headers-94-98",
+      "summary_sha256": "5fd617332d1201613125997eac09ed56a957c1faf3b91e86445b93d16258967e",
+      "count": 212
+    },
+    {
+      "name": "headers-00",
+      "summary_sha256": "09c841f7e5e9ab4c920ece42e8b77f1e8535ec4d40e0256131a46f440247cada",
+      "count": 1000
+    },
+    {
+      "name": "headers-01",
+      "summary_sha256": "0d052efad3edc3e7d5a438a033026e53b7469a879554d1064dc4b7ebd7b2ebc0",
+      "count": 1000
+    },
+    {
+      "name": "headers-02",
+      "summary_sha256": "b61f64e7590aceedc09c2422c0da5f65ae04d4d50906eb6b89cb8d35aa733e9e",
+      "count": 1000
+    },
+    {
+      "name": "headers-03",
+      "summary_sha256": "87332199d3b5c9ef610c5509326c9853c159d252f17f35908e56270af929dd0c",
+      "count": 1000
+    },
+    {
+      "name": "headers-04",
+      "summary_sha256": "db7624dba71be15b5fdbd30f128d288e6e81d4a99f482f71f3ec4a2f6507321a",
+      "count": 1000
+    },
+    {
+      "name": "headers-05",
+      "summary_sha256": "b585f9e5645db90a99516c81619ee9297cfea7ac3f4f34d7f2e6e7ddabac15da",
+      "count": 1000
+    },
+    {
+      "name": "headers-06",
+      "summary_sha256": "d6ff4cf06cdbb75d899c8d6d2f3186920a1dc81a05fa2f3510fa1bdfc34a059c",
+      "count": 1000
+    },
+    {
+      "name": "headers-07",
+      "summary_sha256": "0b70f2a4c9b6eb82a8ede1d1ba80937f02efdc313225b3d6aa7e3f9f977ab1dc",
+      "count": 568
+    }
+  ],
+  "scope_note": "All detected candidates from fixed full 120-second scan, not all transmitted frames; encrypted payloads not decoded."
+}

@@ -1,0 +1,578 @@
+{
+  "schema": "plc-phy-lab.blind-phase-cfo-probe.v1",
+  "run_complete": true,
+  "baseline_summary_sha256": "a5284118ddd0bfef80a30954e90cbb7eac9951067ea763ffc47efd1a6d770bec",
+  "decoder_sha256": "28622491da4332d593b465a3e0d4f44d2a10dc967e1aae7afa62550d39bde3ca",
+  "probe_script_sha256": "e7c56430735cbd51c553923bcb617bc852cbd5cee58db8af501ae9b5684c0c0f",
+  "input": "saved blind-QPSK phase estimates plus original IQ; no endpoint logs or expected bits",
+  "hypothesis_is_measured_oscillator_cfo": false,
+  "input_preprocessing": {
+    "method": "complex_first_order_iir_notch",
+    "rf_frequency_hz": 16000000.0,
+    "baseband_frequency_hz": 2000000.0,
+    "pole_radius": 0.995,
+    "warmup_samples": 8192,
+    "source_code_sha256": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660",
+    "original_iq_modified": false,
+    "sample_indices_preserved": true,
+    "note": "Experimental linear filter; removes desired energy near notch too. Not an SNR measurement."
+  },
+  "records": [
+    {
+      "baseline_candidate_index": 0,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1534259676,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -141.90520459227153,
+        "phase_fit_rms_degrees": 1.3918476039972685,
+        "max_adjacent_phase_step_degrees": 4.839801186699774
+      },
+      "fc_cp_adjust_hz": -141.90520459227153,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x6064",
+      "ethernet_sha256": "337215517fb330144398610d63fee7049bf39f40d60699a642d392917655f987",
+      "output_name": "event-00000"
+    },
+    {
+      "baseline_candidate_index": 1,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1534342499,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1077.1628959109967,
+        "phase_fit_rms_degrees": 1.4164779256061761,
+        "max_adjacent_phase_step_degrees": 21.804223741586334
+      },
+      "fc_cp_adjust_hz": -1077.1628959109967,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00001"
+    },
+    {
+      "baseline_candidate_index": 2,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1535222167,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -334.5662821733951,
+        "phase_fit_rms_degrees": 1.3620303724885465,
+        "max_adjacent_phase_step_degrees": 10.260008123565711
+      },
+      "fc_cp_adjust_hz": -334.5662821733951,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00002"
+    },
+    {
+      "baseline_candidate_index": 3,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1535258395,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -58.818462651437635,
+        "phase_fit_rms_degrees": 1.292360646932883,
+        "max_adjacent_phase_step_degrees": 3.576816983125602
+      },
+      "fc_cp_adjust_hz": -58.818462651437635,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x606a",
+      "ethernet_sha256": "050d507ac8e857925117b8075e8570c6428c72dd9d8bf353903c6b9bdf65cbdf",
+      "output_name": "event-00003"
+    },
+    {
+      "baseline_candidate_index": 4,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1535666878,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -786.5596296137857,
+        "phase_fit_rms_degrees": 1.3500117928806936,
+        "max_adjacent_phase_step_degrees": 16.40825363087786
+      },
+      "fc_cp_adjust_hz": -786.5596296137857,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x606a",
+      "ethernet_sha256": "050d507ac8e857925117b8075e8570c6428c72dd9d8bf353903c6b9bdf65cbdf",
+      "output_name": "event-00004"
+    },
+    {
+      "baseline_candidate_index": 5,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1535701386,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -701.9809457185963,
+        "phase_fit_rms_degrees": 1.7034228877260384,
+        "max_adjacent_phase_step_degrees": 16.94346434746954
+      },
+      "fc_cp_adjust_hz": -701.9809457185963,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00005"
+    },
+    {
+      "baseline_candidate_index": 6,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1536083548,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -478.1436533407835,
+        "phase_fit_rms_degrees": 1.2879728805098725,
+        "max_adjacent_phase_step_degrees": 11.534963486594869
+      },
+      "fc_cp_adjust_hz": -478.1436533407835,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00006"
+    },
+    {
+      "baseline_candidate_index": 7,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1536500440,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -441.96204068241866,
+        "phase_fit_rms_degrees": 1.9319977592419293,
+        "max_adjacent_phase_step_degrees": 13.321710938844022
+      },
+      "fc_cp_adjust_hz": -441.96204068241866,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00007"
+    },
+    {
+      "baseline_candidate_index": 8,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1536914655,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -732.2127585384438,
+        "phase_fit_rms_degrees": 1.5021108265020384,
+        "max_adjacent_phase_step_degrees": 15.864132063949029
+      },
+      "fc_cp_adjust_hz": -732.2127585384438,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00008"
+    },
+    {
+      "baseline_candidate_index": 9,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1537333932,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": 446.16980688885803,
+        "phase_fit_rms_degrees": 1.4128600497580617,
+        "max_adjacent_phase_step_degrees": 9.738070577638812
+      },
+      "fc_cp_adjust_hz": 446.16980688885803,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00009"
+    },
+    {
+      "baseline_candidate_index": 10,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1537746924,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -893.4022162828309,
+        "phase_fit_rms_degrees": 1.4859581696375168,
+        "max_adjacent_phase_step_degrees": 18.473049907143803
+      },
+      "fc_cp_adjust_hz": -893.4022162828309,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00010"
+    },
+    {
+      "baseline_candidate_index": 11,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1537790446,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1448.2468257208436,
+        "phase_fit_rms_degrees": 2.192123337151817,
+        "max_adjacent_phase_step_degrees": 32.04479043609595
+      },
+      "fc_cp_adjust_hz": -1448.2468257208436,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00011"
+    },
+    {
+      "baseline_candidate_index": 12,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1538162986,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -498.02511307034763,
+        "phase_fit_rms_degrees": 1.1206914089085178,
+        "max_adjacent_phase_step_degrees": 11.603591218168892
+      },
+      "fc_cp_adjust_hz": -498.02511307034763,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00012"
+    },
+    {
+      "baseline_candidate_index": 13,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1538579427,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -692.3935744967317,
+        "phase_fit_rms_degrees": 1.1087286141640469,
+        "max_adjacent_phase_step_degrees": 15.360463845138348
+      },
+      "fc_cp_adjust_hz": -692.3935744967317,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x6076",
+      "ethernet_sha256": "8bf854617daa336ad49f42d66d1f50194067dc6af334d3620e0f677871a0d9b3",
+      "output_name": "event-00013"
+    },
+    {
+      "baseline_candidate_index": 14,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1538620885,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -906.7913586656829,
+        "phase_fit_rms_degrees": 2.8140004424222163,
+        "max_adjacent_phase_step_degrees": 23.29773949848586
+      },
+      "fc_cp_adjust_hz": -906.7913586656829,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00014"
+    },
+    {
+      "baseline_candidate_index": 15,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1538997695,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -173.67301984861214,
+        "phase_fit_rms_degrees": 1.574298387541582,
+        "max_adjacent_phase_step_degrees": 5.118023743536404
+      },
+      "fc_cp_adjust_hz": -173.67301984861214,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00015"
+    },
+    {
+      "baseline_candidate_index": 16,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1539411901,
+      "baseline_payload_valid": true,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -803.5070138187184,
+        "phase_fit_rms_degrees": 1.1783159927851434,
+        "max_adjacent_phase_step_degrees": 17.31824451974031
+      },
+      "fc_cp_adjust_hz": -803.5070138187184,
+      "stage": "management_exported",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": true,
+      "management_type": "0x6076",
+      "ethernet_sha256": "bff8329e2eb03290f48df65857cfb6fc1097c11af455b1b54fdc11d4822308a1",
+      "output_name": "event-00016"
+    },
+    {
+      "baseline_candidate_index": 17,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1539453932,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1256.4402979090337,
+        "phase_fit_rms_degrees": 2.3396754812714007,
+        "max_adjacent_phase_step_degrees": 26.495798594404864
+      },
+      "fc_cp_adjust_hz": -1256.4402979090337,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00017"
+    },
+    {
+      "baseline_candidate_index": 18,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1539649252,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -660.4028154333972,
+        "phase_fit_rms_degrees": 1.4820162078434116,
+        "max_adjacent_phase_step_degrees": 14.049505379979385
+      },
+      "fc_cp_adjust_hz": -660.4028154333972,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00018"
+    },
+    {
+      "baseline_candidate_index": 19,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1539686054,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -921.618226251765,
+        "phase_fit_rms_degrees": 1.7939242126600246,
+        "max_adjacent_phase_step_degrees": 20.24365330748295
+      },
+      "fc_cp_adjust_hz": -921.618226251765,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00019"
+    },
+    {
+      "baseline_candidate_index": 20,
+      "source_terminal_id": 0,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1543068941,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -495.26155617579946,
+        "phase_fit_rms_degrees": 1.362192337773149,
+        "max_adjacent_phase_step_degrees": 12.341298801898265
+      },
+      "fc_cp_adjust_hz": -495.26155617579946,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00020"
+    },
+    {
+      "baseline_candidate_index": 21,
+      "source_terminal_id": 1,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1543099086,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -1052.0649858560068,
+        "phase_fit_rms_degrees": 2.7754204494650927,
+        "max_adjacent_phase_step_degrees": 22.891130911759646
+      },
+      "fc_cp_adjust_hz": -1052.0649858560068,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00021"
+    },
+    {
+      "baseline_candidate_index": 22,
+      "source_terminal_id": 2,
+      "source_segments": [
+        {
+          "file": "stream.cs8",
+          "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+        }
+      ],
+      "candidate_stream_sample": 1543163162,
+      "baseline_payload_valid": false,
+      "fit": {
+        "residual_cfo_hypothesis_hz": -515.871410299339,
+        "phase_fit_rms_degrees": 0.9002300713580129,
+        "max_adjacent_phase_step_degrees": 11.464994181997904
+      },
+      "fc_cp_adjust_hz": -515.871410299339,
+      "stage": "payload_crc_failure",
+      "frame_control_crc24_ok": true,
+      "payload_crc32_ok": false,
+      "management_type": null,
+      "ethernet_sha256": null,
+      "output_name": "event-00022"
+    }
+  ],
+  "failed_baseline_candidates": 19,
+  "new_valid_payloads": 2,
+  "controls": 4,
+  "controls_retained": 3
+}

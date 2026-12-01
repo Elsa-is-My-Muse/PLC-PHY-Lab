@@ -37,6 +37,29 @@ def phase_fit(phases, coherences, robo_mode):
             "max_adjacent_phase_step_degrees": float(np.degrees(np.max(np.abs(np.diff(phase)))))}
 
 
+def probe_candidate(baseline, row):
+    """Preserve source/preprocessing provenance for a one-candidate replay."""
+    candidate = {"selection": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
+        "sample_semantics": "preamble_template_start", "selection_is_exhaustive": False,
+        "sample_rate_hz": baseline["sample_rate_hz"],
+        "center_frequency_hz": baseline["center_frequency_hz"],
+        "sources": row["source_segments"],
+        "candidates": [{"file": row["file"], "sample": row["candidate_sample"],
+                        "stream_sample": row["candidate_stream_sample"],
+                        "correlation": row["candidate_score"]}]}
+    options = []
+    preprocessing = baseline.get("input_preprocessing")
+    if preprocessing is not None:
+        from tools.iq_notch import ComplexNotch
+        expected = ComplexNotch(baseline["sample_rate_hz"], baseline["center_frequency_hz"],
+                                preprocessing["rf_frequency_hz"]).description
+        if preprocessing != expected:
+            raise ValueError("Probe cannot reproduce baseline preprocessing exactly")
+        candidate["input_preprocessing"] = preprocessing
+        options = ["--notch-rf-hz", str(preprocessing["rf_frequency_hz"])]
+    return candidate, options
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--baseline", type=Path, required=True)
@@ -47,16 +70,15 @@ def main():
     baseline = json.loads(baseline_bytes)
     decoder = ROOT/"tools/decode_slac_stream.py"
     digest = hashlib.sha256(decoder.read_bytes()).hexdigest()
-    if not baseline.get("run_complete") or not baseline.get("qpsk_phase_track") or baseline.get("decoder_source_sha256") != digest:
+    if not baseline.get("run_complete") or baseline.get("time_limit_reached") or not baseline.get("qpsk_phase_track") or baseline.get("decoder_source_sha256") != digest:
         raise ValueError("Require a completed phase-tracked baseline with this exact decoder")
     if baseline["cpo_mode"] != "fc-cp" or baseline.get("payload_cp_refine") or baseline.get("keep_symbol_tail") or baseline.get("erasure_band_hz"):
         raise ValueError("This probe expects the baseline receiver settings")
     args.output_dir.mkdir(parents=True, exist_ok=False)
-    # All failed payloads plus first, highest-CFO, and last verified SLAC controls.
+    # All failed payloads plus every verified SLAC control; no selective omission.
     controls = [i for i,r in enumerate(baseline["results"]) if r.get("slac_message") and r.get("payload_crc32_ok")]
     selected = [i for i,r in enumerate(baseline["results"]) if r.get("decode_stage") == "payload_crc_failure"]
-    if controls:
-        selected += [controls[0], max(controls, key=lambda i: abs(baseline["results"][i]["fc_cp_frequency_offset_hz"])), controls[-1]]
+    selected += controls
     records = []
     for index in sorted(set(selected)):
         row = baseline["results"][index]
@@ -64,20 +86,18 @@ def main():
         adjustment = baseline.get("fc_cp_adjust_hz", 0)+fit["residual_cfo_hypothesis_hz"]
         if abs(adjustment) > 5000 or fit["max_adjacent_phase_step_degrees"] >= 44:
             raise ValueError("Phase hypothesis outside bounded probe assumptions")
-        candidate = {"selection": "One baseline candidate; phase-slope CFO hypothesis; no expected bits",
-            "sample_semantics": "preamble_template_start", "candidates": [{"file": row["file"],
-            "sample": row["candidate_sample"], "correlation": row["candidate_score"]}]}
+        candidate, preprocessing_options = probe_candidate(baseline, row)
         manifest = args.output_dir/f"candidate-{index:05d}.json"
         manifest.write_text(json.dumps(candidate, indent=2)+"\n", encoding="utf-8", newline="\n")
         output = args.output_dir/f"event-{index:05d}"
         command = [sys.executable, "-u", "-m", "tools.decode_slac_stream", "--session", str(args.session),
             "--output-dir", str(output), "--candidates-json", str(manifest), "--cpo-mode", "fc-cp",
             "--qpsk-phase-track", "--fc-cp-adjust-hz", str(adjustment), "--preamble-radius-us", "8",
-            "--max-segments", "1000", "--per-segment", "1", "--seconds-limit", "60", "--pre-ms", "0.08", "--post-ms", "1.5"]
+            "--max-segments", "1000", "--per-segment", "1", "--seconds-limit", "60", "--pre-ms", "0.08", "--post-ms", "1.5"] + preprocessing_options
         with (args.output_dir/f"event-{index:05d}.console.local.log").open("wb") as log:
             subprocess.run(command, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, check=True, timeout=90)
         summary = json.loads((output/"summary.json").read_text())
-        if not summary.get("run_complete") or summary["candidates_processed"] != 1:
+        if not summary.get("run_complete") or summary.get("time_limit_reached") or summary["candidates_processed"] != 1:
             raise ValueError("Probe incomplete")
         result = summary["results"][0]
         record = {"baseline_candidate_index": index, "source_terminal_id": row["source_terminal_id"],
@@ -92,7 +112,8 @@ def main():
         "baseline_summary_sha256": hashlib.sha256(baseline_bytes).hexdigest(),
         "decoder_sha256": digest, "probe_script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "input": "saved blind-QPSK phase estimates plus original IQ; no endpoint logs or expected bits",
-        "hypothesis_is_measured_oscillator_cfo": False, "records": records,
+        "hypothesis_is_measured_oscillator_cfo": False,
+        "input_preprocessing": baseline.get("input_preprocessing"), "records": records,
         "failed_baseline_candidates": sum(not r["baseline_payload_valid"] for r in records),
         "new_valid_payloads": sum(not r["baseline_payload_valid"] and r["payload_crc32_ok"] for r in records),
         "controls": sum(r["baseline_payload_valid"] for r in records),
