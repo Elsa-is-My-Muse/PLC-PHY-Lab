@@ -4,9 +4,9 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。原始 IQ、PCAP、地址和密钥留在本地。
+> 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
-> 2026-12-01 更新：[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)将同一份 120 秒 IQ 的已验证结果从 7 条补至 **9 条 SLAC、3 类消息、8 份不同内容**；新增两条 SOUND，仍有 14 个未加密候选载荷失败。此前已分类全部 7,780 个检测候选。尚无可确认的桩侧应答或 V2GTP；新旧录音分别统计。没有重新录制或删除 IQ，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
+> 2026-12-01 更新：[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)将同一份 120 秒 IQ 的已验证结果从 7 条补至 **9 条 SLAC、3 类消息、8 份不同内容**；新增两条 SOUND，仍有 14 个未加密候选载荷失败。此前已分类全部 7,780 个检测候选。尚无可确认的桩侧应答或 V2GTP；新旧录音分别统计。本轮解码未新增录制；后续经用户确认清理旧 IQ，现保留最新完整录制及旧关键片段，共 **4.08 GB**，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
 
 2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，当前接收链保留限幅器和标称 30 dB 的 VAT-30A+。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 

@@ -1,0 +1,213 @@
+{
+  "schema": "plc-phy-lab.authorized-iq-cleanup-result.v1",
+  "status": "completed",
+  "started_at_local": "2026-12-01T14:49:54.0017665+08:00",
+  "completed_at_local": "2026-12-01T14:51:56.5767633+08:00",
+  "approved_plan_sha256": "3bf935777f4b6f9d34622b1a1a2258f8e5e7e76f93ab1099f17bee57cfa660e7",
+  "deleted_iq_files": 533,
+  "deleted_iq_bytes": 68960605615,
+  "deleted_session_count": 29,
+  "retained_iq_files": 2,
+  "retained_iq_bytes": 4080000000,
+  "preserved_files_size_and_mtime_unchanged": true,
+  "retained_hashes_rechecked_after_deletion": true,
+  "excerpt_source_ranges_rechecked_before_deletion": true,
+  "free_bytes_before": 24078254080,
+  "free_bytes_after": 93040291840,
+  "observed_free_bytes_increase": 68962037760,
+  "permanent_exact_file_deletion": true,
+  "recursive_directory_deletion": false,
+  "new_capture": false,
+  "limitations": "Deleted historical intervals and full source files cannot be replayed or rehashed. Excerpt coordinates require the stored original sample offset. Logs, PCAPs, metadata and analysis preserved.",
+  "retained_files": [
+    {
+      "file": "slac-rawio16-bw15-20261201-114600/stream.cs8",
+      "bytes": 3840000000,
+      "sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1"
+    },
+    {
+      "file": "slac-key-window-20261130-54s-66s/stream.cs8",
+      "bytes": 240000000,
+      "sha256": "59077a710ae1460684b2566fa23971387213bcf5ee6652faad627071cb870634"
+    }
+  ],
+  "preserved_files_including_two_retained_iq": 17335,
+  "deleted_sessions": [
+    {
+      "directory": "native-file-validation-20261130",
+      "iq_files": 1,
+      "iq_bytes": 120000000
+    },
+    {
+      "directory": "native-wideband-validation-20261130",
+      "iq_files": 1,
+      "iq_bytes": 400000000
+    },
+    {
+      "directory": "pilot-10MSps-20261130_171329",
+      "iq_files": 3,
+      "iq_bytes": 120000000
+    },
+    {
+      "directory": "pilot-16MSps-20261130_171200",
+      "iq_files": 2,
+      "iq_bytes": 112114654
+    },
+    {
+      "directory": "pilot-20261130_171108",
+      "iq_files": 1,
+      "iq_bytes": 59306262
+    },
+    {
+      "directory": "pilot-direct20-20261130_171246",
+      "iq_files": 1,
+      "iq_bytes": 240000000
+    },
+    {
+      "directory": "slac-baseline-20261201-1000",
+      "iq_files": 1,
+      "iq_bytes": 2400000000
+    },
+    {
+      "directory": "slac-restored-complete-20261130",
+      "iq_files": 240,
+      "iq_bytes": 23987749415
+    },
+    {
+      "directory": "slac-restored-first120-20261130",
+      "iq_files": 24,
+      "iq_bytes": 2397875860
+    },
+    {
+      "directory": "slac-session-20261130_171435",
+      "iq_files": 240,
+      "iq_bytes": 24000000000
+    },
+    {
+      "directory": "slac-transport10-idle-bw8-20261201-1016",
+      "iq_files": 1,
+      "iq_bytes": 240000000
+    },
+    {
+      "directory": "slac-transport16-idle-bw8-20261201-1014",
+      "iq_files": 1,
+      "iq_bytes": 97779712
+    },
+    {
+      "directory": "slac-transport20-bw8-20261201-1012",
+      "iq_files": 1,
+      "iq_bytes": 49283072
+    },
+    {
+      "directory": "slac-transport20-idle-bw8-20261201-1013",
+      "iq_files": 1,
+      "iq_bytes": 48496640
+    },
+    {
+      "directory": "transport10-portB-bw8-20261201-1036",
+      "iq_files": 1,
+      "iq_bytes": 240000000
+    },
+    {
+      "directory": "transport10-usbC-bw8-20261201-1051",
+      "iq_files": 1,
+      "iq_bytes": 240000000
+    },
+    {
+      "directory": "transport16-portB-bw8-20261201-1037",
+      "iq_files": 1,
+      "iq_bytes": 384000000
+    },
+    {
+      "directory": "transport16-rawio-on-60s-bw8-20261201-111533",
+      "iq_files": 1,
+      "iq_bytes": 1920000000
+    },
+    {
+      "directory": "transport16-rawio-on-q32-60s-bw15-20261201-112211",
+      "iq_files": 1,
+      "iq_bytes": 1920000000
+    },
+    {
+      "directory": "transport16-rawio-on-q32-60s-bw8-20261201-112037",
+      "iq_files": 1,
+      "iq_bytes": 1920000000
+    },
+    {
+      "directory": "transport16-usbC-bw8-20261201-1052",
+      "iq_files": 1,
+      "iq_bytes": 384000000
+    },
+    {
+      "directory": "transport20-portB-bw8-20261201-1038",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    },
+    {
+      "directory": "transport20-rawio-off-bw8-20261201-1116",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    },
+    {
+      "directory": "transport20-rawio-off-repeat-bw8-20261201-111235",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    },
+    {
+      "directory": "transport20-rawio-on-60s-bw8-20261201-111321",
+      "iq_files": 1,
+      "iq_bytes": 2400000000
+    },
+    {
+      "directory": "transport20-rawio-on-bw8-20261201-1111",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    },
+    {
+      "directory": "transport20-rawio-on-q32-60s-bw8-20261201-111802",
+      "iq_files": 1,
+      "iq_bytes": 2400000000
+    },
+    {
+      "directory": "transport20-steady-bw8-20261201-1027",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    },
+    {
+      "directory": "transport20-usbC-bw8-20261201-1053",
+      "iq_files": 1,
+      "iq_bytes": 480000000
+    }
+  ],
+  "hash_checks": {
+    "all_533_deleted_files_hashed_before_deletion": true,
+    "historical_hashes_matched": 532,
+    "missing_prior_hash_files": 1,
+    "missing_prior_hash_note": "pilot-direct20-20261130_171246/capture.cs8 had no prior per-file hash; its actual hash was recorded before deletion.",
+    "retained_iq_hashed_before_and_after": true,
+    "excerpt_reconstructed_from_original_source_ranges_before_deletion": true
+  },
+  "excerpt": {
+    "source_saved_sample_interval_seconds": [
+      54,
+      66
+    ],
+    "source_sample_rate_hz": 10000000,
+    "original_sample_offset": 540000000,
+    "known_verified_slac_events_in_interval": 13,
+    "known_verified_management_events_in_interval": 15,
+    "all_prior_report_attempt_positions_in_interval": true,
+    "new_decoder_replay_performed": false,
+    "source_manifest_sha256": "be3341d2e6375388dc8a0ac923800a7bb6920aafdc768d14291afa83d0977dbf"
+  },
+  "local_audit_sha256": {
+    "approved-plan.local.json": "3bf935777f4b6f9d34622b1a1a2258f8e5e7e76f93ab1099f17bee57cfa660e7",
+    "preflight.local.json": "4af47ee7aac7f2d76d8064ad4ac3020b617cdfe6b0b09623e73559d153b20fc5",
+    "deletion-ledger.local.jsonl": "daf8820927e93df2d3590fdc097482e2e30ce4e4379dbf7f3899b52dd822405f",
+    "cleanup-result.local.json": "3f009bda0d934002f1b014f3bb70c9b9e5b4adc6afaf758debebdf861e281148",
+    "preserved-files-before.local.json": "7809e577f96f18c04c08b0ac651fbc4c4a0c97e4b0faf8fd96897f01c2fc735a"
+  },
+  "local_deletion_script_sha256": "aedf0313a9109c64be428b6bc9cd3c8fcc966b3ee4ba89eca9660f7a8c4553c5",
+  "scope": "D:/PLC-PHY-Lab-Captures only; C-drive data/raw, cache and build files untouched.",
+  "raw_iq_or_packets_published": false
+}
