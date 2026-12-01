@@ -50,7 +50,7 @@
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 
-最新采集与失败对照见 [EXP-0012 原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md)。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
+最新采集与失败对照见 [EXP-0012 原生基线](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-baseline.md) 和 [USB 换口复测](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-usb-port-comparison.md)；换口后的 16／20 MS/s 仍报告溢出。已验证的历史 SLAC 见 [EXP-0011：扩大 SLAC 搜索与方向核对](experiments/EXP-0011-expanded-slac-decoding/README.md)；采集和字节恢复见 [EXP-0010](experiments/EXP-0010-slac-continuous-capture/README.md)。
 
 ## 五分钟离线运行
 

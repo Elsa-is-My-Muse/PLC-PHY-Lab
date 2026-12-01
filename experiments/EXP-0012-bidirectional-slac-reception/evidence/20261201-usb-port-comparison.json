@@ -1,0 +1,213 @@
+{
+  "schema": "plc-phy-lab.usb-port-comparison.v1",
+  "recorded_date": "2026-12-01",
+  "receive_only": true,
+  "operator_change": "User reported moving the USB plug; Windows location changed from port 2 to port 3 on the same controller.",
+  "independent_variable": "USB physical port",
+  "rf_configuration": {
+    "center_frequency_hz": 14000000,
+    "analog_bandwidth_hz": 8000000,
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "rf_amp": false,
+    "antenna_power": false
+  },
+  "rf_setup": {
+    "coupler": "MICU300A-S",
+    "limiter": "VLM-33W-2W-S+",
+    "retained_attenuator": "VAT-30A+",
+    "removed_attenuator": "VAT-10A+",
+    "geometry": "Whole intact charging cable, including CP and PE, through the clamp.",
+    "physical_verification": "Prior user reports; not independently inspected during this comparison."
+  },
+  "unchanged_by_operator": [
+    "RF configuration",
+    "recording program",
+    "driver",
+    "firmware"
+  ],
+  "usb_cable_unchanged_assumption": "User reported only a port change; physical cable identity was not independently verified.",
+  "firmware_or_driver_change_performed": false,
+  "old_usb_location": "Port_#0002.Hub_#0001",
+  "new_usb_topology": {
+    "status": "OK",
+    "name": "HackRF One",
+    "properties": {
+      "DEVPKEY_Device_LocationInfo": "Port_#0003.Hub_#0001",
+      "DEVPKEY_Device_DriverVersion": "10.0.26100.9818",
+      "DEVPKEY_Device_Service": "WINUSB",
+      "DEVPKEY_Device_LocationPaths": [
+        "PCIROOT(0)#PCI(1400)#USBROOT(0)#USB(3)",
+        "ACPI(_SB_)#ACPI(PC00)#ACPI(XHCI)#ACPI(RHUB)#ACPI(HS03)"
+      ],
+      "DEVPKEY_Device_DriverProvider": "Microsoft"
+    },
+    "parents": [
+      {
+        "class": "USB",
+        "name": "USB 根集线器(USB 3.0)"
+      },
+      {
+        "class": "USB",
+        "name": "Intel(R) USB 3.10 可扩展主机控制器 - 1.20 (Microsoft)"
+      },
+      {
+        "class": "System",
+        "name": "PCI Express 根复合体"
+      }
+    ]
+  },
+  "different_usb_controller_tested": false,
+  "scheduling": "Sequential recordings; lab sweep and decoder stopped. File audits started after all three captures closed.",
+  "recording_policy": "Requested 12 seconds of samples per rate without stop-on-overrun; no-data, elapsed-time and free-space limits remained enabled.",
+  "requested_new_slac_trigger": false,
+  "plc_state": "Unknown; no protocol decode or identity claims from these transport tests.",
+  "code_sha256_committed_lf_bytes": {
+    "tools/record_stream.py": "6d5ef8d4c6c00dfd549f3b7818f190217ab96303a88684613e00403c56d3ffe2",
+    "tools/audit_native_capture.py": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+  },
+  "runs": [
+    {
+      "sample_rate_hz": 10000000,
+      "audit_evidence": "20261201-transport10-portB-capture-audit.json",
+      "started_host_local": "2026-12-01T10:36:49.905453+08:00",
+      "closed_host_local": "2026-12-01T10:37:02.022929+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 240000000,
+      "source_sha256": "4ea8aefb22bf8a7961e28dccc4e97462b02236e9f63413270e228a2ef2088c24",
+      "receiver_log_sha256": "fa17fac04be2561f0af25cf1a07db803a6e02a394e7cf570a43f794fe487afcb",
+      "reported_cumulative_overruns": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "consecutive_counter_increases": 0,
+      "maximum_reported_overruns": 0,
+      "longest_overrun_bytes": 0,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "all_saved_components_scanned": true,
+      "rail_component_count": 0,
+      "rail_component_fraction": 0.0
+    },
+    {
+      "sample_rate_hz": 16000000,
+      "audit_evidence": "20261201-transport16-portB-capture-audit.json",
+      "started_host_local": "2026-12-01T10:37:31.350290+08:00",
+      "closed_host_local": "2026-12-01T10:37:43.473548+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 384000000,
+      "source_sha256": "44f20620b5781e23581535e1a0c1a17b62f23292903c126e5d8959d5399e33c6",
+      "receiver_log_sha256": "cd3ea5de418102fd691ed26a338b9867f603893d3ef06d2757e020b72274667e",
+      "reported_cumulative_overruns": [
+        1,
+        13,
+        14,
+        30,
+        39,
+        63,
+        91,
+        95,
+        104,
+        112,
+        114,
+        133,
+        133
+      ],
+      "consecutive_counter_increases": 11,
+      "maximum_reported_overruns": 133,
+      "longest_overrun_bytes": 3808,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "all_saved_components_scanned": true,
+      "rail_component_count": 52,
+      "rail_component_fraction": 1.3541666666666666e-07
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "audit_evidence": "20261201-transport20-portB-capture-audit.json",
+      "started_host_local": "2026-12-01T10:38:26.830038+08:00",
+      "closed_host_local": "2026-12-01T10:38:39.192387+08:00",
+      "requested_seconds": 12,
+      "saved_sample_seconds": 12.0,
+      "byte_count": 480000000,
+      "source_sha256": "75ea4422040cf041a0685428fab21ffd8b54301f38e4afba6a6af12123bdab73",
+      "receiver_log_sha256": "265ebf9140f954cb603b49070ce67e446b19a01f41cb897a6c4dcd7354b052df",
+      "reported_cumulative_overruns": [
+        149,
+        296,
+        442,
+        589,
+        737,
+        887,
+        1032,
+        1176,
+        1324,
+        1474,
+        1617,
+        1761,
+        1778,
+        1778
+      ],
+      "consecutive_counter_increases": 12,
+      "maximum_reported_overruns": 1778,
+      "longest_overrun_bytes": 12864,
+      "receiver_return_code": 0,
+      "capture_complete_reported": true,
+      "all_saved_components_scanned": true,
+      "rail_component_count": 64,
+      "rail_component_fraction": 1.3333333333333334e-07
+    }
+  ],
+  "comparisons": [
+    {
+      "sample_rate_hz": 10000000,
+      "old_audit_evidence": "20261201-transport10-idle-capture-audit.json",
+      "old_saved_seconds": 12,
+      "old_overruns": 0,
+      "new_saved_seconds": 12,
+      "new_overruns": 0
+    },
+    {
+      "sample_rate_hz": 16000000,
+      "old_audit_evidence": "20261201-transport16-idle-capture-audit.json",
+      "old_saved_seconds": 3.055616,
+      "old_overruns": 1,
+      "new_saved_seconds": 12,
+      "new_overruns": 133,
+      "comparison_limit": "Old run stopped at the first reported overrun; counts over different durations do not establish a degradation ratio."
+    },
+    {
+      "sample_rate_hz": 20000000,
+      "old_audit_evidence": "20261201-transport20-steady-capture-audit.json",
+      "old_saved_seconds": 12,
+      "old_overruns": 1753,
+      "new_saved_seconds": 12,
+      "new_overruns": 1778
+    }
+  ],
+  "conclusions": [
+    "Moving from root-hub port 2 to port 3 did not eliminate the reported high-rate overruns.",
+    "Both new high-rate tests accumulated further overruns after the first log report.",
+    "All files reached their requested byte counts and returned exit code zero despite the high-rate overruns.",
+    "The 10 MS/s run reported zero overruns; independent sample continuity is not proven.",
+    "The exact controller, driver, cable, firmware or device cause remains unisolated.",
+    "This result does not explain the earlier zero-reported-overrun baseline payload failures and does not establish a fault in RF protection components."
+  ],
+  "sample_continuity_independently_verified": false,
+  "new_slac_or_v2gtp_decode_performed": false,
+  "next_controlled_change": "With reception stopped, keep port 3 and the RF setup fixed and replace only the USB data cable; repeat the same bounded rate checks.",
+  "final_receiver_state": "No hackrf_transfer or hackrf_sweep process found after all audits."
+}
