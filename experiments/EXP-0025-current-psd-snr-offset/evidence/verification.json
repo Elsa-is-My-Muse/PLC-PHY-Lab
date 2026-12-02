@@ -1,0 +1,11 @@
+{
+  "schema": "plc-phy-lab.rf-snapshot-independent-check.v1",
+  "method": "Independent NumPy FFT, explicit periodic Hann and density normalization; no scipy Welch or rf_metrics calls",
+  "welch_blocks_verified": 57,
+  "bins_verified": 16384,
+  "burst_windows_verified": 30,
+  "max_mean_psd_relative_error": 1.1445713956614867e-06,
+  "max_conditional_ratio_error_db": 3.552713678800501e-15,
+  "max_background_power_relative_error": 2.220446049250313e-16,
+  "integrated_full_digital_mean_power_unit2": 0.11872474410951368
+}

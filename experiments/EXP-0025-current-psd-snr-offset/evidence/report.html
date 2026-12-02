@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>PLC 射频指标</title>
+<style>body{max-width:1100px;margin:30px auto;font:16px/1.7 system-ui;padding:0 18px;color:#203047}img{width:100%}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd5df;padding:8px;text-align:left}small{color:#536578}</style>
+<h1>PLC 射频指标：有限时长 IQ 测量</h1><p>rf-metrics-current-14mhz-20261202-182135</p>
+<p><b>PSD：</b>已计算双边 Welch 功率谱密度，单位为归一化样本单位²/Hz（未标定为 dBm/Hz）。
+中心 14 MHz，16 MS/s，图中重点为 8–21 MHz；不代表同时覆盖整个 2–30 MHz。</p>
+<p><b>局部信号／背景比：</b>5.13 dB（范围 4.94–5.47；10 个窗口）。使用 8–21 MHz 内排除四处强线后的 12 MHz，
+背景包含噪声、干扰和可能漏检的通信，按 10 log10((P突发−P背景)/P背景) 计算。这是有条件的 S/(N+I)，不是调制解调器真实 SNR。</p>
+<p><b>频偏：</b>0/10 个窗口通过两种陷波模式及前导／CP 交叉检查。
+只保留每个突发的相对频偏候选；未标定时钟、未区分发送端，不给出设备绝对频偏或 ppm。</p>
+<img src="psd-background.png" alt="原始 PSD 与局部背景"><img src="ratios-frequency.png" alt="条件功率比与频偏诊断">
+<table><tr><th>选择窗口</th><th>条件信号／背景比（dB）</th><th>相对频偏候选</th></tr><tr><td>event-00</td><td>5.03</td><td>未通过交叉检查</td></tr><tr><td>event-01</td><td>5.16</td><td>未通过交叉检查</td></tr><tr><td>event-02</td><td>4.99</td><td>未通过交叉检查</td></tr><tr><td>event-03</td><td>5.21</td><td>未通过交叉检查</td></tr><tr><td>event-04</td><td>5.25</td><td>未通过交叉检查</td></tr><tr><td>event-05</td><td>5.11</td><td>未通过交叉检查</td></tr><tr><td>event-06</td><td>5.47</td><td>未通过交叉检查</td></tr><tr><td>event-07</td><td>5.15</td><td>未通过交叉检查</td></tr><tr><td>event-08</td><td>4.94</td><td>未通过交叉检查</td></tr><tr><td>event-09</td><td>4.94</td><td>未通过交叉检查</td></tr></table>
+<p><small>本报告来自一次 3 秒快照，不是实时刷新。原始 IQ 保留在本机；完整参数及每个窗口结果见 report.json，数值见 CSV。波形相关与能量区间均不等于已解码报文。</small></p></html>

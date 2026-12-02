@@ -218,6 +218,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0024-stopped-plc-background-control/README.md"
+    },
+    {
+      "id": "EXP-0025",
+      "slug": "current-psd-snr-offset",
+      "title": "实时频谱后的三秒 PSD、条件信噪比与频偏检查",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0025-current-psd-snr-offset/README.md"
     }
   ]
 }

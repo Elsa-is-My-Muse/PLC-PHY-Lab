@@ -48,3 +48,27 @@ HackRF One 的采样率最高 20 MS/s，单台设备不能同时连续记录 2�
 2026-11-30 已在现有 HackRF One／固件 2024.02.1 上接收验证，并打开交互窗口。实测摘要和截图见 [EXP-0007](../../experiments/EXP-0007-live-fullband-sweep/README.md)。解析测试覆盖交错频段排序、裁剪、缺段、结束时残片、重复时间戳和损坏数据。
 
 实现参考 [HackRF 2024.02.1 的 hackrf_sweep.c](https://github.com/greatscottgadgets/hackrf/blob/v2024.02.1/host/hackrf-tools/src/hackrf_sweep.c)，参数可用 `hackrf_sweep -h` 核对；硬件范围见 [HackRF One 官方说明](https://hackrf.readthedocs.io/en/latest/hackrf_one.html)。本项目没有移植其 C 实现，而是读取已安装程序输出。
+## 三秒快照：PSD、条件信号／背景比与频偏检查
+
+本机已另配桌面入口“PLC射频指标测量（3秒）”。每次双击执行一次有限时长测量，自动打开包含图表和数值的本地 HTML 报告：
+
+1. 暂时关闭本项目正在运行的扫频窗口并释放 HackRF。
+2. 保持 IF32／VGA32、RF AMP 与端口供电关闭，以 14 MHz 中心、16 MS/s、15 MHz 模拟带宽录制 3 秒。
+3. 采集完成后恢复原来正在接收的本项目扫频窗口，再离线计算指标。
+4. 每次保留一个 **96 MB IQ 文件**，默认在 `D:/PLC-PHY-Lab-Captures/rf-metrics-current-14mhz-时间戳/`；报告在 `data/processed/rf-metrics-时间戳/report.html`。不会自动循环，也不会自动删除旧会话。
+
+```powershell
+.\scripts\measure_rf_snapshot.ps1
+```
+
+当前脚本使用本机已验证的 `.cache/hackrf-winusb-lab/runtime-2024-rawio-q32` 与已固定哈希的 HomePlug 前导模板；这些本地依赖不随仓库发布。缺失时会报错，不自动更换接收运行库或驱动。
+
+已有 IQ 可以重算，不再占用设备或增加原始 IQ：
+
+```powershell
+.\scripts\measure_rf_snapshot.ps1 -Session 'D:/PLC-PHY-Lab-Captures/你的会话目录'
+```
+
+当前分析配置固定为 16 MS/s、14 MHz 中心、`[0.10,2.95) s`，用于本项目的三秒会话。PSD 纵轴为归一化样本单位平方／Hz，尚未标定为 dBm/Hz；图中重点是 8–21 MHz。条件信号／背景比只积分排除四处强线后保留的 12 MHz，并对突发前后背景及模板控制位置进行筛查；不能作为整带或调制解调器真实 SNR。频偏只有跨重复结构、滤波模式与背景控制均通过时才列为每个突发的相对候选；设备绝对 CFO／ppm 保持未确认。
+
+本次实测结果与方法见 [EXP-0025](../../experiments/EXP-0025-current-psd-snr-offset/README.md)。

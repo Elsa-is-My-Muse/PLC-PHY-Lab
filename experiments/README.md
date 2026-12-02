@@ -34,5 +34,6 @@
 | EXP-0022 | [启动后的宽带突发、PSD 与局部背景](EXP-0022-startup-bursts-psd-background/README.md) | 新增 96 MB；宽带突发最大抬升 7.472 dB，示例条件性比值 5.608 dB；PLC 身份与 CFO 待验证，16 MHz 强线仍在 |
 | EXP-0023 | [多突发背景、分频带功率与重复结构](EXP-0023-multi-burst-background-repetition/README.md) | 无新 IQ；10 样本条件性比值 4.757–5.651 dB，129/130 小带通过背景筛选；前导匹配明显，三陷波 CFO 仅 3/10 通过诊断 |
 | EXP-0024 | [PLC 停止后的同接线背景对照](EXP-0024-stopped-plc-background-control/README.md) | 新增两份共 192 MB；I 有溢出而排除，J 零报告溢出但仍有 71 个前导特征短区间；约 40 ms 间隔，不能当作纯噪声 |
+| EXP-0025 | [三秒 PSD、条件信噪比与频偏检查](EXP-0025-current-psd-snr-offset/README.md) | 新增 96 MB；十窗口条件比值 4.936–5.465 dB，中位 5.128 dB；频偏未通过交叉检查；新增快照测量入口 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。
