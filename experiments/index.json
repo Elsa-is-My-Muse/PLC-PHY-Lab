@@ -173,6 +173,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0019-restored-field-reader-unplugged/README.md"
+    },
+    {
+      "id": "EXP-0020",
+      "slug": "fine-time-field-diagnostics",
+      "title": "RFID 保持断电后的短时功率与未归因谱线诊断",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0020-fine-time-field-diagnostics/README.md"
     }
   ]
 }

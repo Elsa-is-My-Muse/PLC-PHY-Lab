@@ -88,8 +88,11 @@ Z_in = 50 * (1 + Gamma_in)/(1 - Gamma_in) ≈ 50.01 ohm
 
 ## 18:55 读卡器拔除报告后的复测
 
-[EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md) 在继承本页接法的状态下再录 1 秒、32 MB，已停止。16 MHz 区域相对 D 只低 0.028 dB；13.56 MHz 宽／窄窗口分别低 0.038／0.389 dB。D 的读卡器状态未记录，且原耦合链已断开，这不能排除 RFID 通过原现场链耦入。恢复现场前先放回 VAT-30A+；用户确认恢复后才做原链的读卡器开／关／开控制。
+[EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md) 在继承本页接法的状态下再录 1 秒、32 MB，已停止。16 MHz 区域相对 D 只低 0.028 dB；13.56 MHz 宽／窄窗口分别低 0.038／0.389 dB。D 的读卡器状态未记录，且原耦合链已断开，这不能排除 RFID 通过原现场链耦入。恢复现场前先放回 VAT-30A+；原先提出的原链读卡器开／关控制，已按 12 月 2 日持续不供电的指示暂停。
 
 ## 2026-12-02：现场接收链已恢复
 
 用户已报告恢复原 30 dB 现场接收链，临时端接不再登记为当前接法。[EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md) 已采一秒，16 MHz 区域比前一天端接 E 低约 45.10 dB；跨日且输入网络改变，不能计算插损或归因 RFID。本轮未见明显掩码功率突发，有效 PLC 入链待验证。当前接收已停止。
+
+
+2026-12-02 后续：用户明确保持 RFID 不供电，原先的重新供电对照暂停。[EXP-0020](../experiments/EXP-0020-fine-time-field-diagnostics/README.md) 已复用 F 做短时分析，没有新 IQ；当前优先核对真实 PLC 交互与取样路径，未启动新的接线或采样操作。

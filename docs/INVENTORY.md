@@ -44,3 +44,6 @@
 ## 2026-12-02：现场链已恢复
 
 用户报告原接收链已恢复，现登记 MICU300A-S、限幅器、VAT-30A+ 与 HackRF，VAT-10A+ 在链外；临时端接另存历史。[EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md) 已录一秒并停止。通信恢复是上下文报告，读卡器断开状态继承前一日报告，实物与有效 PLC 入链未独立确认。16 MHz 主强线本次不再突出，也未见此前明显功率突发，不代表来源归因或 SNR 改善。
+
+
+用户随后明确“不给RFID供电了”，当前计划记录为 RFID 持续不供电；不会据此改写 F 的继承状态或认定已独立验证 RF 场关闭。[EXP-0020](../experiments/EXP-0020-fine-time-field-diagnostics/README.md) 离线复用 F，不改接线、不新增器材或 IQ。

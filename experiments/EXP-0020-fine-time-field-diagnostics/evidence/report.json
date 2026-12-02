@@ -1,0 +1,923 @@
+{
+  "schema": "plc-phy-lab.fine-time-energy.v1",
+  "created_at_utc": "2026-12-02T07:37:21.487289+00:00",
+  "field_source_sha256": "a1654561871c3db3288b8a90b28c14239995680299eda58a458a46d8e45d7054",
+  "control_source_sha256": "e62a7b11444b3a1a7157eb3da3b29f5895a4bf0e77f9aaf1d43a9a5d97ecead1",
+  "both_source_hashes_verified_this_run": true,
+  "profile_sha256": "c897e510bf8b0472c5bf74d0311833f0ee79c85b2571c513ce0678854ee98dba",
+  "previous_report_sha256": "56601120dc76c7a342017b1297d616121706c304555a9b2e5578f54de33cd679",
+  "field_capture_reader_state_preserved": "unplugged_user_reported_inherited",
+  "field_capture_plc_state_preserved": "communicating_user_reported",
+  "receiver_settings": {
+    "sample_rate_hz": 16000000,
+    "analog_bandwidth_hz": 15000000,
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "rf_amp": false,
+    "antenna_power": false,
+    "format": "cs8"
+  },
+  "center_frequency_hz": 14000000,
+  "field_analysis_saved_seconds": [
+    0.1,
+    0.95
+  ],
+  "psd": {
+    "fft_length": 2048,
+    "fft_bin_spacing_hz": 7812.5,
+    "window": "periodic Hann",
+    "overlap_samples": 1024,
+    "equivalent_noise_bandwidth_hz": 11718.75,
+    "scaling": "two-sided density; no detrend; mean of linear periodograms",
+    "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+    "rf_power_calibrated": false
+  },
+  "window_duration_us": 128,
+  "hop_samples": 1024,
+  "hop_duration_us": 64,
+  "display_frequency_average_bins": 16,
+  "display_frequency_spacing_hz": 125000,
+  "field_frame_count": 13280,
+  "field_trailing_unanalyzed_samples": 256,
+  "field_bands": [
+    {
+      "name": "common_raw",
+      "band_hz": [
+        8000000,
+        21000000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 13000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 0.0006176238279880159,
+      "min_power_unit2": 0.0005371836070615092,
+      "max_power_unit2": 0.0007122871911264383,
+      "p95_lift_over_own_median_db": 0.25174192678730123,
+      "p99_lift_over_own_median_db": 0.3520156546999628,
+      "max_lift_over_own_median_db": 0.619310918364242,
+      "maximum_frame_start_saved_sample": 11200000,
+      "frames_above_own_median": {
+        "1db": 0,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "common_masked",
+      "band_hz": [
+        8000000,
+        21000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 12000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 0.0001932428138936636,
+      "min_power_unit2": 0.0001655354882752288,
+      "max_power_unit2": 0.000222563820469493,
+      "p95_lift_over_own_median_db": 0.26120525228537944,
+      "p99_lift_over_own_median_db": 0.3629453892081064,
+      "max_lift_over_own_median_db": 0.6135121487828726,
+      "maximum_frame_start_saved_sample": 5777920,
+      "frames_above_own_median": {
+        "1db": 0,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_8_9mhz",
+      "band_hz": [
+        8000000,
+        9000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.7279160672625593e-05,
+      "min_power_unit2": 1.0477992151248876e-05,
+      "max_power_unit2": 2.7576071295527958e-05,
+      "p95_lift_over_own_median_db": 0.8510714840879735,
+      "p99_lift_over_own_median_db": 1.2176081950049271,
+      "max_lift_over_own_median_db": 2.0300975023366954,
+      "maximum_frame_start_saved_sample": 3547648,
+      "frames_above_own_median": {
+        "1db": 374,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_9_10mhz",
+      "band_hz": [
+        9000000,
+        10000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.591158389656683e-05,
+      "min_power_unit2": 9.395640447467804e-06,
+      "max_power_unit2": 2.5285308594099994e-05,
+      "p95_lift_over_own_median_db": 0.8620501216100563,
+      "p99_lift_over_own_median_db": 1.2065649123481397,
+      "max_lift_over_own_median_db": 2.011548452994786,
+      "maximum_frame_start_saved_sample": 13834752,
+      "frames_above_own_median": {
+        "1db": 360,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_10_11mhz",
+      "band_hz": [
+        10000000,
+        11000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.5269495697911143e-05,
+      "min_power_unit2": 8.781105385368402e-06,
+      "max_power_unit2": 2.2834113739841718e-05,
+      "p95_lift_over_own_median_db": 0.85600750357121,
+      "p99_lift_over_own_median_db": 1.1783272427903393,
+      "max_lift_over_own_median_db": 1.7475946605381754,
+      "maximum_frame_start_saved_sample": 10256896,
+      "frames_above_own_median": {
+        "1db": 359,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_11_12mhz",
+      "band_hz": [
+        11000000,
+        12000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.4821889368981739e-05,
+      "min_power_unit2": 9.320328176053441e-06,
+      "max_power_unit2": 2.4559028582511022e-05,
+      "p95_lift_over_own_median_db": 0.8373982565835842,
+      "p99_lift_over_own_median_db": 1.1848596804914262,
+      "max_lift_over_own_median_db": 2.1930761719782046,
+      "maximum_frame_start_saved_sample": 5743104,
+      "frames_above_own_median": {
+        "1db": 352,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_12_13mhz",
+      "band_hz": [
+        12000000,
+        13000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.4511216252061402e-05,
+      "min_power_unit2": 8.168460911916403e-06,
+      "max_power_unit2": 2.2761875093700206e-05,
+      "p95_lift_over_own_median_db": 0.8614547640131983,
+      "p99_lift_over_own_median_db": 1.202966727496376,
+      "max_lift_over_own_median_db": 1.9550422162216463,
+      "maximum_frame_start_saved_sample": 11965952,
+      "frames_above_own_median": {
+        "1db": 368,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_13_14mhz",
+      "band_hz": [
+        13000000,
+        14000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 625000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 9.056065974851097e-06,
+      "min_power_unit2": 4.069531425571756e-06,
+      "max_power_unit2": 1.6177238832518105e-05,
+      "p95_lift_over_own_median_db": 1.0575757405396866,
+      "p99_lift_over_own_median_db": 1.5257007352636762,
+      "max_lift_over_own_median_db": 2.5196481948466016,
+      "maximum_frame_start_saved_sample": 6601216,
+      "frames_above_own_median": {
+        "1db": 813,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_14_15mhz",
+      "band_hz": [
+        14000000,
+        15000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 750000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.340945820650133e-05,
+      "min_power_unit2": 6.477199653442236e-06,
+      "max_power_unit2": 2.3759908121506386e-05,
+      "p95_lift_over_own_median_db": 1.2757966942763204,
+      "p99_lift_over_own_median_db": 1.7036383594305928,
+      "max_lift_over_own_median_db": 2.4843352587049656,
+      "maximum_frame_start_saved_sample": 5190144,
+      "frames_above_own_median": {
+        "1db": 1425,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_15_16mhz",
+      "band_hz": [
+        15000000,
+        16000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 750000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.0868165807939659e-05,
+      "min_power_unit2": 5.672256603861132e-06,
+      "max_power_unit2": 1.8515992145355362e-05,
+      "p95_lift_over_own_median_db": 0.9862922422532396,
+      "p99_lift_over_own_median_db": 1.3625977348068514,
+      "max_lift_over_own_median_db": 2.313907323583541,
+      "maximum_frame_start_saved_sample": 6803968,
+      "frames_above_own_median": {
+        "1db": 637,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_16_17mhz",
+      "band_hz": [
+        16000000,
+        17000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 875000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.2846915775432666e-05,
+      "min_power_unit2": 7.440652636829788e-06,
+      "max_power_unit2": 2.0427187301392443e-05,
+      "p95_lift_over_own_median_db": 0.9025036644277221,
+      "p99_lift_over_own_median_db": 1.2796856920150836,
+      "max_lift_over_own_median_db": 2.0140969416789956,
+      "maximum_frame_start_saved_sample": 9103872,
+      "frames_above_own_median": {
+        "1db": 460,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_17_18mhz",
+      "band_hz": [
+        17000000,
+        18000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.5233558209447437e-05,
+      "min_power_unit2": 9.48431236903411e-06,
+      "max_power_unit2": 2.3828720631683686e-05,
+      "p95_lift_over_own_median_db": 0.8619465169273716,
+      "p99_lift_over_own_median_db": 1.1895242487051585,
+      "max_lift_over_own_median_db": 1.9429936921820723,
+      "maximum_frame_start_saved_sample": 4466176,
+      "frames_above_own_median": {
+        "1db": 365,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_18_19mhz",
+      "band_hz": [
+        18000000,
+        19000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.5867814503024626e-05,
+      "min_power_unit2": 9.40900805263038e-06,
+      "max_power_unit2": 2.400455185493131e-05,
+      "p95_lift_over_own_median_db": 0.8536291913723252,
+      "p99_lift_over_own_median_db": 1.2004850413142991,
+      "max_lift_over_own_median_db": 1.7977648759475684,
+      "maximum_frame_start_saved_sample": 5496320,
+      "frames_above_own_median": {
+        "1db": 355,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_19_20mhz",
+      "band_hz": [
+        19000000,
+        20000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.73077684766186e-05,
+      "min_power_unit2": 1.0217803268931116e-05,
+      "max_power_unit2": 2.619616846320935e-05,
+      "p95_lift_over_own_median_db": 0.8529394840589613,
+      "p99_lift_over_own_median_db": 1.191046197490682,
+      "max_lift_over_own_median_db": 1.7999669756700023,
+      "maximum_frame_start_saved_sample": 11816448,
+      "frames_above_own_median": {
+        "1db": 344,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_20_21mhz",
+      "band_hz": [
+        20000000,
+        21000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 1.9777795055292507e-05,
+      "min_power_unit2": 1.2128349612129694e-05,
+      "max_power_unit2": 3.179415842655247e-05,
+      "p95_lift_over_own_median_db": 0.8555856241504635,
+      "p99_lift_over_own_median_db": 1.2098423182102251,
+      "max_lift_over_own_median_db": 2.061694616803607,
+      "maximum_frame_start_saved_sample": 7814656,
+      "frames_above_own_median": {
+        "1db": 389,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "feature_13_56mhz",
+      "band_hz": [
+        13435000,
+        13685000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 3.5559344513216106e-06,
+      "min_power_unit2": 1.2393262435779047e-06,
+      "max_power_unit2": 8.467602322426065e-06,
+      "p95_lift_over_own_median_db": 1.6580751518184298,
+      "p99_lift_over_own_median_db": 2.3183414967618834,
+      "max_lift_over_own_median_db": 3.7680670659819397,
+      "maximum_frame_start_saved_sample": 8218112,
+      "frames_above_own_median": {
+        "1db": 2184,
+        "3db": 11,
+        "6db": 0
+      }
+    },
+    {
+      "name": "feature_center_14mhz",
+      "band_hz": [
+        13875000,
+        14125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 0.00041151198324267476,
+      "min_power_unit2": 0.00033086364646343024,
+      "max_power_unit2": 0.0005029449670048775,
+      "p95_lift_over_own_median_db": 0.3547098951886663,
+      "p99_lift_over_own_median_db": 0.49354817952274704,
+      "max_lift_over_own_median_db": 0.8713798009769527,
+      "maximum_frame_start_saved_sample": 11200000,
+      "frames_above_own_median": {
+        "1db": 0,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "feature_15mhz",
+      "band_hz": [
+        14875000,
+        15125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 4.345415760996906e-06,
+      "min_power_unit2": 1.2799831126766848e-06,
+      "max_power_unit2": 1.548999534180675e-05,
+      "p95_lift_over_own_median_db": 3.408512533206949,
+      "p99_lift_over_own_median_db": 4.144717688376099,
+      "max_lift_over_own_median_db": 5.520199519261796,
+      "maximum_frame_start_saved_sample": 13470208,
+      "frames_above_own_median": {
+        "1db": 4810,
+        "3db": 1209,
+        "6db": 0
+      }
+    },
+    {
+      "name": "feature_16mhz",
+      "band_hz": [
+        15875000,
+        16125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 13280,
+      "median_power_unit2": 3.581497561234076e-06,
+      "min_power_unit2": 1.3292973159769598e-06,
+      "max_power_unit2": 8.982042703994639e-06,
+      "p95_lift_over_own_median_db": 1.6994271027390313,
+      "p99_lift_over_own_median_db": 2.2776514892521753,
+      "max_lift_over_own_median_db": 3.9931045576164355,
+      "maximum_frame_start_saved_sample": 2066944,
+      "frames_above_own_median": {
+        "1db": 2250,
+        "3db": 16,
+        "6db": 0
+      }
+    }
+  ],
+  "unclassified_feature": {
+    "search_rf_band_hz": [
+      14500000,
+      15300000
+    ],
+    "block_duration_seconds": 0.01,
+    "psd": {
+      "fft_length": 16384,
+      "fft_bin_spacing_hz": 976.5625,
+      "window": "periodic Hann",
+      "overlap_samples": 8192,
+      "equivalent_noise_bandwidth_hz": 1464.84375,
+      "scaling": "two-sided density; no detrend; mean of linear periodograms",
+      "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+      "rf_power_calibrated": false
+    },
+    "block_count": 85,
+    "first_maximum_bin_rf_hz": 14623046.875,
+    "last_maximum_bin_rf_hz": 14948242.1875,
+    "first_to_last_maximum_bin_change_hz": 325195.3125,
+    "not_identified_as_physical_carrier_or_device_cfo": true
+  },
+  "controls": [
+    {
+      "id": "event-00",
+      "anchor": 1534259758,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.0009259883027612959,
+          "on": 0.006037381599761006,
+          "after": 0.0009811091820011734
+        },
+        "flank_background_mean_power_unit2": 0.0009535487423812346,
+        "on_over_flank_background_db": 8.015057291082686,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-01",
+      "anchor": 1535258477,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.0010396903453281582,
+          "on": 0.005838738648006166,
+          "after": 0.0009359712194040991
+        },
+        "flank_background_mean_power_unit2": 0.0009878307823661288,
+        "on_over_flank_background_db": 7.7163648057983,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-02",
+      "anchor": 1535666960,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.001007528486855619,
+          "on": 0.005841757006349892,
+          "after": 0.0010336955952914815
+        },
+        "flank_background_mean_power_unit2": 0.0010206120410735501,
+        "on_over_flank_background_db": 7.576828003184188,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-03",
+      "anchor": 1535701468,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.0008927696222843531,
+          "on": 0.005887938316323469,
+          "after": 0.001025861462327324
+        },
+        "flank_background_mean_power_unit2": 0.0009593155423058386,
+        "on_over_flank_background_db": 7.880017708350194,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-04",
+      "anchor": 1536083630,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.0009734816371080307,
+          "on": 0.0058084107700305905,
+          "after": 0.0010207168037334735
+        },
+        "flank_background_mean_power_unit2": 0.0009970992204207522,
+        "on_over_flank_background_db": 7.653189453215967,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-05",
+      "anchor": 1538163067,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.000999409652487434,
+          "on": 0.005830496534888119,
+          "after": 0.0010149278829879754
+        },
+        "flank_background_mean_power_unit2": 0.0010071687677377047,
+        "on_over_flank_background_db": 7.626032917277611,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-06",
+      "anchor": 1538579509,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.0009930005241123232,
+          "on": 0.005821047576907594,
+          "after": 0.0010770325498993805
+        },
+        "flank_background_mean_power_unit2": 0.0010350165370058518,
+        "on_over_flank_background_db": 7.50053860098356,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-07",
+      "anchor": 1538997776,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.001042819287426513,
+          "on": 0.005864807597621089,
+          "after": 0.0010195439221818863
+        },
+        "flank_background_mean_power_unit2": 0.0010311816048041997,
+        "on_over_flank_background_db": 7.549186120518911,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    },
+    {
+      "id": "event-08",
+      "anchor": 1539411982,
+      "contrast": {
+        "region_complete_frame_counts": {
+          "before": 1,
+          "on": 8,
+          "after": 1
+        },
+        "mean_masked_power_unit2": {
+          "before": 0.001161185208309787,
+          "on": 0.0061426091296049555,
+          "after": 0.0009639491861107393
+        },
+        "flank_background_mean_power_unit2": 0.0010625671972102632,
+        "on_over_flank_background_db": 7.619964763350396,
+        "not_a_new_snr_or_packet_detection": true
+      }
+    }
+  ],
+  "positive_control_selection": "Nine previously independently CRC-verified RF events; success-selected, one Ethernet source. No decoder run in this experiment.",
+  "energy_thresholds_db": [
+    1,
+    3,
+    6
+  ],
+  "rf_power_calibrated": false,
+  "plc_packet_presence_verified_in_F": false,
+  "packet_snr_db": null,
+  "device_frequency_offset_hz": null,
+  "new_iq_bytes": 0,
+  "limits": [
+    "Overlapping Hann windows are correlated; threshold counts are neither packet counts nor statistical detections.",
+    "Each F band uses its own temporal median, not a verified noise reference; lifts are not SNR.",
+    "Historical verified events are success-selected, at different times and with unverified identical physical setup; not a sensitivity calibration.",
+    "Finite 128 us windows smear shorter events and cannot exclude weaker, briefer or out-of-band PLC.",
+    "Coarse display averages PSD linearly over frequency only; CSV energy tracks retain every 64 us step.",
+    "Zero reported overruns does not independently verify continuity; no rail codes does not prove analog linearity.",
+    "RFID remains unpowered by later user choice; this does not retrospectively verify its state during F.",
+    "No decoding, carrier identification, device CFO, modem SNR, absolute power or reader-causality result."
+  ],
+  "analysis_code_sha256": {
+    "tools/inspect_fine_time.py": "4511431cd5b918ee881fc44f7bf9330d3905e76b94de2a3f8633fa6312ee843a",
+    "tools/rf_metrics.py": "f3cc3f83c2dbb9b9658a34b418897b0ad54caf9ba626e2a3a74a0f4d1c8bc890",
+    "tools/find_slac_candidates.py": "cae7e13e8b53b6ab960dfe4ba14fa871f15b653ea6060041bdd5a7a08b0438b6",
+    "tools/audit_native_capture.py": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f",
+    "tools/compare_tuned_psd.py": "0b53c4bc664f1bc783e05af09887be26d8b3d1d838830bc7fc27f0f7273df04d"
+  }
+}

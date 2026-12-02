@@ -4,7 +4,7 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-02 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0019](experiments/EXP-0019-restored-field-reader-unplugged/README.md) 在用户报告现场接收链及通信恢复后采集 1 秒，读卡器断开状态继承前述报告。相对 12 月 1 日现场 A，16 MHz／13.56 MHz 区域低约 45.13／22.80 dB；本次没有明显的 2 ms 掩码功率突发，尚未确认有效 PLC 进入记录。跨日且状态未独立控制，不能认定 RFID 因果或 SNR 改善；绝对功率与设备频偏继续留空。录制已停止，保留 8 份 IQ、4.272 GB；140 项测试通过。
+> **2026-12-02 当前重点：RFID 保持不供电，暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0020](experiments/EXP-0020-fine-time-field-diagnostics/README.md) 离线复用一秒 F：128 µs 窗／64 µs 步长下，固定 12 MHz 功率最大只比自身中位数高 0.614 dB，未见此前明显宽带突发；一条未归因窄谱线从约 14.623 移至 14.948 MHz，不作为设备频偏。历史九个已验证事件可显示清晰突发，当前有效 PLC 仍未确立，SNR 留空。录制已停止，本轮无新增 IQ，保留 8 份、4.272 GB；六项新增 DSP 测试通过。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
@@ -14,7 +14,8 @@
 
 ## 从这里开始
 
-- [最新实验：恢复现场接收链后的 PSD 基线](experiments/EXP-0019-restored-field-reader-unplugged/README.md)
+- [最新实验：短时功率与未归因谱线](experiments/EXP-0020-fine-time-field-diagnostics/README.md)
+- [恢复现场接收链后的 PSD 基线](experiments/EXP-0019-restored-field-reader-unplugged/README.md)
 - [拔掉读卡器后的近似端接 PSD](experiments/EXP-0018-reader-unplugged-pad/README.md)
 - [近似端接与现场 PSD 对照](experiments/EXP-0017-pad-receiver-background/README.md)
 - [统一掩码与分频带条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)
