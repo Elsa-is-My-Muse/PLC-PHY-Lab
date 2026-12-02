@@ -1,0 +1,53 @@
+{
+  "schema": "plc-phy-lab.startup-burst-profile.v1",
+  "source_sha256": "3e3dd31c20f90cde8c036cfb36d9f8ea0003ecd3d7acfc14997ac61f415b7572",
+  "reference_sha256": "f6293d02e40f26ade5d0228c4b7f824b1877e7bbb8c74b2b1ce99517bdf0e57d",
+  "analysis_saved_seconds": [
+    0.1,
+    2.95
+  ],
+  "windows_saved_seconds": {
+    "before": [
+      0.1014,
+      0.1018
+    ],
+    "on": [
+      0.1024,
+      0.1028
+    ],
+    "after": [
+      0.1036,
+      0.104
+    ]
+  },
+  "zoom_saved_seconds": [
+    0.1005,
+    0.1045
+  ],
+  "selection": "Exploratory windows selected after inspecting the first visible energy cluster in the short-STFT preview; not protocol-verified or population-representative.",
+  "band_hz": [
+    8000000,
+    21000000
+  ],
+  "excluded_bands_hz": [
+    [
+      13435000,
+      13685000
+    ],
+    [
+      13875000,
+      14125000
+    ],
+    [
+      14875000,
+      15125000
+    ],
+    [
+      15875000,
+      16125000
+    ]
+  ],
+  "nfft": 1024,
+  "max_background_difference_db": 1.0,
+  "max_background_subband_difference_db": 3.0
+}

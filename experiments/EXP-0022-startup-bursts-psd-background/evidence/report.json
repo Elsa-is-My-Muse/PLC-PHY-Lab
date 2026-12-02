@@ -1,0 +1,1252 @@
+{
+  "schema": "plc-phy-lab.startup-bursts.v1",
+  "created_at_utc": "2026-12-02T08:49:58.941850+00:00",
+  "capture_H": {
+    "session_name": "psd-started-H-14mhz-20261202-164219",
+    "audit": {
+      "schema": "plc-phy-lab.native-capture-audit.v2",
+      "source_sha256": "3e3dd31c20f90cde8c036cfb36d9f8ea0003ecd3d7acfc14997ac61f415b7572",
+      "source_hash_verified": true,
+      "receiver_log_sha256": "4b994f3bb3b6e316ac73c87c367650bdbc4cd0f1a2c6e5296ec8ea348cccf3a8",
+      "capture_started_host_utc": "2026-12-02T08:42:21.084426+00:00",
+      "capture_closed_host_utc": "2026-12-02T08:42:24.208322+00:00",
+      "sample_rate_hz": 16000000,
+      "center_frequency_hz": 14000000,
+      "analog_bandwidth_hz": 15000000,
+      "if_gain_db": 32,
+      "vga_gain_db": 32,
+      "rf_amp": false,
+      "antenna_power": false,
+      "byte_count": 96000000,
+      "sample_count": 48000000,
+      "saved_sample_seconds": 3.0,
+      "requested_seconds": 3,
+      "capture_complete_reported": true,
+      "receiver_return_code": 0,
+      "stop_reason": "requested_samples_complete",
+      "overruns_reported": 0,
+      "longest_overrun_bytes": 0,
+      "overrun_statistic_present": true,
+      "sample_continuity_verified": false,
+      "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+      "all_saved_components_scanned": true,
+      "rf_power_calibrated": false,
+      "zero_power_dbfs_representation": "null, not a finite noise floor",
+      "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+      "total_rail_component_count": 8,
+      "rail_component_fraction": 8.333333333333334e-08,
+      "per_second": [
+        {
+          "start_saved_sample": 0,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.12533706216049195,
+          "rms_complex_dbfs": -9.019204891672432,
+          "rail_component_count": 8,
+          "rail_complex_sample_count": 8,
+          "first_rail_sample": 1100,
+          "last_rail_sample": 1119
+        },
+        {
+          "start_saved_sample": 16000000,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.12455553203201294,
+          "rms_complex_dbfs": -9.04636978865147,
+          "rail_component_count": 0,
+          "rail_complex_sample_count": 0,
+          "first_rail_sample": null,
+          "last_rail_sample": null
+        },
+        {
+          "start_saved_sample": 32000000,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.12455663246154786,
+          "rms_complex_dbfs": -9.046331419551695,
+          "rail_component_count": 0,
+          "rail_complex_sample_count": 0,
+          "first_rail_sample": null,
+          "last_rail_sample": null
+        }
+      ],
+      "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+    },
+    "center_frequency_hz": 14000000,
+    "receiver_settings": {
+      "sample_rate_hz": 16000000,
+      "analog_bandwidth_hz": 15000000,
+      "if_gain_db": 32,
+      "vga_gain_db": 32,
+      "rf_amp": false,
+      "antenna_power": false,
+      "format": "cs8"
+    },
+    "plc_state": "startup_user_reported_actual_plc_traffic_not_independently_verified",
+    "operator_state_independently_verified": false,
+    "power_stage_state": "unknown_not_independently_observed",
+    "rawio_on_confirmed_in_receiver_log": true,
+    "rawio_runtime_identity": {
+      "upstream_hackrf_tag": "v2024.02.1",
+      "libusb_version": "1.0.30",
+      "transfer_count": 32,
+      "transfer_buffer_bytes": 262144,
+      "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+      "runtime_files": {
+        "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+        "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+        "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+        "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+        "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+        "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+      }
+    },
+    "analysis_start_saved_sample": 1600000,
+    "analysis_stop_saved_sample": 47200000,
+    "analysis_rail_component_count": 0,
+    "mean_psd_50ms_block_count": 57,
+    "spectrum_summary": {
+      "full_digital_band_power_unit2": 0.12475962738348219,
+      "common_band_power_unit2": 0.12421663304429217,
+      "masked_common_band_power_unit2": 0.0013046399259872786,
+      "common_band_integrated_bandwidth_hz": 13000000.0,
+      "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+      "feature_windows": {
+        "rf_16mhz": {
+          "search_reference_rf_hz": 16000000,
+          "maximum_bin_rf_hz": 16000000.0,
+          "maximum_bin_baseband_hz": 2000000.0,
+          "maximum_bin_density_unit2_per_hz": 8.336965236179694e-05,
+          "integration_band_hz": [
+            15875000,
+            16125000
+          ],
+          "integrated_power_unit2": 0.12244514723065479,
+          "fraction_of_full_digital_band_power": 0.9814484845669407,
+          "fraction_of_common_band_power": 0.9857387390865302
+        },
+        "rf_13_56mhz": {
+          "search_reference_rf_hz": 13560000,
+          "maximum_bin_rf_hz": 13549804.6875,
+          "maximum_bin_baseband_hz": -450195.3125,
+          "maximum_bin_density_unit2_per_hz": 1.1912801714871766e-10,
+          "integration_band_hz": [
+            13435000,
+            13685000
+          ],
+          "integrated_power_unit2": 2.457073085327624e-05,
+          "fraction_of_full_digital_band_power": 0.00019694456747415177,
+          "fraction_of_common_band_power": 0.00019780548104628634
+        },
+        "tuned_center": {
+          "search_reference_rf_hz": 14000000,
+          "maximum_bin_rf_hz": 14000000.0,
+          "maximum_bin_baseband_hz": 0.0,
+          "maximum_bin_density_unit2_per_hz": 2.7091157724163694e-07,
+          "integration_band_hz": [
+            13875000,
+            14125000
+          ],
+          "integrated_power_unit2": 0.00041415206391123084,
+          "fraction_of_full_digital_band_power": 0.0033196000388669273,
+          "fraction_of_common_band_power": 0.0033341111714367253
+        }
+      },
+      "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+    },
+    "tracking_summary": {
+      "block_count": 1425,
+      "block_seconds": 0.002,
+      "psd": {
+        "fft_length": 2048,
+        "fft_bin_spacing_hz": 7812.5,
+        "window": "periodic Hann",
+        "overlap_samples": 1024,
+        "equivalent_noise_bandwidth_hz": 11718.75,
+        "scaling": "two-sided density; no detrend; mean of linear periodograms",
+        "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+        "rf_power_calibrated": false
+      },
+      "common_band_integrated_bandwidth_hz": 13000000.0,
+      "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+      "masked_power_min_unit2": 0.0009560019243508577,
+      "masked_power_max_unit2": 0.0032584762666374445,
+      "masked_power_is_not_classified_as_signal_or_noise": true
+    }
+  },
+  "comparison_G": {
+    "session_name": "psd-reader-off-G-14mhz-20261202-160750",
+    "audit": {
+      "schema": "plc-phy-lab.native-capture-audit.v2",
+      "source_sha256": "f6293d02e40f26ade5d0228c4b7f824b1877e7bbb8c74b2b1ce99517bdf0e57d",
+      "source_hash_verified": true,
+      "receiver_log_sha256": "fe49b858804ea6e6f21abd6df027cd30882d5900d7a37ff334855a99f1971c07",
+      "capture_started_host_utc": "2026-12-02T08:07:52.091353+00:00",
+      "capture_closed_host_utc": "2026-12-02T08:07:55.255001+00:00",
+      "sample_rate_hz": 16000000,
+      "center_frequency_hz": 14000000,
+      "analog_bandwidth_hz": 15000000,
+      "if_gain_db": 32,
+      "vga_gain_db": 32,
+      "rf_amp": false,
+      "antenna_power": false,
+      "byte_count": 96000000,
+      "sample_count": 48000000,
+      "saved_sample_seconds": 3.0,
+      "requested_seconds": 3,
+      "capture_complete_reported": true,
+      "receiver_return_code": 0,
+      "stop_reason": "requested_samples_complete",
+      "overruns_reported": 0,
+      "longest_overrun_bytes": 0,
+      "overrun_statistic_present": true,
+      "sample_continuity_verified": false,
+      "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+      "all_saved_components_scanned": true,
+      "rf_power_calibrated": false,
+      "zero_power_dbfs_representation": "null, not a finite noise floor",
+      "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+      "total_rail_component_count": 0,
+      "rail_component_fraction": 0.0,
+      "per_second": [
+        {
+          "start_saved_sample": 0,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.0006912961578369141,
+          "rms_complex_dbfs": -31.603358568812926,
+          "rail_component_count": 0,
+          "rail_complex_sample_count": 0,
+          "first_rail_sample": null,
+          "last_rail_sample": null
+        },
+        {
+          "start_saved_sample": 16000000,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.0006873231887817383,
+          "rms_complex_dbfs": -31.628390036974203,
+          "rail_component_count": 0,
+          "rail_complex_sample_count": 0,
+          "first_rail_sample": null,
+          "last_rail_sample": null
+        },
+        {
+          "start_saved_sample": 32000000,
+          "complex_samples": 16000000,
+          "mean_complex_power_fs": 0.0006887943649291992,
+          "rms_complex_dbfs": -31.619104145308313,
+          "rail_component_count": 0,
+          "rail_complex_sample_count": 0,
+          "first_rail_sample": null,
+          "last_rail_sample": null
+        }
+      ],
+      "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+    },
+    "center_frequency_hz": 14000000,
+    "receiver_settings": {
+      "sample_rate_hz": 16000000,
+      "analog_bandwidth_hz": 15000000,
+      "if_gain_db": 32,
+      "vga_gain_db": 32,
+      "rf_amp": false,
+      "antenna_power": false,
+      "format": "cs8"
+    },
+    "plc_state": "communicating_user_reported_contextual_ready",
+    "operator_state_independently_verified": false,
+    "power_stage_state": "unknown_not_independently_observed",
+    "rawio_on_confirmed_in_receiver_log": true,
+    "rawio_runtime_identity": {
+      "upstream_hackrf_tag": "v2024.02.1",
+      "libusb_version": "1.0.30",
+      "transfer_count": 32,
+      "transfer_buffer_bytes": 262144,
+      "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+      "runtime_files": {
+        "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+        "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+        "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+        "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+        "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+        "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+      }
+    },
+    "analysis_start_saved_sample": 1600000,
+    "analysis_stop_saved_sample": 47200000,
+    "analysis_rail_component_count": 0,
+    "mean_psd_50ms_block_count": 57,
+    "spectrum_summary": {
+      "full_digital_band_power_unit2": 0.0006889753824669185,
+      "common_band_power_unit2": 0.000616473727229723,
+      "masked_common_band_power_unit2": 0.00019261061779775047,
+      "common_band_integrated_bandwidth_hz": 13000000.0,
+      "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+      "feature_windows": {
+        "rf_16mhz": {
+          "search_reference_rf_hz": 16000000,
+          "maximum_bin_rf_hz": 16000000.0,
+          "maximum_bin_baseband_hz": 2000000.0,
+          "maximum_bin_density_unit2_per_hz": 1.5211460319910226e-11,
+          "integration_band_hz": [
+            15875000,
+            16125000
+          ],
+          "integrated_power_unit2": 3.6684936611724117e-06,
+          "fraction_of_full_digital_band_power": 0.005324564207268402,
+          "fraction_of_common_band_power": 0.005950770485642095
+        },
+        "rf_13_56mhz": {
+          "search_reference_rf_hz": 13560000,
+          "maximum_bin_rf_hz": 13563476.5625,
+          "maximum_bin_baseband_hz": -436523.4375,
+          "maximum_bin_density_unit2_per_hz": 1.4942677364709402e-11,
+          "integration_band_hz": [
+            13435000,
+            13685000
+          ],
+          "integrated_power_unit2": 3.621351031150495e-06,
+          "fraction_of_full_digital_band_power": 0.005256139948257695,
+          "fraction_of_common_band_power": 0.005874299051516648
+        },
+        "tuned_center": {
+          "search_reference_rf_hz": 14000000,
+          "maximum_bin_rf_hz": 14000000.0,
+          "maximum_bin_baseband_hz": 0.0,
+          "maximum_bin_density_unit2_per_hz": 2.787902291713276e-07,
+          "integration_band_hz": [
+            13875000,
+            14125000
+          ],
+          "integrated_power_unit2": 0.0004126402355839294,
+          "fraction_of_full_digital_band_power": 0.5989186930111288,
+          "fraction_of_common_band_power": 0.6693557524961044
+        }
+      },
+      "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+    },
+    "tracking_summary": {
+      "block_count": 1425,
+      "block_seconds": 0.002,
+      "psd": {
+        "fft_length": 2048,
+        "fft_bin_spacing_hz": 7812.5,
+        "window": "periodic Hann",
+        "overlap_samples": 1024,
+        "equivalent_noise_bandwidth_hz": 11718.75,
+        "scaling": "two-sided density; no detrend; mean of linear periodograms",
+        "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+        "rf_power_calibrated": false
+      },
+      "common_band_integrated_bandwidth_hz": 13000000.0,
+      "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+      "masked_power_min_unit2": 0.00018679190543480217,
+      "masked_power_max_unit2": 0.0001966135314432904,
+      "masked_power_is_not_classified_as_signal_or_noise": true
+    }
+  },
+  "operator_state": {
+    "plc_state": "startup_user_reported_actual_plc_traffic_not_independently_verified",
+    "source": "user reports startup after connection instructions and asks to inspect",
+    "state_independently_verified": false,
+    "reader_state": "unpowered_by_user_instruction_inherited",
+    "reader_rf_off_independently_verified": false,
+    "power_stage_state": "unknown_not_independently_observed",
+    "connections_independently_verified": false,
+    "clamp_closure_independently_verified": false
+  },
+  "metadata_provenance_sha256": {
+    "session.json": "8a3107d46f21f796f8f6d40bdf9093d81348403997faa52c9dbc1e32effb533e",
+    "session-recorder-defaults.local.json": "9fcd55365738e83d14c6bd283de36561bc3a601b8548bef5f58cb5c6135b5415",
+    "operator-observations.local.json": "429f88324a3c9802c7e33e3d1b8920a6f4883a540680f15a3e2098b7b4555c73",
+    "rawio-configuration.json": "f8fde5621da73a1aac407d8bb9e7f7f4a6519327fc16312e11f48c63d73e058b"
+  },
+  "profile": {
+    "schema": "plc-phy-lab.startup-burst-profile.v1",
+    "source_sha256": "3e3dd31c20f90cde8c036cfb36d9f8ea0003ecd3d7acfc14997ac61f415b7572",
+    "reference_sha256": "f6293d02e40f26ade5d0228c4b7f824b1877e7bbb8c74b2b1ce99517bdf0e57d",
+    "analysis_saved_seconds": [
+      0.1,
+      2.95
+    ],
+    "windows_saved_seconds": {
+      "before": [
+        0.1014,
+        0.1018
+      ],
+      "on": [
+        0.1024,
+        0.1028
+      ],
+      "after": [
+        0.1036,
+        0.104
+      ]
+    },
+    "zoom_saved_seconds": [
+      0.1005,
+      0.1045
+    ],
+    "selection": "Exploratory windows selected after inspecting the first visible energy cluster in the short-STFT preview; not protocol-verified or population-representative.",
+    "band_hz": [
+      8000000,
+      21000000
+    ],
+    "excluded_bands_hz": [
+      [
+        13435000,
+        13685000
+      ],
+      [
+        13875000,
+        14125000
+      ],
+      [
+        14875000,
+        15125000
+      ],
+      [
+        15875000,
+        16125000
+      ]
+    ],
+    "nfft": 1024,
+    "max_background_difference_db": 1.0,
+    "max_background_subband_difference_db": 3.0
+  },
+  "full_record_rail_complex_sample_positions": [
+    1100,
+    1106,
+    1110,
+    1113,
+    1114,
+    1116,
+    1117,
+    1119
+  ],
+  "full_record_rail_saved_seconds": [
+    6.875e-05,
+    6.9125e-05,
+    6.9375e-05,
+    6.95625e-05,
+    6.9625e-05,
+    6.975e-05,
+    6.98125e-05,
+    6.99375e-05
+  ],
+  "all_rail_samples_outside_analysis": true,
+  "mean_psd": {
+    "fft_length": 16384,
+    "fft_bin_spacing_hz": 976.5625,
+    "window": "periodic Hann",
+    "overlap_samples": 8192,
+    "equivalent_noise_bandwidth_hz": 1464.84375,
+    "scaling": "two-sided density; no detrend; mean of linear periodograms",
+    "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+    "rf_power_calibrated": false
+  },
+  "equal_duration_H_G_comparison": {
+    "full_digital_band_power_unit2": {
+      "H_power_unit2": 0.12475962738348219,
+      "G_power_unit2": 0.0006889753824669185,
+      "H_over_G_db": 22.57870364426396
+    },
+    "common_band_power_unit2": {
+      "H_power_unit2": 0.12421663304429217,
+      "G_power_unit2": 0.000616473727229723,
+      "H_over_G_db": 23.042651806545233
+    },
+    "masked_common_band_power_unit2": {
+      "H_power_unit2": 0.0013046399259872786,
+      "G_power_unit2": 0.00019261061779775047,
+      "H_over_G_db": 8.308104408927333
+    }
+  },
+  "fine_time_psd": {
+    "fft_length": 2048,
+    "fft_bin_spacing_hz": 7812.5,
+    "window": "periodic Hann",
+    "overlap_samples": 1024,
+    "equivalent_noise_bandwidth_hz": 11718.75,
+    "scaling": "two-sided density; no detrend; mean of linear periodograms",
+    "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+    "rf_power_calibrated": false
+  },
+  "fine_time_window_us": 128,
+  "fine_time_hop_us": 64,
+  "fine_time_frame_count": 44530,
+  "fine_time_trailing_unanalyzed_samples": 256,
+  "fine_time_bands": [
+    {
+      "name": "common_raw",
+      "band_hz": [
+        8000000,
+        21000000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 13000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.12398320908573204,
+      "min_power_unit2": 0.12108931039563574,
+      "max_power_unit2": 0.13255682229429186,
+      "p95_lift_over_own_median_db": 0.1148650895186032,
+      "p99_lift_over_own_median_db": 0.18625288959640107,
+      "max_lift_over_own_median_db": 0.2903921134890758,
+      "maximum_frame_start_saved_sample": 4721152,
+      "frames_above_own_median": {
+        "1db": 0,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "common_masked",
+      "band_hz": [
+        8000000,
+        21000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 12000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.000989965703045141,
+      "min_power_unit2": 0.0008401995501331968,
+      "max_power_unit2": 0.005531686470313087,
+      "p95_lift_over_own_median_db": 6.31385218690465,
+      "p99_lift_over_own_median_db": 6.729754488094502,
+      "max_lift_over_own_median_db": 7.4723740791402165,
+      "maximum_frame_start_saved_sample": 8069632,
+      "frames_above_own_median": {
+        "1db": 4793,
+        "3db": 4444,
+        "6db": 3436
+      }
+    },
+    {
+      "name": "masked_8_9mhz",
+      "band_hz": [
+        8000000,
+        9000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.00010274060729607257,
+      "min_power_unit2": 5.7150180084511986e-05,
+      "max_power_unit2": 0.0010593069214496125,
+      "p95_lift_over_own_median_db": 7.4609296872329764,
+      "p99_lift_over_own_median_db": 9.003783719854892,
+      "max_lift_over_own_median_db": 10.132796814517043,
+      "maximum_frame_start_saved_sample": 3340800,
+      "frames_above_own_median": {
+        "1db": 5934,
+        "3db": 4519,
+        "6db": 3814
+      }
+    },
+    {
+      "name": "masked_9_10mhz",
+      "band_hz": [
+        9000000,
+        10000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 8.341505969728142e-05,
+      "min_power_unit2": 4.714751115186278e-05,
+      "max_power_unit2": 0.0003737023043170376,
+      "p95_lift_over_own_median_db": 3.032024322072454,
+      "p99_lift_over_own_median_db": 5.145612283285806,
+      "max_lift_over_own_median_db": 6.512813108551505,
+      "maximum_frame_start_saved_sample": 39461376,
+      "frames_above_own_median": {
+        "1db": 4701,
+        "3db": 2235,
+        "6db": 13
+      }
+    },
+    {
+      "name": "masked_10_11mhz",
+      "band_hz": [
+        10000000,
+        11000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 8.099576939434825e-05,
+      "min_power_unit2": 4.17706305111345e-05,
+      "max_power_unit2": 0.00020037985091954464,
+      "p95_lift_over_own_median_db": 1.7648064160635581,
+      "p99_lift_over_own_median_db": 2.496479518645868,
+      "max_lift_over_own_median_db": 3.933917139432589,
+      "maximum_frame_start_saved_sample": 28843520,
+      "frames_above_own_median": {
+        "1db": 4901,
+        "3db": 61,
+        "6db": 0
+      }
+    },
+    {
+      "name": "masked_11_12mhz",
+      "band_hz": [
+        11000000,
+        12000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 7.672414140760456e-05,
+      "min_power_unit2": 4.4090653956555194e-05,
+      "max_power_unit2": 0.00034399712565990335,
+      "p95_lift_over_own_median_db": 3.527149500893567,
+      "p99_lift_over_own_median_db": 5.0150088354453075,
+      "max_lift_over_own_median_db": 6.516227766510992,
+      "maximum_frame_start_saved_sample": 11823616,
+      "frames_above_own_median": {
+        "1db": 5386,
+        "3db": 3167,
+        "6db": 4
+      }
+    },
+    {
+      "name": "masked_12_13mhz",
+      "band_hz": [
+        12000000,
+        13000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 7.319162643422577e-05,
+      "min_power_unit2": 4.423416372664637e-05,
+      "max_power_unit2": 0.0005344356037611747,
+      "p95_lift_over_own_median_db": 4.657336956519456,
+      "p99_lift_over_own_median_db": 7.651320088887809,
+      "max_lift_over_own_median_db": 8.634339848755682,
+      "maximum_frame_start_saved_sample": 19977728,
+      "frames_above_own_median": {
+        "1db": 5366,
+        "3db": 4289,
+        "6db": 1792
+      }
+    },
+    {
+      "name": "masked_13_14mhz",
+      "band_hz": [
+        13000000,
+        14000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 625000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 4.073547019133446e-05,
+      "min_power_unit2": 1.8183645377427947e-05,
+      "max_power_unit2": 0.0005233092198100194,
+      "p95_lift_over_own_median_db": 6.673078904771704,
+      "p99_lift_over_own_median_db": 9.761443258769942,
+      "max_lift_over_own_median_db": 11.087856527874475,
+      "maximum_frame_start_saved_sample": 8494592,
+      "frames_above_own_median": {
+        "1db": 6654,
+        "3db": 4542,
+        "6db": 3240
+      }
+    },
+    {
+      "name": "masked_14_15mhz",
+      "band_hz": [
+        14000000,
+        15000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 750000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 4.689897055386003e-05,
+      "min_power_unit2": 2.247577328968698e-05,
+      "max_power_unit2": 0.00038836465705515804,
+      "p95_lift_over_own_median_db": 6.761271512249988,
+      "p99_lift_over_own_median_db": 7.934769715101528,
+      "max_lift_over_own_median_db": 9.180763903384328,
+      "maximum_frame_start_saved_sample": 8501760,
+      "frames_above_own_median": {
+        "1db": 6117,
+        "3db": 4527,
+        "6db": 3601
+      }
+    },
+    {
+      "name": "masked_15_16mhz",
+      "band_hz": [
+        15000000,
+        16000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 750000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 6.652270674892347e-05,
+      "min_power_unit2": 3.1706457761407865e-05,
+      "max_power_unit2": 0.000805805910918669,
+      "p95_lift_over_own_median_db": 8.926495373018358,
+      "p99_lift_over_own_median_db": 9.759767417423829,
+      "max_lift_over_own_median_db": 10.832605368355036,
+      "maximum_frame_start_saved_sample": 36760064,
+      "frames_above_own_median": {
+        "1db": 7252,
+        "3db": 4669,
+        "6db": 4312
+      }
+    },
+    {
+      "name": "masked_16_17mhz",
+      "band_hz": [
+        16000000,
+        17000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 875000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 9.024390499523047e-05,
+      "min_power_unit2": 4.444332883305919e-05,
+      "max_power_unit2": 0.0004798310336188993,
+      "p95_lift_over_own_median_db": 5.156960008335033,
+      "p99_lift_over_own_median_db": 6.0072113146086314,
+      "max_lift_over_own_median_db": 7.256704533818244,
+      "maximum_frame_start_saved_sample": 19279360,
+      "frames_above_own_median": {
+        "1db": 7136,
+        "3db": 4320,
+        "6db": 453
+      }
+    },
+    {
+      "name": "masked_17_18mhz",
+      "band_hz": [
+        17000000,
+        18000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 6.629572537220362e-05,
+      "min_power_unit2": 3.4239816470023604e-05,
+      "max_power_unit2": 0.0003737912592732693,
+      "p95_lift_over_own_median_db": 5.089252509880138,
+      "p99_lift_over_own_median_db": 5.868037198918617,
+      "max_lift_over_own_median_db": 7.511436148395766,
+      "maximum_frame_start_saved_sample": 36582912,
+      "frames_above_own_median": {
+        "1db": 5499,
+        "3db": 4295,
+        "6db": 331
+      }
+    },
+    {
+      "name": "masked_18_19mhz",
+      "band_hz": [
+        18000000,
+        19000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 7.368462108734428e-05,
+      "min_power_unit2": 4.2786137977888324e-05,
+      "max_power_unit2": 0.0006084553091513697,
+      "p95_lift_over_own_median_db": 5.407700169658306,
+      "p99_lift_over_own_median_db": 6.469399791053847,
+      "max_lift_over_own_median_db": 9.168518303822067,
+      "maximum_frame_start_saved_sample": 40473088,
+      "frames_above_own_median": {
+        "1db": 5557,
+        "3db": 4368,
+        "6db": 1094
+      }
+    },
+    {
+      "name": "masked_19_20mhz",
+      "band_hz": [
+        19000000,
+        20000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 8.332715073219483e-05,
+      "min_power_unit2": 4.807443468439896e-05,
+      "max_power_unit2": 0.0010650784630859117,
+      "p95_lift_over_own_median_db": 7.644660926600967,
+      "p99_lift_over_own_median_db": 9.085337809188788,
+      "max_lift_over_own_median_db": 11.065950709979695,
+      "maximum_frame_start_saved_sample": 12445184,
+      "frames_above_own_median": {
+        "1db": 5923,
+        "3db": 4540,
+        "6db": 3748
+      }
+    },
+    {
+      "name": "masked_20_21mhz",
+      "band_hz": [
+        20000000,
+        21000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "integrated_bandwidth_hz": 1000000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.00011208054608933555,
+      "min_power_unit2": 6.59863454875278e-05,
+      "max_power_unit2": 0.0010997290174536362,
+      "p95_lift_over_own_median_db": 6.820516981452804,
+      "p99_lift_over_own_median_db": 8.473660455051759,
+      "max_lift_over_own_median_db": 9.917554462079789,
+      "maximum_frame_start_saved_sample": 16779776,
+      "frames_above_own_median": {
+        "1db": 5583,
+        "3db": 4405,
+        "6db": 2480
+      }
+    },
+    {
+      "name": "feature_13_56mhz",
+      "band_hz": [
+        13435000,
+        13685000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 1.6108683358209838e-05,
+      "min_power_unit2": 4.861041337765734e-06,
+      "max_power_unit2": 0.0002282790641861824,
+      "p95_lift_over_own_median_db": 7.172450054455203,
+      "p99_lift_over_own_median_db": 10.026150722579255,
+      "max_lift_over_own_median_db": 11.514060386719052,
+      "maximum_frame_start_saved_sample": 6639104,
+      "frames_above_own_median": {
+        "1db": 9986,
+        "3db": 4621,
+        "6db": 3508
+      }
+    },
+    {
+      "name": "feature_center_14mhz",
+      "band_hz": [
+        13875000,
+        14125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.0004135758193475593,
+      "min_power_unit2": 0.0003093781606277879,
+      "max_power_unit2": 0.0005674886202352564,
+      "p95_lift_over_own_median_db": 0.5185552344149356,
+      "p99_lift_over_own_median_db": 0.7294776270739288,
+      "max_lift_over_own_median_db": 1.3740201829803143,
+      "maximum_frame_start_saved_sample": 45693440,
+      "frames_above_own_median": {
+        "1db": 35,
+        "3db": 0,
+        "6db": 0
+      }
+    },
+    {
+      "name": "feature_15mhz",
+      "band_hz": [
+        14875000,
+        15125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 1.5572146719091174e-05,
+      "min_power_unit2": 4.659468511883559e-06,
+      "max_power_unit2": 0.00026515393429995377,
+      "p95_lift_over_own_median_db": 9.592743390762307,
+      "p99_lift_over_own_median_db": 10.696329379540037,
+      "max_lift_over_own_median_db": 12.31149588533974,
+      "maximum_frame_start_saved_sample": 22193664,
+      "frames_above_own_median": {
+        "1db": 10035,
+        "3db": 4713,
+        "6db": 4387
+      }
+    },
+    {
+      "name": "feature_16mhz",
+      "band_hz": [
+        15875000,
+        16125000
+      ],
+      "excluded_bands_hz": [],
+      "integrated_bandwidth_hz": 250000.0,
+      "frame_count": 44530,
+      "median_power_unit2": 0.1224492138501693,
+      "min_power_unit2": 0.11794696609057825,
+      "max_power_unit2": 0.1277216543667361,
+      "p95_lift_over_own_median_db": 0.050502884106891514,
+      "p99_lift_over_own_median_db": 0.07764333553544772,
+      "max_lift_over_own_median_db": 0.1830853407263237,
+      "maximum_frame_start_saved_sample": 4721152,
+      "frames_above_own_median": {
+        "1db": 0,
+        "3db": 0,
+        "6db": 0
+      }
+    }
+  ],
+  "compact_track": {
+    "group_frames": 16,
+    "groups": 2784,
+    "full_group_hop_us": 1024,
+    "last_group_frames": 2,
+    "group_mean_is_linear": true,
+    "maximum_masked_frame_power_per_group_exported": true,
+    "display_frequency_spacing_hz": 125000
+  },
+  "illustrative_unclassified_burst": {
+    "selected_windows_saved_seconds": {
+      "before": [
+        0.1014,
+        0.1018
+      ],
+      "on": [
+        0.1024,
+        0.1028
+      ],
+      "after": [
+        0.1036,
+        0.104
+      ]
+    },
+    "selection": "Exploratory windows selected after inspecting the first visible energy cluster in the short-STFT preview; not protocol-verified or population-representative.",
+    "signal_background": {
+      "status": "conditional_estimate",
+      "rejection_reasons": [],
+      "conditional_signal_to_background_db": 5.608075837757567,
+      "diagnostic_unqualified_ratio_db": 5.608075837757567,
+      "on_to_background_db": 6.6628751642369055,
+      "on_power_unit_squared": 0.004599877906105028,
+      "before_power_unit_squared": 0.000991344780671204,
+      "after_power_unit_squared": 0.0009924136418095306,
+      "background_power_unit_squared": 0.0009918792112403674,
+      "excess_power_unit_squared": 0.003607998694864661,
+      "before_after_difference_db": -0.004680010771034304,
+      "background_quarter_band_differences_db": [
+        -0.004657230937032963,
+        0.10901813967468144,
+        -0.06446834011145874,
+        -0.03399788561865513
+      ],
+      "max_background_difference_db": 1.0,
+      "max_background_subband_difference_db": 3.0,
+      "requested_band_hz": [
+        8000000,
+        21000000
+      ],
+      "excluded_bands_hz": [
+        [
+          13435000,
+          13685000
+        ],
+        [
+          13875000,
+          14125000
+        ],
+        [
+          14875000,
+          15125000
+        ],
+        [
+          15875000,
+          16125000
+        ]
+      ],
+      "selected_fft_bins": 768,
+      "integrated_bandwidth_hz": 12000000.0,
+      "cs8_rail_component_counts": {
+        "on": 0,
+        "before": 0,
+        "after": 0
+      },
+      "welch_segment_counts": {
+        "on": 11,
+        "before": 11,
+        "after": 11
+      },
+      "psd": {
+        "fft_length": 1024,
+        "fft_bin_spacing_hz": 15625.0,
+        "window": "periodic Hann",
+        "overlap_samples": 512,
+        "equivalent_noise_bandwidth_hz": 23437.5,
+        "scaling": "two-sided density; no detrend; mean of linear periodograms",
+        "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+        "rf_power_calibrated": false
+      },
+      "method": "10 log10((P_on - (P_before+P_after)/2) / ((P_before+P_after)/2))",
+      "scope": "Selected RF bins at the receiver; conditional, not modem SNR or CP-PE power",
+      "background_independently_verified_noise_only": false,
+      "analog_linearity_independently_verified": false
+    },
+    "waveform_protocol_identity": "unconfirmed_no_protocol_decoder_run"
+  },
+  "reported_plc_packet_snr_db": null,
+  "reported_absolute_psd_dbm_per_hz": null,
+  "reported_device_frequency_offset_hz": null,
+  "limitations": [
+    "Startup is user reported; PLC traffic, power stage and physical connections were not independently observed.",
+    "Strong 16 MHz region dominates raw digital power; origin and analog linearity remain unverified.",
+    "Eight full-record rail components are outside the fixed analysis interval; do not describe the entire record as rail-free.",
+    "Excursions are waveform energy, not packet counts, SLAC or V2GTP identification.",
+    "Temporal median is not independently verified noise power; maximum lift is not SNR.",
+    "Illustrative excess/background ratio is conditional and selected after inspection, not confirmed PLC or modem SNR.",
+    "Background includes receiver noise, ambient interference and any missed traffic.",
+    "H/G changes compare separate recordings, not insertion loss, calibrated gain or a controlled RFID experiment.",
+    "Original IQ and raw PSD retain all narrow lines; exclusions apply only to integrations.",
+    "Zero reported overruns does not prove uninterrupted samples; absence of analysis rail codes does not prove analog linearity.",
+    "Observed band is 8-21 MHz for these metrics; no complete 2-30 MHz instantaneous recording or calibrated device CFO is claimed."
+  ],
+  "code_sha256": {
+    "experiments/EXP-0022-startup-bursts-psd-background/analyze_capture.py": "b6d0c07578a4a955e0e3835d4c44031c5d47f60effc7e9e972c5c7157f09d404",
+    "experiments/EXP-0022-startup-bursts-psd-background/profile.json": "a02a9dacb6a5e411a7dc5b957466e1236e3983d9a39728a0ab5059cccfd3e7d0",
+    "tools/inspect_fine_time.py": "4511431cd5b918ee881fc44f7bf9330d3905e76b94de2a3f8633fa6312ee843a",
+    "tools/compare_tuned_psd.py": "0b53c4bc664f1bc783e05af09887be26d8b3d1d838830bc7fc27f0f7273df04d",
+    "tools/rf_metrics.py": "f3cc3f83c2dbb9b9658a34b418897b0ad54caf9ba626e2a3a74a0f4d1c8bc890"
+  }
+}

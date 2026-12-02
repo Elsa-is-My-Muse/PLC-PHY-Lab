@@ -191,6 +191,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0021-reader-off-three-second-capture/README.md"
+    },
+    {
+      "id": "EXP-0022",
+      "slug": "startup-bursts-psd-background",
+      "title": "启动后的宽带突发、PSD 与局部背景功率测量",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0022-startup-bursts-psd-background/README.md"
     }
   ]
 }
