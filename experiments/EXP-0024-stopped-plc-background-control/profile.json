@@ -1,0 +1,72 @@
+{
+  "schema": "plc-phy-lab.stopped-control-profile.v1",
+  "source_sha256": {
+    "H": "3e3dd31c20f90cde8c036cfb36d9f8ea0003ecd3d7acfc14997ac61f415b7572",
+    "I": "c52925490675db73c4f40937298bbf7daab12191378796888c42d22143d49717",
+    "J": "417c4dd48c66e4cba2df79c61822501aed4ce058bf7aa86230dbf85caa15fde2"
+  },
+  "prior_report_path": "experiments/EXP-0023-multi-burst-background-repetition/evidence/report.json",
+  "prior_report_sha256": "b47816920c57b2d8d5958ab9a13e6a8ec6cc0e717ad343ae865463bc7f741b6c",
+  "analysis_saved_seconds": [
+    0.1,
+    2.95
+  ],
+  "mean_psd_nfft": 16384,
+  "short_stft_nfft": 2048,
+  "short_stft_hop": 1024,
+  "band_hz": [
+    8000000,
+    21000000
+  ],
+  "excluded_bands_hz": [
+    [
+      13435000,
+      13685000
+    ],
+    [
+      13875000,
+      14125000
+    ],
+    [
+      14875000,
+      15125000
+    ],
+    [
+      15875000,
+      16125000
+    ]
+  ],
+  "intervals_from_energy_support_start_us": {
+    "before": [
+      -840,
+      -440
+    ],
+    "on": [
+      160,
+      560
+    ],
+    "after": [
+      1360,
+      1760
+    ]
+  },
+  "window_power_nfft": 1024,
+  "background_total_threshold_db": 1.0,
+  "background_quarter_threshold_db": 3.0,
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "template_commit": "bb808003ed110eb63ddc5a9695dd117604ff811f",
+  "template_search_start_offsets_us": [
+    -128,
+    256
+  ],
+  "template_notches_hz": [
+    16000000,
+    14000000,
+    13560000
+  ],
+  "template_screen_minimum_correlation": 0.2,
+  "selection_note": "Use all ten H anchors frozen in EXP-0023; J uses same saved-sample anchor, a separate unsynchronized recording, not paired RF events.",
+  "failed_attempt_policy": "Audit I but exclude from spectral, timing, power-ratio and template analyses because one overrun has no reliable saved-sample position.",
+  "capture_retry_limit": 1,
+  "new_iq_bytes": 192000000
+}

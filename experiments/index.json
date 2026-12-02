@@ -209,6 +209,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0023-multi-burst-background-repetition/README.md"
+    },
+    {
+      "id": "EXP-0024",
+      "slug": "stopped-plc-background-control",
+      "title": "PLC 停止后的同接线背景对照",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0024-stopped-plc-background-control/README.md"
     }
   ]
 }

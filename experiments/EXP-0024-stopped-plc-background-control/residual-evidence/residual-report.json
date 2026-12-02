@@ -1,0 +1,4282 @@
+{
+  "schema": "plc-phy-lab.stopped-control-residuals.v1",
+  "created_at_utc": "2026-12-02T09:51:57.943069+00:00",
+  "source_sha256": "417c4dd48c66e4cba2df79c61822501aed4ce058bf7aa86230dbf85caa15fde2",
+  "profile_sha256": "20abfbe28c1dde739dbe6576955b68ff2be499259ab850ea70f121d8bb1ec785",
+  "summary": {
+    "energy_supports": 71,
+    "duration_us": {
+      "min": 512.0,
+      "median": 512.0,
+      "max": 576.0
+    },
+    "start_spacing_us": {
+      "min": 37696.0,
+      "median": 40000.0,
+      "max": 42304.0
+    },
+    "template": {
+      "support": {
+        "correlation": {
+          "min": 0.39414849666536417,
+          "median": 0.4526290513456924,
+          "max": 0.5000588561749002
+        },
+        "screen_passes": 71,
+        "searches": 71
+      },
+      "before": {
+        "correlation": {
+          "min": 0.08777327172218068,
+          "median": 0.09767342209114545,
+          "max": 0.13873614808312487
+        },
+        "screen_passes": 0,
+        "searches": 71
+      },
+      "after": {
+        "correlation": {
+          "min": 0.08449049744005938,
+          "median": 0.09905301303369654,
+          "max": 0.14243094044581295
+        },
+        "screen_passes": 0,
+        "searches": 71
+      }
+    },
+    "these_are_not_packet_counts": true
+  },
+  "events": [
+    {
+      "energy_support": {
+        "energy_group_index": 0,
+        "first_frame_index": 570,
+        "stop_frame_index": 577,
+        "start_saved_sample": 2183680,
+        "stop_saved_sample": 2191872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45039289122242077,
+          "peak_saved_sample": 2184577,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.11328464105903462,
+          "peak_saved_sample": 2168785,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10149193403446241,
+          "peak_saved_sample": 2202966,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.851249296012128,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12881328759220692,
+        "common_masked": 0.006709918947345745,
+        "masked_8_9mhz": 0.0011668255945943059,
+        "masked_9_10mhz": 0.0022269764347744585,
+        "masked_10_11mhz": 0.0006211199941270073,
+        "masked_11_12mhz": 0.0005598936141155556,
+        "masked_12_13mhz": 0.00042586035237178135,
+        "masked_13_14mhz": 0.00023602464800058956,
+        "masked_14_15mhz": 0.0001659570223038064,
+        "masked_15_16mhz": 0.0003440365499258005,
+        "masked_16_17mhz": 0.0004493334346125615,
+        "masked_17_18mhz": 0.0002097408416553538,
+        "masked_18_19mhz": 8.720336783261213e-05,
+        "masked_19_20mhz": 9.707083513770928e-05,
+        "masked_20_21mhz": 0.00011987625789420344,
+        "feature_13_56mhz": 9.485789019932458e-05,
+        "feature_center_14mhz": 0.0004327027440763781,
+        "feature_15mhz": 9.897198969842011e-05,
+        "feature_16mhz": 0.12147683602088707
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 1,
+        "first_frame_index": 1195,
+        "stop_frame_index": 1203,
+        "start_saved_sample": 2823680,
+        "stop_saved_sample": 2832896,
+        "support_duration_us": 576.0,
+        "stratum_index": 0,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4230737374977939,
+          "peak_saved_sample": 2824584,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.12301139432988674,
+          "peak_saved_sample": 2811477,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11148205706751722,
+          "peak_saved_sample": 2842086,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.13785529543539,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13016262207765175,
+        "common_masked": 0.006416481098603035,
+        "masked_8_9mhz": 0.0009823484064969117,
+        "masked_9_10mhz": 0.002048743947748978,
+        "masked_10_11mhz": 0.0006008115887034829,
+        "masked_11_12mhz": 0.000526250893781268,
+        "masked_12_13mhz": 0.00039092906536503287,
+        "masked_13_14mhz": 0.00020562687725109703,
+        "masked_14_15mhz": 0.00013931103170554477,
+        "masked_15_16mhz": 0.0002900734004892351,
+        "masked_16_17mhz": 0.0004762814527080536,
+        "masked_17_18mhz": 0.0004525318324800509,
+        "masked_18_19mhz": 9.424905167772643e-05,
+        "masked_19_20mhz": 9.669630423607201e-05,
+        "masked_20_21mhz": 0.00011262724595958156,
+        "feature_13_56mhz": 7.342784968471163e-05,
+        "feature_center_14mhz": 0.00044664147339248353,
+        "feature_15mhz": 8.6479044310389e-05,
+        "feature_16mhz": 0.12313959261166112
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 2,
+        "first_frame_index": 1820,
+        "stop_frame_index": 1827,
+        "start_saved_sample": 3463680,
+        "stop_saved_sample": 3471872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4688964791045229,
+          "peak_saved_sample": 3464364,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09954960067789828,
+          "peak_saved_sample": 3446213,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10027907898110025,
+          "peak_saved_sample": 3479469,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 7.94983793953879,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12881523095827366,
+        "common_masked": 0.0060638457663681105,
+        "masked_8_9mhz": 0.0010038080824034143,
+        "masked_9_10mhz": 0.0018361032418316781,
+        "masked_10_11mhz": 0.0006447981372504091,
+        "masked_11_12mhz": 0.0005941726779940765,
+        "masked_12_13mhz": 0.00041125981746690355,
+        "masked_13_14mhz": 0.00023539832755228602,
+        "masked_14_15mhz": 0.00015574048230065964,
+        "masked_15_16mhz": 0.00030311284409657933,
+        "masked_16_17mhz": 0.0003685840611405799,
+        "masked_17_18mhz": 0.00024019683978266322,
+        "masked_18_19mhz": 8.281252752457626e-05,
+        "masked_19_20mhz": 8.766239005045759e-05,
+        "masked_20_21mhz": 0.00010019633697382572,
+        "feature_13_56mhz": 9.241321810932448e-05,
+        "feature_center_14mhz": 0.0004223037754609293,
+        "feature_15mhz": 7.70822319594155e-05,
+        "feature_16mhz": 0.12215958596637587
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 3,
+        "first_frame_index": 2445,
+        "stop_frame_index": 2452,
+        "start_saved_sample": 4103680,
+        "stop_saved_sample": 4111872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4526290513456924,
+          "peak_saved_sample": 4104530,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09014879138380612,
+          "peak_saved_sample": 4090163,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11189406340866809,
+          "peak_saved_sample": 4122492,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.443711570456234,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1291608098599782,
+        "common_masked": 0.006199721150458582,
+        "masked_8_9mhz": 0.0010317816488480866,
+        "masked_9_10mhz": 0.001944111521139922,
+        "masked_10_11mhz": 0.0006113834307225018,
+        "masked_11_12mhz": 0.0005913808646369099,
+        "masked_12_13mhz": 0.00042597415414418616,
+        "masked_13_14mhz": 0.00021460362047250834,
+        "masked_14_15mhz": 0.0001505407264208262,
+        "masked_15_16mhz": 0.00029400033292959594,
+        "masked_16_17mhz": 0.0003674065297374764,
+        "masked_17_18mhz": 0.0002673462105212368,
+        "masked_18_19mhz": 9.596979956474605e-05,
+        "masked_19_20mhz": 9.384417689447218e-05,
+        "masked_20_21mhz": 0.00011137813442611376,
+        "feature_13_56mhz": 9.389963624508735e-05,
+        "feature_center_14mhz": 0.0004170439742904941,
+        "feature_15mhz": 8.409312770420372e-05,
+        "feature_16mhz": 0.12236605197127982
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 4,
+        "first_frame_index": 3070,
+        "stop_frame_index": 3077,
+        "start_saved_sample": 4743680,
+        "stop_saved_sample": 4751872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4001211272865592,
+          "peak_saved_sample": 4743946,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10032274396069872,
+          "peak_saved_sample": 4726351,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10278496459750605,
+          "peak_saved_sample": 4758830,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.475046038914035,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1295221626236402,
+        "common_masked": 0.006356670724582105,
+        "masked_8_9mhz": 0.0011017857739239276,
+        "masked_9_10mhz": 0.0019340774496810398,
+        "masked_10_11mhz": 0.0006484103646268908,
+        "masked_11_12mhz": 0.0005933483428501091,
+        "masked_12_13mhz": 0.00043349600258694174,
+        "masked_13_14mhz": 0.00022847572190035708,
+        "masked_14_15mhz": 0.00016184006835235994,
+        "masked_15_16mhz": 0.0003023878679438962,
+        "masked_16_17mhz": 0.00036301224736367464,
+        "masked_17_18mhz": 0.00029839073611853575,
+        "masked_18_19mhz": 8.843896349645623e-05,
+        "masked_19_20mhz": 8.914295326107199e-05,
+        "masked_20_21mhz": 0.00011386423247684385,
+        "feature_13_56mhz": 9.641052048102267e-05,
+        "feature_center_14mhz": 0.0004237427384251288,
+        "feature_15mhz": 8.573897855053079e-05,
+        "feature_16mhz": 0.12255959966160145
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 5,
+        "first_frame_index": 3695,
+        "stop_frame_index": 3702,
+        "start_saved_sample": 5383680,
+        "stop_saved_sample": 5391872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45398331945528014,
+          "peak_saved_sample": 5384509,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09068100478078309,
+          "peak_saved_sample": 5368376,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10167237903284618,
+          "peak_saved_sample": 5402455,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.511526320539765,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12831775337718912,
+        "common_masked": 0.006164227456374139,
+        "masked_8_9mhz": 0.0010467432629392818,
+        "masked_9_10mhz": 0.0018384698510087152,
+        "masked_10_11mhz": 0.000616165846875622,
+        "masked_11_12mhz": 0.0005653654708716438,
+        "masked_12_13mhz": 0.0004298799827680177,
+        "masked_13_14mhz": 0.00021460262708242694,
+        "masked_14_15mhz": 0.00015880382796921652,
+        "masked_15_16mhz": 0.0003069482195870525,
+        "masked_16_17mhz": 0.0003977164510845176,
+        "masked_17_18mhz": 0.0002914197020690669,
+        "masked_18_19mhz": 9.512950689216434e-05,
+        "masked_19_20mhz": 9.376431745514475e-05,
+        "masked_20_21mhz": 0.000109218389771269,
+        "feature_13_56mhz": 8.958942881114278e-05,
+        "feature_center_14mhz": 0.00042623247286938576,
+        "feature_15mhz": 8.108532449306141e-05,
+        "feature_16mhz": 0.12155661869464139
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 6,
+        "first_frame_index": 4320,
+        "stop_frame_index": 4327,
+        "start_saved_sample": 6023680,
+        "stop_saved_sample": 6031872,
+        "support_duration_us": 512.0,
+        "stratum_index": 0,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4507924723215346,
+          "peak_saved_sample": 6024516,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09563676780406168,
+          "peak_saved_sample": 6007847,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09512418068631288,
+          "peak_saved_sample": 6041444,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.089290538940672,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12798193232214292,
+        "common_masked": 0.005959245702287404,
+        "masked_8_9mhz": 0.001016103781207221,
+        "masked_9_10mhz": 0.0017964041907641084,
+        "masked_10_11mhz": 0.0006107884243548039,
+        "masked_11_12mhz": 0.0005846412875698536,
+        "masked_12_13mhz": 0.0004414670647819096,
+        "masked_13_14mhz": 0.00021672103522100993,
+        "masked_14_15mhz": 0.0001469581774464842,
+        "masked_15_16mhz": 0.0002775862245888246,
+        "masked_16_17mhz": 0.0003571765373923991,
+        "masked_17_18mhz": 0.00022450230711013546,
+        "masked_18_19mhz": 8.765095249935531e-05,
+        "masked_19_20mhz": 8.522693612421218e-05,
+        "masked_20_21mhz": 0.00011401878322708626,
+        "feature_13_56mhz": 8.92980474110601e-05,
+        "feature_center_14mhz": 0.00042498273335987046,
+        "feature_15mhz": 7.11871804997758e-05,
+        "feature_16mhz": 0.1214372186585848
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 7,
+        "first_frame_index": 4945,
+        "stop_frame_index": 4952,
+        "start_saved_sample": 6663680,
+        "stop_saved_sample": 6671872,
+        "support_duration_us": 512.0,
+        "stratum_index": 1,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4383210703157993,
+          "peak_saved_sample": 6663914,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10992290070664203,
+          "peak_saved_sample": 6649272,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10584496905668729,
+          "peak_saved_sample": 6683543,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.26723852031969,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12928913424040225,
+        "common_masked": 0.007370448476073599,
+        "masked_8_9mhz": 0.0011991224571041748,
+        "masked_9_10mhz": 0.002460869840654241,
+        "masked_10_11mhz": 0.0007057935852580186,
+        "masked_11_12mhz": 0.0005848628962373014,
+        "masked_12_13mhz": 0.0004423347771533746,
+        "masked_13_14mhz": 0.00021639426796071797,
+        "masked_14_15mhz": 0.0001613533650046067,
+        "masked_15_16mhz": 0.00031265184629518833,
+        "masked_16_17mhz": 0.00048203986676068186,
+        "masked_17_18mhz": 0.0005075306165832947,
+        "masked_18_19mhz": 9.637844869794778e-05,
+        "masked_19_20mhz": 9.304398835854068e-05,
+        "masked_20_21mhz": 0.00010807252000551223,
+        "feature_13_56mhz": 7.664074814760261e-05,
+        "feature_center_14mhz": 0.0004342585548866745,
+        "feature_15mhz": 8.906678214976977e-05,
+        "feature_16mhz": 0.12131871967914458
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 8,
+        "first_frame_index": 5570,
+        "stop_frame_index": 5577,
+        "start_saved_sample": 7303680,
+        "stop_saved_sample": 7311872,
+        "support_duration_us": 512.0,
+        "stratum_index": 1,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45724180668963615,
+          "peak_saved_sample": 7304280,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10873659825712752,
+          "peak_saved_sample": 7290654,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.14243094044581295,
+          "peak_saved_sample": 7320207,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.678544334783119,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13120816956167233,
+        "common_masked": 0.007445281152263201,
+        "masked_8_9mhz": 0.0011387946486153696,
+        "masked_9_10mhz": 0.002486799094191408,
+        "masked_10_11mhz": 0.0007361196531811767,
+        "masked_11_12mhz": 0.0005833383430219433,
+        "masked_12_13mhz": 0.0004200720120714121,
+        "masked_13_14mhz": 0.00023427508609619703,
+        "masked_14_15mhz": 0.00015884443563921315,
+        "masked_15_16mhz": 0.00032735795934493137,
+        "masked_16_17mhz": 0.0005019276545855826,
+        "masked_17_18mhz": 0.0005321525163465037,
+        "masked_18_19mhz": 0.00011133208704393818,
+        "masked_19_20mhz": 0.00010021368563919158,
+        "masked_20_21mhz": 0.00011405397648633323,
+        "feature_13_56mhz": 8.820526847775526e-05,
+        "feature_center_14mhz": 0.00042710812348766485,
+        "feature_15mhz": 9.4966376985413e-05,
+        "feature_16mhz": 0.12315260864045828
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 9,
+        "first_frame_index": 6195,
+        "stop_frame_index": 6202,
+        "start_saved_sample": 7943680,
+        "stop_saved_sample": 7951872,
+        "support_duration_us": 512.0,
+        "stratum_index": 1,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4826634509349078,
+          "peak_saved_sample": 7944267,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10337350216230068,
+          "peak_saved_sample": 7927996,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10151866181452517,
+          "peak_saved_sample": 7961594,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.284203233686053,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12915646966023323,
+        "common_masked": 0.006400874577051525,
+        "masked_8_9mhz": 0.0010250905847107828,
+        "masked_9_10mhz": 0.0020463496058075363,
+        "masked_10_11mhz": 0.0006839828325741412,
+        "masked_11_12mhz": 0.0005963585030425766,
+        "masked_12_13mhz": 0.00042244138361877766,
+        "masked_13_14mhz": 0.00022171815525172262,
+        "masked_14_15mhz": 0.00016377165804215655,
+        "masked_15_16mhz": 0.00029609409344887,
+        "masked_16_17mhz": 0.00037666967110487924,
+        "masked_17_18mhz": 0.00026851944117222456,
+        "masked_18_19mhz": 9.819977362710883e-05,
+        "masked_19_20mhz": 9.199889936607029e-05,
+        "masked_20_21mhz": 0.00010967997528467768,
+        "feature_13_56mhz": 8.637237487662304e-05,
+        "feature_center_14mhz": 0.0004241692193497046,
+        "feature_15mhz": 7.497615638214899e-05,
+        "feature_16mhz": 0.12217007733257322
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 10,
+        "first_frame_index": 6819,
+        "stop_frame_index": 6827,
+        "start_saved_sample": 8582656,
+        "stop_saved_sample": 8591872,
+        "support_duration_us": 576.0,
+        "stratum_index": 1,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4720845830579231,
+          "peak_saved_sample": 8583683,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09854902991894654,
+          "peak_saved_sample": 8568669,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11503081515705137,
+          "peak_saved_sample": 8601103,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.58944915204969,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12838276395912376,
+        "common_masked": 0.005660725907139712,
+        "masked_8_9mhz": 0.0009157861649917289,
+        "masked_9_10mhz": 0.001729226500109013,
+        "masked_10_11mhz": 0.0005925837802878821,
+        "masked_11_12mhz": 0.0005214924681800974,
+        "masked_12_13mhz": 0.00038425614451349874,
+        "masked_13_14mhz": 0.00019942271689649731,
+        "masked_14_15mhz": 0.0001526733933539325,
+        "masked_15_16mhz": 0.00027599035815262853,
+        "masked_16_17mhz": 0.00033747304686153833,
+        "masked_17_18mhz": 0.0002553266380919768,
+        "masked_18_19mhz": 9.385210253879714e-05,
+        "masked_19_20mhz": 9.370208466093876e-05,
+        "masked_20_21mhz": 0.0001089405085011823,
+        "feature_13_56mhz": 7.915478984013337e-05,
+        "feature_center_14mhz": 0.00041203889918235253,
+        "feature_15mhz": 8.06009061202886e-05,
+        "feature_16mhz": 0.12215024345684125
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 11,
+        "first_frame_index": 7445,
+        "stop_frame_index": 7452,
+        "start_saved_sample": 9223680,
+        "stop_saved_sample": 9231872,
+        "support_duration_us": 512.0,
+        "stratum_index": 1,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42091128358218066,
+          "peak_saved_sample": 9223872,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.11146069717762312,
+          "peak_saved_sample": 9206317,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09572010530582505,
+          "peak_saved_sample": 9241587,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.405006479424385,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12878158154138974,
+        "common_masked": 0.006180111823652386,
+        "masked_8_9mhz": 0.0010428785422790525,
+        "masked_9_10mhz": 0.0019072512175845496,
+        "masked_10_11mhz": 0.0006045425207818787,
+        "masked_11_12mhz": 0.0005837414846286079,
+        "masked_12_13mhz": 0.00044550912704912016,
+        "masked_13_14mhz": 0.0002254281476615227,
+        "masked_14_15mhz": 0.00015553060376736978,
+        "masked_15_16mhz": 0.00028505353020304706,
+        "masked_16_17mhz": 0.0003628579579006759,
+        "masked_17_18mhz": 0.00026836169583283124,
+        "masked_18_19mhz": 9.399972649685008e-05,
+        "masked_19_20mhz": 8.78790056152169e-05,
+        "masked_20_21mhz": 0.00011707826385166536,
+        "feature_13_56mhz": 8.724809894501509e-05,
+        "feature_center_14mhz": 0.0004348949877806111,
+        "feature_15mhz": 8.708075022730962e-05,
+        "feature_16mhz": 0.12199224588078446
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 12,
+        "first_frame_index": 8069,
+        "stop_frame_index": 8077,
+        "start_saved_sample": 9862656,
+        "stop_saved_sample": 9871872,
+        "support_duration_us": 576.0,
+        "stratum_index": 1,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47715231755998505,
+          "peak_saved_sample": 9863845,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09223489123952053,
+          "peak_saved_sample": 9849752,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09777792019035905,
+          "peak_saved_sample": 9882437,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.549884834090095,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12818369730079135,
+        "common_masked": 0.005790743104101904,
+        "masked_8_9mhz": 0.0009594076567026737,
+        "masked_9_10mhz": 0.0017586777277887402,
+        "masked_10_11mhz": 0.0006108518736831698,
+        "masked_11_12mhz": 0.0005280926628792025,
+        "masked_12_13mhz": 0.0003998949449781215,
+        "masked_13_14mhz": 0.0001993624312670385,
+        "masked_14_15mhz": 0.00015055335247559973,
+        "masked_15_16mhz": 0.00028311854445728173,
+        "masked_16_17mhz": 0.0003575913809666124,
+        "masked_17_18mhz": 0.0002593216550141061,
+        "masked_18_19mhz": 8.39394614318893e-05,
+        "masked_19_20mhz": 8.765089052552609e-05,
+        "masked_20_21mhz": 0.0001122805219319422,
+        "feature_13_56mhz": 8.793643845483015e-05,
+        "feature_center_14mhz": 0.00040434612557564025,
+        "feature_15mhz": 7.202878665682332e-05,
+        "feature_16mhz": 0.12182864284600219
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 13,
+        "first_frame_index": 8695,
+        "stop_frame_index": 8702,
+        "start_saved_sample": 10503680,
+        "stop_saved_sample": 10511872,
+        "support_duration_us": 512.0,
+        "stratum_index": 1,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44814336399305504,
+          "peak_saved_sample": 10504397,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09848844272834263,
+          "peak_saved_sample": 10488051,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09427674680742867,
+          "peak_saved_sample": 10521430,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.51991675318429,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13089604527057705,
+        "common_masked": 0.006839557369249198,
+        "masked_8_9mhz": 0.001197397234262774,
+        "masked_9_10mhz": 0.002217657574556133,
+        "masked_10_11mhz": 0.0006578195357989768,
+        "masked_11_12mhz": 0.000573377746271103,
+        "masked_12_13mhz": 0.00043420226010801316,
+        "masked_13_14mhz": 0.00021761323753110353,
+        "masked_14_15mhz": 0.00016713798864313793,
+        "masked_15_16mhz": 0.00036457975071502185,
+        "masked_16_17mhz": 0.0004903719642214631,
+        "masked_17_18mhz": 0.00020669873173675317,
+        "masked_18_19mhz": 0.00010098930333692743,
+        "masked_19_20mhz": 9.767378184285794e-05,
+        "masked_20_21mhz": 0.00011403826022493322,
+        "feature_13_56mhz": 8.755191340769901e-05,
+        "feature_center_14mhz": 0.00043948018681401306,
+        "feature_15mhz": 9.30764691937701e-05,
+        "feature_16mhz": 0.12343637933191234
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 14,
+        "first_frame_index": 9319,
+        "stop_frame_index": 9327,
+        "start_saved_sample": 11142656,
+        "stop_saved_sample": 11151872,
+        "support_duration_us": 576.0,
+        "stratum_index": 2,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47118961162875755,
+          "peak_saved_sample": 11143628,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.11392941802988009,
+          "peak_saved_sample": 11128668,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09353836893206285,
+          "peak_saved_sample": 11161671,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.16435688013797,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12842851004692546,
+        "common_masked": 0.006483031804747078,
+        "masked_8_9mhz": 0.0010484268972588695,
+        "masked_9_10mhz": 0.0020407327443088433,
+        "masked_10_11mhz": 0.0006106342191391287,
+        "masked_11_12mhz": 0.0005354725957207334,
+        "masked_12_13mhz": 0.00038863796369116463,
+        "masked_13_14mhz": 0.00019611536333902186,
+        "masked_14_15mhz": 0.00014793665455809982,
+        "masked_15_16mhz": 0.0002680441690825896,
+        "masked_16_17mhz": 0.00048101506135276304,
+        "masked_17_18mhz": 0.0004551358908097851,
+        "masked_18_19mhz": 0.00010332208718671223,
+        "masked_19_20mhz": 9.180751182471373e-05,
+        "masked_20_21mhz": 0.00011575064647465339,
+        "feature_13_56mhz": 8.667082344174218e-05,
+        "feature_center_14mhz": 0.0004355743279175875,
+        "feature_15mhz": 7.475367386586752e-05,
+        "feature_16mhz": 0.1213484794169531
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 15,
+        "first_frame_index": 9944,
+        "stop_frame_index": 9952,
+        "start_saved_sample": 11782656,
+        "stop_saved_sample": 11791872,
+        "support_duration_us": 576.0,
+        "stratum_index": 2,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4586368647391506,
+          "peak_saved_sample": 11783801,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08777327172218068,
+          "peak_saved_sample": 11769989,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10160618125409694,
+          "peak_saved_sample": 11800061,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.269744663197283,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12707963116039514,
+        "common_masked": 0.005364534687223269,
+        "masked_8_9mhz": 0.0009098012067532279,
+        "masked_9_10mhz": 0.0016112125804214135,
+        "masked_10_11mhz": 0.000565034302963039,
+        "masked_11_12mhz": 0.0004667112515822503,
+        "masked_12_13mhz": 0.0003683565148454743,
+        "masked_13_14mhz": 0.00019662677732633805,
+        "masked_14_15mhz": 0.000146650017953641,
+        "masked_15_16mhz": 0.0002547941238479314,
+        "masked_16_17mhz": 0.0003170728490328044,
+        "masked_17_18mhz": 0.0002360769461600023,
+        "masked_18_19mhz": 9.347739485562777e-05,
+        "masked_19_20mhz": 8.674471024126086e-05,
+        "masked_20_21mhz": 0.0001119760112402587,
+        "feature_13_56mhz": 7.411144760147152e-05,
+        "feature_center_14mhz": 0.00043202808255167946,
+        "feature_15mhz": 7.09962530924281e-05,
+        "feature_16mhz": 0.12113796068992631
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 16,
+        "first_frame_index": 10569,
+        "stop_frame_index": 10577,
+        "start_saved_sample": 12422656,
+        "stop_saved_sample": 12431872,
+        "support_duration_us": 576.0,
+        "stratum_index": 2,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4118166643576011,
+          "peak_saved_sample": 12423810,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.1208473441389826,
+          "peak_saved_sample": 12408196,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.0983290736073987,
+          "peak_saved_sample": 12438213,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.499097224037044,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12963138704691246,
+        "common_masked": 0.005519352976415396,
+        "masked_8_9mhz": 0.000879573711366337,
+        "masked_9_10mhz": 0.0016802026025689398,
+        "masked_10_11mhz": 0.0005577871443366773,
+        "masked_11_12mhz": 0.0005002126261074113,
+        "masked_12_13mhz": 0.00038463077869717473,
+        "masked_13_14mhz": 0.00019642328084520705,
+        "masked_14_15mhz": 0.00013880432269683466,
+        "masked_15_16mhz": 0.0002668484564492821,
+        "masked_16_17mhz": 0.00034896694131861825,
+        "masked_17_18mhz": 0.00026667482108145316,
+        "masked_18_19mhz": 8.86566426641882e-05,
+        "masked_19_20mhz": 9.696323404131847e-05,
+        "masked_20_21mhz": 0.00011360841424195426,
+        "feature_13_56mhz": 8.037649988035166e-05,
+        "feature_center_14mhz": 0.0004276759942150021,
+        "feature_15mhz": 8.366993091301333e-05,
+        "feature_16mhz": 0.12352031164548864
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 17,
+        "first_frame_index": 11195,
+        "stop_frame_index": 11202,
+        "start_saved_sample": 13063680,
+        "stop_saved_sample": 13071872,
+        "support_duration_us": 512.0,
+        "stratum_index": 2,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44611532563339734,
+          "peak_saved_sample": 13064352,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10951333992716947,
+          "peak_saved_sample": 13049183,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09354906765508432,
+          "peak_saved_sample": 13081993,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.17397622636468,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13077109926140854,
+        "common_masked": 0.006394570985557574,
+        "masked_8_9mhz": 0.001059434057429461,
+        "masked_9_10mhz": 0.001989450560475249,
+        "masked_10_11mhz": 0.0006320355322531193,
+        "masked_11_12mhz": 0.000574386686589081,
+        "masked_12_13mhz": 0.00044325933946603833,
+        "masked_13_14mhz": 0.00022998111798158447,
+        "masked_14_15mhz": 0.00015989238907489567,
+        "masked_15_16mhz": 0.00030782192717526983,
+        "masked_16_17mhz": 0.0004221290151647833,
+        "masked_17_18mhz": 0.0002730021275387972,
+        "masked_18_19mhz": 9.648428292659184e-05,
+        "masked_19_20mhz": 9.194327374266998e-05,
+        "masked_20_21mhz": 0.00011475067574003376,
+        "feature_13_56mhz": 9.954941502070756e-05,
+        "feature_center_14mhz": 0.00044233268900465637,
+        "feature_15mhz": 7.726625576128116e-05,
+        "feature_16mhz": 0.1237573799160643
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 18,
+        "first_frame_index": 11820,
+        "stop_frame_index": 11827,
+        "start_saved_sample": 13703680,
+        "stop_saved_sample": 13711872,
+        "support_duration_us": 512.0,
+        "stratum_index": 2,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47574335097118364,
+          "peak_saved_sample": 13704329,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.0976260660729464,
+          "peak_saved_sample": 13691723,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10161179871616752,
+          "peak_saved_sample": 13720221,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.193643364276749,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.129967082303126,
+        "common_masked": 0.006333689586498018,
+        "masked_8_9mhz": 0.001062157863569771,
+        "masked_9_10mhz": 0.0019488787504766789,
+        "masked_10_11mhz": 0.0006650946351995309,
+        "masked_11_12mhz": 0.000576218768200833,
+        "masked_12_13mhz": 0.00042053209266653183,
+        "masked_13_14mhz": 0.0002188999731896229,
+        "masked_14_15mhz": 0.00015332297976231932,
+        "masked_15_16mhz": 0.0003207819285772689,
+        "masked_16_17mhz": 0.00040728837113906003,
+        "masked_17_18mhz": 0.0002787748202046587,
+        "masked_18_19mhz": 9.021233717662547e-05,
+        "masked_19_20mhz": 8.434064380247545e-05,
+        "masked_20_21mhz": 0.00010718642253263971,
+        "feature_13_56mhz": 8.511156645219833e-05,
+        "feature_center_14mhz": 0.0004141720158958922,
+        "feature_15mhz": 7.759559412931992e-05,
+        "feature_16mhz": 0.12305651354015058
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 19,
+        "first_frame_index": 12444,
+        "stop_frame_index": 12451,
+        "start_saved_sample": 14342656,
+        "stop_saved_sample": 14350848,
+        "support_duration_us": 512.0,
+        "stratum_index": 2,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4718585609089738,
+          "peak_saved_sample": 14343561,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09854718684232963,
+          "peak_saved_sample": 14327687,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10517621735054955,
+          "peak_saved_sample": 14362103,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.375544548613046,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12882978800847006,
+        "common_masked": 0.005953520260818576,
+        "masked_8_9mhz": 0.00102240126323925,
+        "masked_9_10mhz": 0.0017797707196612921,
+        "masked_10_11mhz": 0.000639048549589202,
+        "masked_11_12mhz": 0.0005534617453421598,
+        "masked_12_13mhz": 0.0004072470233846924,
+        "masked_13_14mhz": 0.0002169908694566939,
+        "masked_14_15mhz": 0.0001500209807121761,
+        "masked_15_16mhz": 0.00030206701687872335,
+        "masked_16_17mhz": 0.0003571278468924437,
+        "masked_17_18mhz": 0.00023300299441989582,
+        "masked_18_19mhz": 9.318832397358112e-05,
+        "masked_19_20mhz": 8.726621030675048e-05,
+        "masked_20_21mhz": 0.00011192671696171593,
+        "feature_13_56mhz": 7.776807469525473e-05,
+        "feature_center_14mhz": 0.0004329863984903513,
+        "feature_15mhz": 8.622947726675436e-05,
+        "feature_16mhz": 0.12227928379719917
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 20,
+        "first_frame_index": 13070,
+        "stop_frame_index": 13077,
+        "start_saved_sample": 14983680,
+        "stop_saved_sample": 14991872,
+        "support_duration_us": 512.0,
+        "stratum_index": 2,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4678491792032678,
+          "peak_saved_sample": 14984310,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09934398240738272,
+          "peak_saved_sample": 14968423,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.1095536108198773,
+          "peak_saved_sample": 14998034,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.765583831558779,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1306624308033245,
+        "common_masked": 0.007398009278661978,
+        "masked_8_9mhz": 0.001174632568483411,
+        "masked_9_10mhz": 0.002450075410607416,
+        "masked_10_11mhz": 0.0007338106433904866,
+        "masked_11_12mhz": 0.0005673315018489816,
+        "masked_12_13mhz": 0.00044046559525000447,
+        "masked_13_14mhz": 0.00020889272891981106,
+        "masked_14_15mhz": 0.00016100624007684637,
+        "masked_15_16mhz": 0.00031936474421697704,
+        "masked_16_17mhz": 0.0005068288809286543,
+        "masked_17_18mhz": 0.0005103359200389939,
+        "masked_18_19mhz": 0.00011276267298656868,
+        "masked_19_20mhz": 9.99489034742092e-05,
+        "masked_20_21mhz": 0.00011255346843961573,
+        "feature_13_56mhz": 9.425989807326076e-05,
+        "feature_center_14mhz": 0.0004187408614150628,
+        "feature_15mhz": 9.147230841009424e-05,
+        "feature_16mhz": 0.12265994845676412
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 21,
+        "first_frame_index": 13714,
+        "stop_frame_index": 13721,
+        "start_saved_sample": 15643136,
+        "stop_saved_sample": 15651328,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.3981414228363529,
+          "peak_saved_sample": 15644020,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.107756733995619,
+          "peak_saved_sample": 15627847,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09649598766630829,
+          "peak_saved_sample": 15658354,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.03201058311788,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12968420408955222,
+        "common_masked": 0.007111452414697323,
+        "masked_8_9mhz": 0.0011062475035119156,
+        "masked_9_10mhz": 0.0022599568929572576,
+        "masked_10_11mhz": 0.0006940352540927466,
+        "masked_11_12mhz": 0.0005635026003958054,
+        "masked_12_13mhz": 0.0004454967376888642,
+        "masked_13_14mhz": 0.00021954010042617294,
+        "masked_14_15mhz": 0.00015962050628635149,
+        "masked_15_16mhz": 0.0003157291740065671,
+        "masked_16_17mhz": 0.0005159675945049585,
+        "masked_17_18mhz": 0.0005118639168098272,
+        "masked_18_19mhz": 9.98073240214606e-05,
+        "masked_19_20mhz": 9.662717631933822e-05,
+        "masked_20_21mhz": 0.0001230576336760577,
+        "feature_13_56mhz": 9.12898491911045e-05,
+        "feature_center_14mhz": 0.00042363032312669384,
+        "feature_15mhz": 8.52506345262684e-05,
+        "feature_16mhz": 0.12197258086801087
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 22,
+        "first_frame_index": 14319,
+        "stop_frame_index": 14326,
+        "start_saved_sample": 16262656,
+        "stop_saved_sample": 16270848,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42322969346003303,
+          "peak_saved_sample": 16263523,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09548378220802846,
+          "peak_saved_sample": 16249175,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10962714806456042,
+          "peak_saved_sample": 16277669,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.400775026761103,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12879541026674965,
+        "common_masked": 0.0060586117972460125,
+        "masked_8_9mhz": 0.001041082789335582,
+        "masked_9_10mhz": 0.0018438701882297441,
+        "masked_10_11mhz": 0.0006291763756248902,
+        "masked_11_12mhz": 0.0005440149642392292,
+        "masked_12_13mhz": 0.0004272328088138162,
+        "masked_13_14mhz": 0.000196324900593785,
+        "masked_14_15mhz": 0.00016048011408316407,
+        "masked_15_16mhz": 0.0002951718006787743,
+        "masked_16_17mhz": 0.0003685404581399058,
+        "masked_17_18mhz": 0.0002566945721003956,
+        "masked_18_19mhz": 9.257141684147517e-05,
+        "masked_19_20mhz": 8.721313261577824e-05,
+        "masked_20_21mhz": 0.00011623827594947239,
+        "feature_13_56mhz": 7.856165325767257e-05,
+        "feature_center_14mhz": 0.00042646249656145077,
+        "feature_15mhz": 7.138783204138655e-05,
+        "feature_16mhz": 0.12216038648764313
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 23,
+        "first_frame_index": 14945,
+        "stop_frame_index": 14952,
+        "start_saved_sample": 16903680,
+        "stop_saved_sample": 16911872,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47493547809732606,
+          "peak_saved_sample": 16904077,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09720735681068056,
+          "peak_saved_sample": 16891572,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09129007372046088,
+          "peak_saved_sample": 16917755,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.13809941069029,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12790269962181008,
+        "common_masked": 0.006370695744952746,
+        "masked_8_9mhz": 0.0010309004420571242,
+        "masked_9_10mhz": 0.002051874921247704,
+        "masked_10_11mhz": 0.0006593795769051661,
+        "masked_11_12mhz": 0.0005579035187943446,
+        "masked_12_13mhz": 0.0004325707153616977,
+        "masked_13_14mhz": 0.00021128191046124078,
+        "masked_14_15mhz": 0.00015380087677737325,
+        "masked_15_16mhz": 0.0002920889738183746,
+        "masked_16_17mhz": 0.0004007887852350873,
+        "masked_17_18mhz": 0.0002809473453762949,
+        "masked_18_19mhz": 9.084447436731874e-05,
+        "masked_19_20mhz": 9.289563004474737e-05,
+        "masked_20_21mhz": 0.00011541857450627091,
+        "feature_13_56mhz": 8.485176131770512e-05,
+        "feature_center_14mhz": 0.0004321867291821633,
+        "feature_15mhz": 7.813078831914477e-05,
+        "feature_16mhz": 0.12093683459803838
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 24,
+        "first_frame_index": 15569,
+        "stop_frame_index": 15577,
+        "start_saved_sample": 17542656,
+        "stop_saved_sample": 17551872,
+        "support_duration_us": 576.0,
+        "stratum_index": 3,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44480122915281123,
+          "peak_saved_sample": 17543682,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09833705959340976,
+          "peak_saved_sample": 17529098,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09638565701733806,
+          "peak_saved_sample": 17557171,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.555052554546268,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12788159057559928,
+        "common_masked": 0.005599852559069655,
+        "masked_8_9mhz": 0.0009385231752819139,
+        "masked_9_10mhz": 0.0016811761201384248,
+        "masked_10_11mhz": 0.0005608883358410876,
+        "masked_11_12mhz": 0.0005237304503221882,
+        "masked_12_13mhz": 0.0003925717177927866,
+        "masked_13_14mhz": 0.00018602241021708796,
+        "masked_14_15mhz": 0.00015230451780146267,
+        "masked_15_16mhz": 0.00026366765808184757,
+        "masked_16_17mhz": 0.0003494309156655018,
+        "masked_17_18mhz": 0.0002525744173706982,
+        "masked_18_19mhz": 9.68118182052927e-05,
+        "masked_19_20mhz": 9.020100585278172e-05,
+        "masked_20_21mhz": 0.00011195001649858106,
+        "feature_13_56mhz": 7.761982232252532e-05,
+        "feature_center_14mhz": 0.000422217021238874,
+        "feature_15mhz": 7.492310495416981e-05,
+        "feature_16mhz": 0.12170697806801403
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 25,
+        "first_frame_index": 16195,
+        "stop_frame_index": 16202,
+        "start_saved_sample": 18183680,
+        "stop_saved_sample": 18191872,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45003922892225784,
+          "peak_saved_sample": 18184244,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09454760216038327,
+          "peak_saved_sample": 18171315,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09314826342427698,
+          "peak_saved_sample": 18198478,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.114184747334077,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12959995962440887,
+        "common_masked": 0.006403626108938799,
+        "masked_8_9mhz": 0.0010685968791598476,
+        "masked_9_10mhz": 0.0019952428758365378,
+        "masked_10_11mhz": 0.0006288242941223092,
+        "masked_11_12mhz": 0.0005904706327262908,
+        "masked_12_13mhz": 0.00042017896427824525,
+        "masked_13_14mhz": 0.00021905853061404977,
+        "masked_14_15mhz": 0.0001707204380830775,
+        "masked_15_16mhz": 0.0003119195563165206,
+        "masked_16_17mhz": 0.00040016064907641245,
+        "masked_17_18mhz": 0.0002983675806895108,
+        "masked_18_19mhz": 9.295300807247891e-05,
+        "masked_19_20mhz": 8.818200579447818e-05,
+        "masked_20_21mhz": 0.00011895069416903946,
+        "feature_13_56mhz": 9.49428596378729e-05,
+        "feature_center_14mhz": 0.00041168599166435747,
+        "feature_15mhz": 8.375674554635038e-05,
+        "feature_16mhz": 0.12260594791862148
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 26,
+        "first_frame_index": 16819,
+        "stop_frame_index": 16826,
+        "start_saved_sample": 18822656,
+        "stop_saved_sample": 18830848,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4241321081461388,
+          "peak_saved_sample": 18823489,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09401208040179101,
+          "peak_saved_sample": 18807785,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08996372999680337,
+          "peak_saved_sample": 18840244,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.725826387826809,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1283969774863144,
+        "common_masked": 0.0067068488863617015,
+        "masked_8_9mhz": 0.0011940211918524055,
+        "masked_9_10mhz": 0.002198493255934569,
+        "masked_10_11mhz": 0.0006308181945684957,
+        "masked_11_12mhz": 0.0005634940570682741,
+        "masked_12_13mhz": 0.00042626913556899137,
+        "masked_13_14mhz": 0.0002268345548183508,
+        "masked_14_15mhz": 0.00016456613954808353,
+        "masked_15_16mhz": 0.0003555386050279255,
+        "masked_16_17mhz": 0.00047392631825893624,
+        "masked_17_18mhz": 0.00018003869896062791,
+        "masked_18_19mhz": 9.172261534362507e-05,
+        "masked_19_20mhz": 8.89063365664313e-05,
+        "masked_20_21mhz": 0.00011221978284498569,
+        "feature_13_56mhz": 9.291161109683796e-05,
+        "feature_center_14mhz": 0.00044686094980348607,
+        "feature_15mhz": 9.891000204295622e-05,
+        "feature_16mhz": 0.12105144603700939
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 27,
+        "first_frame_index": 17444,
+        "stop_frame_index": 17451,
+        "start_saved_sample": 19462656,
+        "stop_saved_sample": 19470848,
+        "support_duration_us": 512.0,
+        "stratum_index": 3,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45054075865996723,
+          "peak_saved_sample": 19463459,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09108518224495885,
+          "peak_saved_sample": 19447495,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08449049744005938,
+          "peak_saved_sample": 19479248,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.05890030121449,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12887840319686333,
+        "common_masked": 0.007163729616402504,
+        "masked_8_9mhz": 0.001155477225621674,
+        "masked_9_10mhz": 0.0022856108201501427,
+        "masked_10_11mhz": 0.0006743575875300898,
+        "masked_11_12mhz": 0.0005740598458401999,
+        "masked_12_13mhz": 0.00044622973643260866,
+        "masked_13_14mhz": 0.00022220311729557245,
+        "masked_14_15mhz": 0.00014826697186522827,
+        "masked_15_16mhz": 0.00030157483393295794,
+        "masked_16_17mhz": 0.0005121262550772718,
+        "masked_17_18mhz": 0.0005261425925432953,
+        "masked_18_19mhz": 0.00010589637916548345,
+        "masked_19_20mhz": 9.755668046764959e-05,
+        "masked_20_21mhz": 0.00011422757048032992,
+        "feature_13_56mhz": 9.446334631426575e-05,
+        "feature_center_14mhz": 0.0004275497519714235,
+        "feature_15mhz": 7.468868379673422e-05,
+        "feature_16mhz": 0.12111797179837848
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 28,
+        "first_frame_index": 18070,
+        "stop_frame_index": 18077,
+        "start_saved_sample": 20103680,
+        "stop_saved_sample": 20111872,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47806382309886253,
+          "peak_saved_sample": 20104196,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10322003249319353,
+          "peak_saved_sample": 20091262,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11266879541118963,
+          "peak_saved_sample": 20120498,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.06775714658278,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12857968704229675,
+        "common_masked": 0.006171588892185927,
+        "masked_8_9mhz": 0.0010105787684671296,
+        "masked_9_10mhz": 0.0019244015063193572,
+        "masked_10_11mhz": 0.0006203937306503102,
+        "masked_11_12mhz": 0.0005810159064803018,
+        "masked_12_13mhz": 0.00043694309521369524,
+        "masked_13_14mhz": 0.00021893225743616155,
+        "masked_14_15mhz": 0.00015714342711350615,
+        "masked_15_16mhz": 0.0002911036586738686,
+        "masked_16_17mhz": 0.00036678701652214643,
+        "masked_17_18mhz": 0.00026187577138363726,
+        "masked_18_19mhz": 8.735633946588304e-05,
+        "masked_19_20mhz": 8.919870638923052e-05,
+        "masked_20_21mhz": 0.00012585870807069928,
+        "feature_13_56mhz": 0.00010145838032238646,
+        "feature_center_14mhz": 0.0004067575423630528,
+        "feature_15mhz": 8.721990069238125e-05,
+        "feature_16mhz": 0.12181266232673302
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 29,
+        "first_frame_index": 18731,
+        "stop_frame_index": 18738,
+        "start_saved_sample": 20780544,
+        "stop_saved_sample": 20788736,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4938925213057584,
+          "peak_saved_sample": 20781359,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09436527976728326,
+          "peak_saved_sample": 20764058,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09602882048252946,
+          "peak_saved_sample": 20796870,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.064753037301,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12857773266070535,
+        "common_masked": 0.006057093731734082,
+        "masked_8_9mhz": 0.0010006911791965692,
+        "masked_9_10mhz": 0.0019142601895517034,
+        "masked_10_11mhz": 0.0006128875426286902,
+        "masked_11_12mhz": 0.0005326521765992954,
+        "masked_12_13mhz": 0.0004121606699886312,
+        "masked_13_14mhz": 0.00020080288926140183,
+        "masked_14_15mhz": 0.00015941160803377487,
+        "masked_15_16mhz": 0.00029997825236144577,
+        "masked_16_17mhz": 0.0003610052579436312,
+        "masked_17_18mhz": 0.00026878272998356087,
+        "masked_18_19mhz": 8.748484681603593e-05,
+        "masked_19_20mhz": 9.028473805598012e-05,
+        "masked_20_21mhz": 0.00011669165131336073,
+        "feature_13_56mhz": 8.118795819343721e-05,
+        "feature_center_14mhz": 0.0004409423397942429,
+        "feature_15mhz": 8.184757954953642e-05,
+        "feature_16mhz": 0.12191666105143406
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 30,
+        "first_frame_index": 19320,
+        "stop_frame_index": 19327,
+        "start_saved_sample": 21383680,
+        "stop_saved_sample": 21391872,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.49805967258318395,
+          "peak_saved_sample": 21384177,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08817683891231701,
+          "peak_saved_sample": 21369331,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09811939113778097,
+          "peak_saved_sample": 21400549,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.322081917245464,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12937659560874373,
+        "common_masked": 0.006456800753621818,
+        "masked_8_9mhz": 0.0010679720039029647,
+        "masked_9_10mhz": 0.0019996519413338484,
+        "masked_10_11mhz": 0.0006693973807755842,
+        "masked_11_12mhz": 0.0005875535814163514,
+        "masked_12_13mhz": 0.00042605658874459806,
+        "masked_13_14mhz": 0.0002348655080798774,
+        "masked_14_15mhz": 0.0001692408026923371,
+        "masked_15_16mhz": 0.0003019250477311569,
+        "masked_16_17mhz": 0.00040189799828077284,
+        "masked_17_18mhz": 0.0002888916192293507,
+        "masked_18_19mhz": 9.235045473619735e-05,
+        "masked_19_20mhz": 0.00010152126127207677,
+        "masked_20_21mhz": 0.00011547656542670129,
+        "feature_13_56mhz": 9.396651723532144e-05,
+        "feature_center_14mhz": 0.0004347817539130773,
+        "feature_15mhz": 8.227381057366574e-05,
+        "feature_16mhz": 0.12230877277339984
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 31,
+        "first_frame_index": 19944,
+        "stop_frame_index": 19952,
+        "start_saved_sample": 22022656,
+        "stop_saved_sample": 22031872,
+        "support_duration_us": 576.0,
+        "stratum_index": 4,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47240186078192364,
+          "peak_saved_sample": 22023608,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10191867698518174,
+          "peak_saved_sample": 22005681,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11043596905571004,
+          "peak_saved_sample": 22042064,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.591711867499722,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1268901111343817,
+        "common_masked": 0.005605884939483723,
+        "masked_8_9mhz": 0.0009057068312509926,
+        "masked_9_10mhz": 0.0017123694440443942,
+        "masked_10_11mhz": 0.0005838244377838493,
+        "masked_11_12mhz": 0.0005247920075826524,
+        "masked_12_13mhz": 0.00038629024211577514,
+        "masked_13_14mhz": 0.0001816171282189897,
+        "masked_14_15mhz": 0.00014697084463163675,
+        "masked_15_16mhz": 0.0002652062532449957,
+        "masked_16_17mhz": 0.0003478428956746696,
+        "masked_17_18mhz": 0.00025354698195385184,
+        "masked_18_19mhz": 8.89256637352196e-05,
+        "masked_19_20mhz": 8.74070146451464e-05,
+        "masked_20_21mhz": 0.0001213851946015495,
+        "feature_13_56mhz": 8.14563714641631e-05,
+        "feature_center_14mhz": 0.00043123358111604287,
+        "feature_15mhz": 7.326008287024577e-05,
+        "feature_16mhz": 0.12069827615944752
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 32,
+        "first_frame_index": 20570,
+        "stop_frame_index": 20577,
+        "start_saved_sample": 22663680,
+        "stop_saved_sample": 22671872,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.43966624356485046,
+          "peak_saved_sample": 22663972,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09767342209114545,
+          "peak_saved_sample": 22650728,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09667053465811647,
+          "peak_saved_sample": 22679961,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.172643595870671,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12956236394509432,
+        "common_masked": 0.006070270590460309,
+        "masked_8_9mhz": 0.0010279211080349029,
+        "masked_9_10mhz": 0.0018787932418355927,
+        "masked_10_11mhz": 0.0006331704843913311,
+        "masked_11_12mhz": 0.0005552216217084982,
+        "masked_12_13mhz": 0.00042990327213960787,
+        "masked_13_14mhz": 0.00023566488129352688,
+        "masked_14_15mhz": 0.0001607228142948664,
+        "masked_15_16mhz": 0.0002683586444965886,
+        "masked_16_17mhz": 0.0003359377361851658,
+        "masked_17_18mhz": 0.00023070668942822307,
+        "masked_18_19mhz": 9.537952918728698e-05,
+        "masked_19_20mhz": 9.735692740873555e-05,
+        "masked_20_21mhz": 0.00012113364005598394,
+        "feature_13_56mhz": 8.718119887808217e-05,
+        "feature_center_14mhz": 0.0004265771907593084,
+        "feature_15mhz": 7.777993503388814e-05,
+        "feature_16mhz": 0.12290055502996274
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 33,
+        "first_frame_index": 21194,
+        "stop_frame_index": 21201,
+        "start_saved_sample": 23302656,
+        "stop_saved_sample": 23310848,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.39414849666536417,
+          "peak_saved_sample": 23303372,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10824391503785404,
+          "peak_saved_sample": 23286108,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09600566292723865,
+          "peak_saved_sample": 23318200,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.078410907663002,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1301940040342788,
+        "common_masked": 0.007427168595864529,
+        "masked_8_9mhz": 0.0011575246680468679,
+        "masked_9_10mhz": 0.0024541302379244945,
+        "masked_10_11mhz": 0.0006899984459687052,
+        "masked_11_12mhz": 0.0005774309633672387,
+        "masked_12_13mhz": 0.0004301694764177705,
+        "masked_13_14mhz": 0.0002296688275773854,
+        "masked_14_15mhz": 0.00016502767618564886,
+        "masked_15_16mhz": 0.00032545327958114726,
+        "masked_16_17mhz": 0.0005484717916439129,
+        "masked_17_18mhz": 0.0005256483162358672,
+        "masked_18_19mhz": 0.00011103071816806295,
+        "masked_19_20mhz": 9.499261435325468e-05,
+        "masked_20_21mhz": 0.00011762158039417225,
+        "feature_13_56mhz": 8.550842249891763e-05,
+        "feature_center_14mhz": 0.000429486888643527,
+        "feature_15mhz": 8.18309537645993e-05,
+        "feature_16mhz": 0.1221700091735072
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 34,
+        "first_frame_index": 21820,
+        "stop_frame_index": 21827,
+        "start_saved_sample": 23943680,
+        "stop_saved_sample": 23951872,
+        "support_duration_us": 512.0,
+        "stratum_index": 4,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4088269920128438,
+          "peak_saved_sample": 23944119,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09864254331038616,
+          "peak_saved_sample": 23926580,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11647376901673379,
+          "peak_saved_sample": 23962211,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.747682149789021,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13013550438735003,
+        "common_masked": 0.007417919430637113,
+        "masked_8_9mhz": 0.001163715993785885,
+        "masked_9_10mhz": 0.0024984126977377397,
+        "masked_10_11mhz": 0.0006837704740719504,
+        "masked_11_12mhz": 0.0005655326859310971,
+        "masked_12_13mhz": 0.00044033532709234635,
+        "masked_13_14mhz": 0.00021783128287645802,
+        "masked_14_15mhz": 0.00015688672988605962,
+        "masked_15_16mhz": 0.00030846522959382183,
+        "masked_16_17mhz": 0.0005157589017118469,
+        "masked_17_18mhz": 0.0005624972073413652,
+        "masked_18_19mhz": 9.885126901866621e-05,
+        "masked_19_20mhz": 9.72038679791608e-05,
+        "masked_20_21mhz": 0.00010865776361071726,
+        "feature_13_56mhz": 7.945354488926568e-05,
+        "feature_center_14mhz": 0.00043538813913131567,
+        "feature_15mhz": 8.544912352886724e-05,
+        "feature_16mhz": 0.12211729414916349
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 35,
+        "first_frame_index": 22444,
+        "stop_frame_index": 22451,
+        "start_saved_sample": 24582656,
+        "stop_saved_sample": 24590848,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4523663663572609,
+          "peak_saved_sample": 24583349,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.099317247910325,
+          "peak_saved_sample": 24565767,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08921187217310424,
+          "peak_saved_sample": 24601900,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.201420890160705,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12950721340700158,
+        "common_masked": 0.006215713833788668,
+        "masked_8_9mhz": 0.0010769803266218088,
+        "masked_9_10mhz": 0.001931459666572479,
+        "masked_10_11mhz": 0.0006418687092448261,
+        "masked_11_12mhz": 0.0005522177500633761,
+        "masked_12_13mhz": 0.0004231208103240705,
+        "masked_13_14mhz": 0.00023419043881720637,
+        "masked_14_15mhz": 0.0001535025817605278,
+        "masked_15_16mhz": 0.00028738937024508257,
+        "masked_16_17mhz": 0.00036447756319440316,
+        "masked_17_18mhz": 0.00025242166823325135,
+        "masked_18_19mhz": 9.111894811392047e-05,
+        "masked_19_20mhz": 9.220909646834142e-05,
+        "masked_20_21mhz": 0.00011475690412937431,
+        "feature_13_56mhz": 8.130863882080215e-05,
+        "feature_center_14mhz": 0.0004161766495357247,
+        "feature_15mhz": 8.374855327199529e-05,
+        "feature_16mhz": 0.12271026573158439
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 36,
+        "first_frame_index": 23069,
+        "stop_frame_index": 23076,
+        "start_saved_sample": 25222656,
+        "stop_saved_sample": 25230848,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.39866471281766813,
+          "peak_saved_sample": 25223540,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09765656484457454,
+          "peak_saved_sample": 25209979,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11310859075995608,
+          "peak_saved_sample": 25237083,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.519184020692263,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1285849307002065,
+        "common_masked": 0.006200537077902938,
+        "masked_8_9mhz": 0.0010397985068949728,
+        "masked_9_10mhz": 0.0018603628403789066,
+        "masked_10_11mhz": 0.0006225913837591246,
+        "masked_11_12mhz": 0.0005794006982210029,
+        "masked_12_13mhz": 0.0004298724258874759,
+        "masked_13_14mhz": 0.00021913918338981544,
+        "masked_14_15mhz": 0.00015743174327502828,
+        "masked_15_16mhz": 0.0003014343376112344,
+        "masked_16_17mhz": 0.0003952298618804497,
+        "masked_17_18mhz": 0.0002850187060002515,
+        "masked_18_19mhz": 0.0001011347308112669,
+        "masked_19_20mhz": 9.611868670059834e-05,
+        "masked_20_21mhz": 0.00011300397309281119,
+        "feature_13_56mhz": 8.106396301507313e-05,
+        "feature_center_14mhz": 0.00042675602222684155,
+        "feature_15mhz": 8.37905545479229e-05,
+        "feature_16mhz": 0.1217927830825137
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 37,
+        "first_frame_index": 23694,
+        "stop_frame_index": 23701,
+        "start_saved_sample": 25862656,
+        "stop_saved_sample": 25870848,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.47141125264647704,
+          "peak_saved_sample": 25863317,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09653421476264856,
+          "peak_saved_sample": 25845964,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.0995435598133377,
+          "peak_saved_sample": 25879657,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.029871591275036,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12892734022753208,
+        "common_masked": 0.006276917051655312,
+        "masked_8_9mhz": 0.001014503380948574,
+        "masked_9_10mhz": 0.0020136340302051707,
+        "masked_10_11mhz": 0.0006077746923907201,
+        "masked_11_12mhz": 0.0005732547767050711,
+        "masked_12_13mhz": 0.00040696518786206707,
+        "masked_13_14mhz": 0.000212121879610795,
+        "masked_14_15mhz": 0.0001541907353674158,
+        "masked_15_16mhz": 0.0002935930273305906,
+        "masked_16_17mhz": 0.000406509062087999,
+        "masked_17_18mhz": 0.00029253312426420465,
+        "masked_18_19mhz": 9.212534473930724e-05,
+        "masked_19_20mhz": 9.02541749488641e-05,
+        "masked_20_21mhz": 0.00011945763519453296,
+        "feature_13_56mhz": 8.556977091443128e-05,
+        "feature_center_14mhz": 0.00043833076938847834,
+        "feature_15mhz": 8.14607373752535e-05,
+        "feature_16mhz": 0.1220450618981986
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 38,
+        "first_frame_index": 24320,
+        "stop_frame_index": 24327,
+        "start_saved_sample": 26503680,
+        "stop_saved_sample": 26511872,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42767197532348605,
+          "peak_saved_sample": 26503791,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09598218509712375,
+          "peak_saved_sample": 26489940,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09788031332953255,
+          "peak_saved_sample": 26521824,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.506518792677733,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12896106448665842,
+        "common_masked": 0.0061205276959172125,
+        "masked_8_9mhz": 0.0010124043904800389,
+        "masked_9_10mhz": 0.0019100353339857891,
+        "masked_10_11mhz": 0.0006158357654132486,
+        "masked_11_12mhz": 0.0005582802182300601,
+        "masked_12_13mhz": 0.00042193440773942697,
+        "masked_13_14mhz": 0.00021642926948170464,
+        "masked_14_15mhz": 0.00014198621689194273,
+        "masked_15_16mhz": 0.0002890384098683261,
+        "masked_16_17mhz": 0.00038049054765887754,
+        "masked_17_18mhz": 0.0002800754706758459,
+        "masked_18_19mhz": 9.152451954986067e-05,
+        "masked_19_20mhz": 9.11754750336717e-05,
+        "masked_20_21mhz": 0.00011131767090842081,
+        "feature_13_56mhz": 9.02777292831608e-05,
+        "feature_center_14mhz": 0.00043606045624398123,
+        "feature_15mhz": 8.038330212792801e-05,
+        "feature_16mhz": 0.12223381530308615
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 39,
+        "first_frame_index": 24945,
+        "stop_frame_index": 24952,
+        "start_saved_sample": 27143680,
+        "stop_saved_sample": 27151872,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.39803828175576084,
+          "peak_saved_sample": 27144047,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09367851492364956,
+          "peak_saved_sample": 27131396,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08691553932781419,
+          "peak_saved_sample": 27157835,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.595672469222986,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12929916750397003,
+        "common_masked": 0.00690467946961978,
+        "masked_8_9mhz": 0.0012476370332582013,
+        "masked_9_10mhz": 0.00229811858725813,
+        "masked_10_11mhz": 0.0006367763181239957,
+        "masked_11_12mhz": 0.0005647035342099124,
+        "masked_12_13mhz": 0.0004463745499641183,
+        "masked_13_14mhz": 0.00021269942203281563,
+        "masked_14_15mhz": 0.00017560343826219848,
+        "masked_15_16mhz": 0.0003516830879583954,
+        "masked_16_17mhz": 0.0004691321578468989,
+        "masked_17_18mhz": 0.00020623020954074864,
+        "masked_18_19mhz": 8.767392478433735e-05,
+        "masked_19_20mhz": 9.830844428941542e-05,
+        "masked_20_21mhz": 0.00010973876209061103,
+        "feature_13_56mhz": 9.070400896946195e-05,
+        "feature_center_14mhz": 0.00043120303613131155,
+        "feature_15mhz": 9.60220797267402e-05,
+        "feature_16mhz": 0.12177655890952274
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 40,
+        "first_frame_index": 25569,
+        "stop_frame_index": 25576,
+        "start_saved_sample": 27782656,
+        "stop_saved_sample": 27790848,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.43684044207240635,
+          "peak_saved_sample": 27783283,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09237712103246326,
+          "peak_saved_sample": 27769898,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09631457414192504,
+          "peak_saved_sample": 27801375,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.841360078675292,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12888586393866314,
+        "common_masked": 0.007459531134273084,
+        "masked_8_9mhz": 0.0011789189910135485,
+        "masked_9_10mhz": 0.0024239299754868168,
+        "masked_10_11mhz": 0.0007327547825362943,
+        "masked_11_12mhz": 0.0005975692669086724,
+        "masked_12_13mhz": 0.0004441515007336247,
+        "masked_13_14mhz": 0.0002260310843799683,
+        "masked_14_15mhz": 0.0001681225878790953,
+        "masked_15_16mhz": 0.00031813531864022655,
+        "masked_16_17mhz": 0.0005147187538262994,
+        "masked_17_18mhz": 0.0005441745481304,
+        "masked_18_19mhz": 0.00010110296334403017,
+        "masked_19_20mhz": 9.383251500648842e-05,
+        "masked_20_21mhz": 0.0001160888463876196,
+        "feature_13_56mhz": 9.360205896207217e-05,
+        "feature_center_14mhz": 0.0004438189947125722,
+        "feature_15mhz": 9.017180328100632e-05,
+        "feature_16mhz": 0.1207987399474344
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 41,
+        "first_frame_index": 26194,
+        "stop_frame_index": 26201,
+        "start_saved_sample": 28422656,
+        "stop_saved_sample": 28430848,
+        "support_duration_us": 512.0,
+        "stratum_index": 5,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4586872427203939,
+          "peak_saved_sample": 28423286,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09693380757444447,
+          "peak_saved_sample": 28408126,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10571682467863763,
+          "peak_saved_sample": 28438632,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.010932391045548,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12827469878658923,
+        "common_masked": 0.006278158974235822,
+        "masked_8_9mhz": 0.0010685440389941521,
+        "masked_9_10mhz": 0.001941872332154125,
+        "masked_10_11mhz": 0.0006531135154815474,
+        "masked_11_12mhz": 0.0005509255861524406,
+        "masked_12_13mhz": 0.0004267687233833144,
+        "masked_13_14mhz": 0.00022680266500959263,
+        "masked_14_15mhz": 0.00016127089092217843,
+        "masked_15_16mhz": 0.00029070613785755735,
+        "masked_16_17mhz": 0.0003922622972676786,
+        "masked_17_18mhz": 0.000265222598929743,
+        "masked_18_19mhz": 8.557544188296049e-05,
+        "masked_19_20mhz": 9.704562658633028e-05,
+        "masked_20_21mhz": 0.00011804911961420145,
+        "feature_13_56mhz": 8.594834008338951e-05,
+        "feature_center_14mhz": 0.0004186853989493333,
+        "feature_15mhz": 8.643099417765507e-05,
+        "feature_16mhz": 0.12140547507914302
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 42,
+        "first_frame_index": 26819,
+        "stop_frame_index": 26827,
+        "start_saved_sample": 29062656,
+        "stop_saved_sample": 29071872,
+        "support_duration_us": 576.0,
+        "stratum_index": 6,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4762746728231174,
+          "peak_saved_sample": 29063825,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.13873614808312487,
+          "peak_saved_sample": 29048341,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08937994793164837,
+          "peak_saved_sample": 29077644,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.46053274775035,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1276966771050193,
+        "common_masked": 0.005536621594149955,
+        "masked_8_9mhz": 0.0009113346293006969,
+        "masked_9_10mhz": 0.0016959568454658143,
+        "masked_10_11mhz": 0.0005737156949755736,
+        "masked_11_12mhz": 0.0005001571832057689,
+        "masked_12_13mhz": 0.00036448903570998224,
+        "masked_13_14mhz": 0.0002138444403465956,
+        "masked_14_15mhz": 0.00014621742353029073,
+        "masked_15_16mhz": 0.00026315274194113413,
+        "masked_16_17mhz": 0.00032244155216663297,
+        "masked_17_18mhz": 0.00024503175257125184,
+        "masked_18_19mhz": 9.45338309154345e-05,
+        "masked_19_20mhz": 9.116619413412189e-05,
+        "masked_20_21mhz": 0.0001145802698866566,
+        "feature_13_56mhz": 7.901475783448676e-05,
+        "feature_center_14mhz": 0.0004367656962749642,
+        "feature_15mhz": 6.92319375824385e-05,
+        "feature_16mhz": 0.12157504311917747
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 43,
+        "first_frame_index": 27444,
+        "stop_frame_index": 27451,
+        "start_saved_sample": 29702656,
+        "stop_saved_sample": 29710848,
+        "support_duration_us": 512.0,
+        "stratum_index": 6,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45665034698331075,
+          "peak_saved_sample": 29703234,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09401699481523412,
+          "peak_saved_sample": 29686094,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10201804735879766,
+          "peak_saved_sample": 29718524,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.243646844559011,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1293213817494934,
+        "common_masked": 0.006453193409087632,
+        "masked_8_9mhz": 0.0010878359999049862,
+        "masked_9_10mhz": 0.0020503990477770584,
+        "masked_10_11mhz": 0.0006408178537774938,
+        "masked_11_12mhz": 0.0005581913313129117,
+        "masked_12_13mhz": 0.0004308728287524141,
+        "masked_13_14mhz": 0.0002241938319951799,
+        "masked_14_15mhz": 0.00016050991734083242,
+        "masked_15_16mhz": 0.00030582559093594375,
+        "masked_16_17mhz": 0.00039898664717843486,
+        "masked_17_18mhz": 0.00029766198629835116,
+        "masked_18_19mhz": 9.56270479920177e-05,
+        "masked_19_20mhz": 8.650791918645905e-05,
+        "masked_20_21mhz": 0.00011576340663554931,
+        "feature_13_56mhz": 8.146152184772544e-05,
+        "feature_center_14mhz": 0.00043161387715555475,
+        "feature_15mhz": 8.549110758576062e-05,
+        "feature_16mhz": 0.12226962183381666
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 44,
+        "first_frame_index": 28069,
+        "stop_frame_index": 28076,
+        "start_saved_sample": 30342656,
+        "stop_saved_sample": 30350848,
+        "support_duration_us": 512.0,
+        "stratum_index": 6,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.48202114856493905,
+          "peak_saved_sample": 30343406,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09497390983177137,
+          "peak_saved_sample": 30330590,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11604489755691165,
+          "peak_saved_sample": 30361370,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.215793035956702,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12797156533210316,
+        "common_masked": 0.006219750344614079,
+        "masked_8_9mhz": 0.0010336211474661814,
+        "masked_9_10mhz": 0.0018674851766311937,
+        "masked_10_11mhz": 0.0006423034533240922,
+        "masked_11_12mhz": 0.0005568306136645686,
+        "masked_12_13mhz": 0.0004296287491847126,
+        "masked_13_14mhz": 0.00022366499494696395,
+        "masked_14_15mhz": 0.0001584274329643572,
+        "masked_15_16mhz": 0.0003071653228509277,
+        "masked_16_17mhz": 0.00042407384298597087,
+        "masked_17_18mhz": 0.00027074178181759673,
+        "masked_18_19mhz": 9.724582948649403e-05,
+        "masked_19_20mhz": 9.629026292182364e-05,
+        "masked_20_21mhz": 0.0001122717363691974,
+        "feature_13_56mhz": 8.269862694247202e-05,
+        "feature_center_14mhz": 0.0004296254155125318,
+        "feature_15mhz": 8.60994796102299e-05,
+        "feature_16mhz": 0.12115339146542388
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 45,
+        "first_frame_index": 28694,
+        "stop_frame_index": 28702,
+        "start_saved_sample": 30982656,
+        "stop_saved_sample": 30991872,
+        "support_duration_us": 576.0,
+        "stratum_index": 6,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4637600072597605,
+          "peak_saved_sample": 30983789,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10158420663905392,
+          "peak_saved_sample": 30965698,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09285444392731829,
+          "peak_saved_sample": 31000355,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.365029265757112,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1280687709791865,
+        "common_masked": 0.005421019199926111,
+        "masked_8_9mhz": 0.0009147646841912892,
+        "masked_9_10mhz": 0.0016124628324880373,
+        "masked_10_11mhz": 0.0005720306078939417,
+        "masked_11_12mhz": 0.0005077338009772401,
+        "masked_12_13mhz": 0.0003838638538206005,
+        "masked_13_14mhz": 0.00020564984953317256,
+        "masked_14_15mhz": 0.0001439929435491477,
+        "masked_15_16mhz": 0.000261121575067613,
+        "masked_16_17mhz": 0.0003055362763707598,
+        "masked_17_18mhz": 0.00022186284115612945,
+        "masked_18_19mhz": 9.477106655224636e-05,
+        "masked_19_20mhz": 8.435608418354683e-05,
+        "masked_20_21mhz": 0.00011287278414238721,
+        "feature_13_56mhz": 7.665836742544244e-05,
+        "feature_center_14mhz": 0.00042304530693608266,
+        "feature_15mhz": 7.0558874338764e-05,
+        "feature_16mhz": 0.12207748923056008
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 46,
+        "first_frame_index": 29319,
+        "stop_frame_index": 29326,
+        "start_saved_sample": 31622656,
+        "stop_saved_sample": 31630848,
+        "support_duration_us": 512.0,
+        "stratum_index": 6,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.48253030292734234,
+          "peak_saved_sample": 31623407,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.12048046414561395,
+          "peak_saved_sample": 31607437,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10117725292398458,
+          "peak_saved_sample": 31637491,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.0564936990769,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.13029486295333442,
+        "common_masked": 0.007285021881363431,
+        "masked_8_9mhz": 0.0011681730872471238,
+        "masked_9_10mhz": 0.0023574194133430806,
+        "masked_10_11mhz": 0.0006872786815726197,
+        "masked_11_12mhz": 0.0005782432426884443,
+        "masked_12_13mhz": 0.00041185696004009717,
+        "masked_13_14mhz": 0.00024170259706587227,
+        "masked_14_15mhz": 0.00015202057551879332,
+        "masked_15_16mhz": 0.0003235816869000052,
+        "masked_16_17mhz": 0.0005383128182964625,
+        "masked_17_18mhz": 0.0005152085641405832,
+        "masked_18_19mhz": 0.0001128522820892206,
+        "masked_19_20mhz": 8.414288416355932e-05,
+        "masked_20_21mhz": 0.00011422908829756886,
+        "feature_13_56mhz": 9.16892364489507e-05,
+        "feature_center_14mhz": 0.00044146306434220427,
+        "feature_15mhz": 8.337429772884869e-05,
+        "feature_16mhz": 0.12239331447345096
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 47,
+        "first_frame_index": 29956,
+        "stop_frame_index": 29964,
+        "start_saved_sample": 32274944,
+        "stop_saved_sample": 32284160,
+        "support_duration_us": 576.0,
+        "stratum_index": 6,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.3994267696775236,
+          "peak_saved_sample": 32275915,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10462764851551411,
+          "peak_saved_sample": 32261885,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10252483843274725,
+          "peak_saved_sample": 32294508,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.151577128764389,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12911127949956425,
+        "common_masked": 0.006432041058802149,
+        "masked_8_9mhz": 0.0010026763930582117,
+        "masked_9_10mhz": 0.002011927519639249,
+        "masked_10_11mhz": 0.0006100789085523293,
+        "masked_11_12mhz": 0.0005070003554517179,
+        "masked_12_13mhz": 0.0003913129738712003,
+        "masked_13_14mhz": 0.00019190317797799323,
+        "masked_14_15mhz": 0.00014094267668938356,
+        "masked_15_16mhz": 0.0002839154715671625,
+        "masked_16_17mhz": 0.0005254856265302615,
+        "masked_17_18mhz": 0.00045315289332880184,
+        "masked_18_19mhz": 0.0001045858968447115,
+        "masked_19_20mhz": 9.320361897182269e-05,
+        "masked_20_21mhz": 0.00011585554631930352,
+        "feature_13_56mhz": 7.58273243152172e-05,
+        "feature_center_14mhz": 0.0004140495786851135,
+        "feature_15mhz": 7.689623380781767e-05,
+        "feature_16mhz": 0.122112465303954
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 48,
+        "first_frame_index": 30569,
+        "stop_frame_index": 30576,
+        "start_saved_sample": 32902656,
+        "stop_saved_sample": 32910848,
+        "support_duration_us": 512.0,
+        "stratum_index": 6,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42361666065980624,
+          "peak_saved_sample": 32903168,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09887621707800036,
+          "peak_saved_sample": 32886096,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09968214689035114,
+          "peak_saved_sample": 32920236,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.19712450726985,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12763421943973527,
+        "common_masked": 0.006431567172574834,
+        "masked_8_9mhz": 0.0010715715202955854,
+        "masked_9_10mhz": 0.0019579819457148204,
+        "masked_10_11mhz": 0.0006850958266178918,
+        "masked_11_12mhz": 0.0005919493108081027,
+        "masked_12_13mhz": 0.0004364481225306637,
+        "masked_13_14mhz": 0.00021879585234294956,
+        "masked_14_15mhz": 0.0001584334162223854,
+        "masked_15_16mhz": 0.0003210852589166217,
+        "masked_16_17mhz": 0.0004019586183863771,
+        "masked_17_18mhz": 0.00028021898683070433,
+        "masked_18_19mhz": 9.429107095176906e-05,
+        "masked_19_20mhz": 9.779191478825197e-05,
+        "masked_20_21mhz": 0.00011594532816871161,
+        "feature_13_56mhz": 8.637266602211741e-05,
+        "feature_center_14mhz": 0.00042303178262151326,
+        "feature_15mhz": 8.357344523450518e-05,
+        "feature_16mhz": 0.12060967437328234
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 49,
+        "first_frame_index": 31224,
+        "stop_frame_index": 31231,
+        "start_saved_sample": 33573376,
+        "stop_saved_sample": 33581568,
+        "support_duration_us": 512.0,
+        "stratum_index": 7,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4780700737408149,
+          "peak_saved_sample": 33573734,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08874400721987333,
+          "peak_saved_sample": 33561450,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09021613757038732,
+          "peak_saved_sample": 33591760,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.17681029987435,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1283174789319255,
+        "common_masked": 0.006418890712471656,
+        "masked_8_9mhz": 0.001106876933821569,
+        "masked_9_10mhz": 0.0019765657293980094,
+        "masked_10_11mhz": 0.0006555984673373699,
+        "masked_11_12mhz": 0.0005607897233961761,
+        "masked_12_13mhz": 0.000435779800731131,
+        "masked_13_14mhz": 0.0002155537984372604,
+        "masked_14_15mhz": 0.0001665291826541408,
+        "masked_15_16mhz": 0.0002984345104236561,
+        "masked_16_17mhz": 0.00039181713293344564,
+        "masked_17_18mhz": 0.0003068089032497347,
+        "masked_18_19mhz": 9.675229521215837e-05,
+        "masked_19_20mhz": 9.688734108294173e-05,
+        "masked_20_21mhz": 0.00011049689379406313,
+        "feature_13_56mhz": 8.856361953759404e-05,
+        "feature_center_14mhz": 0.00042178142300576717,
+        "feature_15mhz": 8.779359382280213e-05,
+        "feature_16mhz": 0.12130044958308765
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 50,
+        "first_frame_index": 31820,
+        "stop_frame_index": 31827,
+        "start_saved_sample": 34183680,
+        "stop_saved_sample": 34191872,
+        "support_duration_us": 512.0,
+        "stratum_index": 7,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42365684712971047,
+          "peak_saved_sample": 34183908,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09195168539701833,
+          "peak_saved_sample": 34171503,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09530255873568876,
+          "peak_saved_sample": 34200622,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.522709551141828,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12849245223864553,
+        "common_masked": 0.006261182776148136,
+        "masked_8_9mhz": 0.0010379644462240618,
+        "masked_9_10mhz": 0.0019073801483046513,
+        "masked_10_11mhz": 0.0006397216678453011,
+        "masked_11_12mhz": 0.0005802393321394295,
+        "masked_12_13mhz": 0.000439692996355827,
+        "masked_13_14mhz": 0.00021918691613243734,
+        "masked_14_15mhz": 0.00015267232943167968,
+        "masked_15_16mhz": 0.0002828816573073402,
+        "masked_16_17mhz": 0.0004156854309312266,
+        "masked_17_18mhz": 0.00029060948902718896,
+        "masked_18_19mhz": 8.885502385696999e-05,
+        "masked_19_20mhz": 8.965996858659288e-05,
+        "masked_20_21mhz": 0.00011663337000543004,
+        "feature_13_56mhz": 9.512876735140693e-05,
+        "feature_center_14mhz": 0.00041994750323732946,
+        "feature_15mhz": 8.839144885221963e-05,
+        "feature_16mhz": 0.12162780174305642
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 51,
+        "first_frame_index": 32445,
+        "stop_frame_index": 32452,
+        "start_saved_sample": 34823680,
+        "stop_saved_sample": 34831872,
+        "support_duration_us": 512.0,
+        "stratum_index": 7,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4552174127886489,
+          "peak_saved_sample": 34823914,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10654580890164177,
+          "peak_saved_sample": 34810406,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.1026677540819156,
+          "peak_saved_sample": 34841590,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.557614314618109,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12846684686603613,
+        "common_masked": 0.006264325508867776,
+        "masked_8_9mhz": 0.0010128450672000292,
+        "masked_9_10mhz": 0.0019131964582783743,
+        "masked_10_11mhz": 0.0006559493755022149,
+        "masked_11_12mhz": 0.0005848872321629728,
+        "masked_12_13mhz": 0.0004307781326479556,
+        "masked_13_14mhz": 0.00020893808537254395,
+        "masked_14_15mhz": 0.000161029632055807,
+        "masked_15_16mhz": 0.00028334319976688427,
+        "masked_16_17mhz": 0.00039779717791148245,
+        "masked_17_18mhz": 0.00030944923580489834,
+        "masked_18_19mhz": 0.00010079975062020519,
+        "masked_19_20mhz": 9.421791097530762e-05,
+        "masked_20_21mhz": 0.00011109425056910129,
+        "feature_13_56mhz": 9.079935180576794e-05,
+        "feature_center_14mhz": 0.0004209624840802307,
+        "feature_15mhz": 8.923466517280156e-05,
+        "feature_16mhz": 0.12160152485610956
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 52,
+        "first_frame_index": 33069,
+        "stop_frame_index": 33077,
+        "start_saved_sample": 35462656,
+        "stop_saved_sample": 35471872,
+        "support_duration_us": 576.0,
+        "stratum_index": 7,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4411347121748692,
+          "peak_saved_sample": 35463696,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.11269228780644483,
+          "peak_saved_sample": 35448674,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09473090278570861,
+          "peak_saved_sample": 35481714,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.744662254712456,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12799446632242334,
+        "common_masked": 0.006032938973124535,
+        "masked_8_9mhz": 0.0010862169376858008,
+        "masked_9_10mhz": 0.0019497439478584472,
+        "masked_10_11mhz": 0.0005531128658917159,
+        "masked_11_12mhz": 0.0004898266910775724,
+        "masked_12_13mhz": 0.00038522356663846306,
+        "masked_13_14mhz": 0.00018940896038603807,
+        "masked_14_15mhz": 0.0001531138273426611,
+        "masked_15_16mhz": 0.000291818279154284,
+        "masked_16_17mhz": 0.00042505967260761553,
+        "masked_17_18mhz": 0.00019847065781619004,
+        "masked_18_19mhz": 9.842177708868328e-05,
+        "masked_19_20mhz": 9.848302819126624e-05,
+        "masked_20_21mhz": 0.00011403876138579674,
+        "feature_13_56mhz": 8.694743950954208e-05,
+        "feature_center_14mhz": 0.0004441738463158315,
+        "feature_15mhz": 8.428053488463394e-05,
+        "feature_16mhz": 0.1213461255285888
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 53,
+        "first_frame_index": 33694,
+        "stop_frame_index": 33702,
+        "start_saved_sample": 36102656,
+        "stop_saved_sample": 36111872,
+        "support_duration_us": 576.0,
+        "stratum_index": 7,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.45087719477860294,
+          "peak_saved_sample": 36103861,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.11106412952685132,
+          "peak_saved_sample": 36090257,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08688267449424501,
+          "peak_saved_sample": 36120079,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.112447817883751,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12983784028691117,
+        "common_masked": 0.00658769679711004,
+        "masked_8_9mhz": 0.001046495624826812,
+        "masked_9_10mhz": 0.002091047508510577,
+        "masked_10_11mhz": 0.0006476384161381751,
+        "masked_11_12mhz": 0.0005335676773635362,
+        "masked_12_13mhz": 0.00041605912591777456,
+        "masked_13_14mhz": 0.00019742259674034366,
+        "masked_14_15mhz": 0.0001399582846118063,
+        "masked_15_16mhz": 0.0003012954081978694,
+        "masked_16_17mhz": 0.0004509761056079019,
+        "masked_17_18mhz": 0.00046299023490692175,
+        "masked_18_19mhz": 9.598654463155559e-05,
+        "masked_19_20mhz": 9.183003631599854e-05,
+        "masked_20_21mhz": 0.00011242923334076829,
+        "feature_13_56mhz": 7.603660870968128e-05,
+        "feature_center_14mhz": 0.0004058105340462574,
+        "feature_15mhz": 7.36193915675654e-05,
+        "feature_16mhz": 0.12269467695547763
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 54,
+        "first_frame_index": 34319,
+        "stop_frame_index": 34326,
+        "start_saved_sample": 36742656,
+        "stop_saved_sample": 36750848,
+        "support_duration_us": 512.0,
+        "stratum_index": 7,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.459530280729747,
+          "peak_saved_sample": 36743278,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08928688683063193,
+          "peak_saved_sample": 36725248,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09946668713157981,
+          "peak_saved_sample": 36761466,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 7.913181274705405,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12894077410742422,
+        "common_masked": 0.006099071087532534,
+        "masked_8_9mhz": 0.0010216080402981693,
+        "masked_9_10mhz": 0.001839903836509123,
+        "masked_10_11mhz": 0.000651203054725289,
+        "masked_11_12mhz": 0.0005807543194739429,
+        "masked_12_13mhz": 0.00041682320389414465,
+        "masked_13_14mhz": 0.00022050947848750718,
+        "masked_14_15mhz": 0.00015149020921526073,
+        "masked_15_16mhz": 0.00029509502518926457,
+        "masked_16_17mhz": 0.00036961823572346147,
+        "masked_17_18mhz": 0.0002567905666449857,
+        "masked_18_19mhz": 9.486267262106528e-05,
+        "masked_19_20mhz": 8.661753638222415e-05,
+        "masked_20_21mhz": 0.00011379490836809488,
+        "feature_13_56mhz": 9.15572133244465e-05,
+        "feature_center_14mhz": 0.00044154938289456285,
+        "feature_15mhz": 8.027800739853065e-05,
+        "feature_16mhz": 0.12222831841627413
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 55,
+        "first_frame_index": 34969,
+        "stop_frame_index": 34977,
+        "start_saved_sample": 37408256,
+        "stop_saved_sample": 37417472,
+        "support_duration_us": 576.0,
+        "stratum_index": 7,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44005740292103773,
+          "peak_saved_sample": 37409247,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09064334407152602,
+          "peak_saved_sample": 37395208,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.11131777368191996,
+          "peak_saved_sample": 37426717,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.40725325869798,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12660382695622102,
+        "common_masked": 0.005501572284737856,
+        "masked_8_9mhz": 0.0008812667547960439,
+        "masked_9_10mhz": 0.001662967742362207,
+        "masked_10_11mhz": 0.000577422348823034,
+        "masked_11_12mhz": 0.0004926932244486944,
+        "masked_12_13mhz": 0.0003633766983777121,
+        "masked_13_14mhz": 0.00020327538865732713,
+        "masked_14_15mhz": 0.00013618023638207064,
+        "masked_15_16mhz": 0.00026133110175080506,
+        "masked_16_17mhz": 0.0003655743972272846,
+        "masked_17_18mhz": 0.0002522216121239568,
+        "masked_18_19mhz": 9.815551170386347e-05,
+        "masked_19_20mhz": 8.953744304521386e-05,
+        "masked_20_21mhz": 0.0001175698250396435,
+        "feature_13_56mhz": 7.622582632115202e-05,
+        "feature_center_14mhz": 0.0004211047938038029,
+        "feature_15mhz": 7.001496592360626e-05,
+        "feature_16mhz": 0.1205349090854346
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 56,
+        "first_frame_index": 35569,
+        "stop_frame_index": 35577,
+        "start_saved_sample": 38022656,
+        "stop_saved_sample": 38031872,
+        "support_duration_us": 576.0,
+        "stratum_index": 7,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42258892365599254,
+          "peak_saved_sample": 38023661,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10038948056561596,
+          "peak_saved_sample": 38008175,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10501558677174835,
+          "peak_saved_sample": 38042444,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.584552984595083,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1277695204414786,
+        "common_masked": 0.005622899486322806,
+        "masked_8_9mhz": 0.0009575346353050869,
+        "masked_9_10mhz": 0.0017299076518805568,
+        "masked_10_11mhz": 0.0005467360535968551,
+        "masked_11_12mhz": 0.0004971370994338415,
+        "masked_12_13mhz": 0.00036888956854904824,
+        "masked_13_14mhz": 0.00018923951470416073,
+        "masked_14_15mhz": 0.00014581332262612968,
+        "masked_15_16mhz": 0.0002586560376352646,
+        "masked_16_17mhz": 0.0003500456881831095,
+        "masked_17_18mhz": 0.00027532850142209864,
+        "masked_18_19mhz": 9.774588759300389e-05,
+        "masked_19_20mhz": 9.402270882201104e-05,
+        "masked_20_21mhz": 0.00011184281657163876,
+        "feature_13_56mhz": 7.622990754596147e-05,
+        "feature_center_14mhz": 0.000422090852418668,
+        "feature_15mhz": 7.49918730305594e-05,
+        "feature_16mhz": 0.12157330832216064
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 57,
+        "first_frame_index": 36194,
+        "stop_frame_index": 36201,
+        "start_saved_sample": 38662656,
+        "stop_saved_sample": 38670848,
+        "support_duration_us": 512.0,
+        "stratum_index": 8,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4603990898637,
+          "peak_saved_sample": 38663053,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09501978680319186,
+          "peak_saved_sample": 38649565,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10165424771260577,
+          "peak_saved_sample": 38681380,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.171181697068713,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1289202259366565,
+        "common_masked": 0.006365872808676112,
+        "masked_8_9mhz": 0.0010664058077200977,
+        "masked_9_10mhz": 0.0020214512624336166,
+        "masked_10_11mhz": 0.0006352072193601233,
+        "masked_11_12mhz": 0.0005725348903124821,
+        "masked_12_13mhz": 0.0004608719713584068,
+        "masked_13_14mhz": 0.00021358623136649466,
+        "masked_14_15mhz": 0.00015435148761880934,
+        "masked_15_16mhz": 0.0002885362355130176,
+        "masked_16_17mhz": 0.0003658778367092946,
+        "masked_17_18mhz": 0.00028757812328306456,
+        "masked_18_19mhz": 9.95840637423145e-05,
+        "masked_19_20mhz": 9.048062991925964e-05,
+        "masked_20_21mhz": 0.00010940704933912991,
+        "feature_13_56mhz": 0.00010684759329535141,
+        "feature_center_14mhz": 0.00042669451162285474,
+        "feature_15mhz": 8.433119105123652e-05,
+        "feature_16mhz": 0.12193647983201088
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 58,
+        "first_frame_index": 36819,
+        "stop_frame_index": 36827,
+        "start_saved_sample": 39302656,
+        "stop_saved_sample": 39311872,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.48210042041343854,
+          "peak_saved_sample": 39303609,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09531538387724818,
+          "peak_saved_sample": 39290610,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09905301303369654,
+          "peak_saved_sample": 39320104,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.408741870422144,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12665103908633632,
+        "common_masked": 0.0052726888318416045,
+        "masked_8_9mhz": 0.0008673777761064877,
+        "masked_9_10mhz": 0.0015551767986212424,
+        "masked_10_11mhz": 0.0005494623203030025,
+        "masked_11_12mhz": 0.0005069684662236801,
+        "masked_12_13mhz": 0.00038066351074325026,
+        "masked_13_14mhz": 0.00019476196359037158,
+        "masked_14_15mhz": 0.00013934699307706534,
+        "masked_15_16mhz": 0.0002507166944436831,
+        "masked_16_17mhz": 0.000310078780089029,
+        "masked_17_18mhz": 0.00022624354718568017,
+        "masked_18_19mhz": 9.022869809097557e-05,
+        "masked_19_20mhz": 8.377336258573704e-05,
+        "masked_20_21mhz": 0.00011788992078140159,
+        "feature_13_56mhz": 7.922451548002675e-05,
+        "feature_center_14mhz": 0.0004209019391641589,
+        "feature_15mhz": 7.542490104481187e-05,
+        "feature_16mhz": 0.12080279889880567
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 59,
+        "first_frame_index": 37444,
+        "stop_frame_index": 37452,
+        "start_saved_sample": 39942656,
+        "stop_saved_sample": 39951872,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4638453539886653,
+          "peak_saved_sample": 39943599,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09511921652384318,
+          "peak_saved_sample": 39930693,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10749197964161454,
+          "peak_saved_sample": 39961619,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.77081300166224,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12838107874425453,
+        "common_masked": 0.00606727207317942,
+        "masked_8_9mhz": 0.0010897174298774728,
+        "masked_9_10mhz": 0.0020125169864861295,
+        "masked_10_11mhz": 0.00054737878659169,
+        "masked_11_12mhz": 0.0004884186050510251,
+        "masked_12_13mhz": 0.0003826589344765938,
+        "masked_13_14mhz": 0.00018964739001915297,
+        "masked_14_15mhz": 0.00015693402802478877,
+        "masked_15_16mhz": 0.00032894694269330465,
+        "masked_16_17mhz": 0.0003944739873604674,
+        "masked_17_18mhz": 0.00018135004814050554,
+        "masked_18_19mhz": 8.725837392967939e-05,
+        "masked_19_20mhz": 8.860103398801283e-05,
+        "masked_20_21mhz": 0.00011936952654059686,
+        "feature_13_56mhz": 7.650850494449361e-05,
+        "feature_center_14mhz": 0.0004094320860819154,
+        "feature_15mhz": 8.325283126403387e-05,
+        "feature_16mhz": 0.12174461324878467
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 60,
+        "first_frame_index": 38069,
+        "stop_frame_index": 38077,
+        "start_saved_sample": 40582656,
+        "stop_saved_sample": 40591872,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4383237221257469,
+          "peak_saved_sample": 40583776,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09336190283879198,
+          "peak_saved_sample": 40568520,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09327713468174804,
+          "peak_saved_sample": 40597688,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.178740065324881,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12892862396014215,
+        "common_masked": 0.006524601194250266,
+        "masked_8_9mhz": 0.0009904922936431713,
+        "masked_9_10mhz": 0.002111655135257766,
+        "masked_10_11mhz": 0.0006230729101346665,
+        "masked_11_12mhz": 0.0005347552439310494,
+        "masked_12_13mhz": 0.00039587605031754004,
+        "masked_13_14mhz": 0.00020487651777660113,
+        "masked_14_15mhz": 0.0001471309110952645,
+        "masked_15_16mhz": 0.0002785782958951668,
+        "masked_16_17mhz": 0.00045878082845684874,
+        "masked_17_18mhz": 0.00045217956444765353,
+        "masked_18_19mhz": 0.00010899515518153546,
+        "masked_19_20mhz": 9.487376649787924e-05,
+        "masked_20_21mhz": 0.00012333452161512307,
+        "feature_13_56mhz": 7.379888862896023e-05,
+        "feature_center_14mhz": 0.00041672907579700356,
+        "feature_15mhz": 7.751074564878052e-05,
+        "feature_16mhz": 0.12183598405581712
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 61,
+        "first_frame_index": 38694,
+        "stop_frame_index": 38702,
+        "start_saved_sample": 41222656,
+        "stop_saved_sample": 41231872,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44002135360160344,
+          "peak_saved_sample": 41223778,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09272047256404436,
+          "peak_saved_sample": 41205410,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.1131232357486143,
+          "peak_saved_sample": 41241864,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.370762483860243,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12652602373980543,
+        "common_masked": 0.005483225072572897,
+        "masked_8_9mhz": 0.0009225232036518206,
+        "masked_9_10mhz": 0.001609325020319894,
+        "masked_10_11mhz": 0.0005905904643491053,
+        "masked_11_12mhz": 0.0005014556565141399,
+        "masked_12_13mhz": 0.00038322795812877514,
+        "masked_13_14mhz": 0.00019620577603110767,
+        "masked_14_15mhz": 0.0001526541611595085,
+        "masked_15_16mhz": 0.0002663502086486194,
+        "masked_16_17mhz": 0.0003313316172539036,
+        "masked_17_18mhz": 0.00024226234017511614,
+        "masked_18_19mhz": 8.936791539824393e-05,
+        "masked_19_20mhz": 8.883860932859707e-05,
+        "masked_20_21mhz": 0.0001090921416140653,
+        "feature_13_56mhz": 8.12356524631351e-05,
+        "feature_center_14mhz": 0.0004334171315790299,
+        "feature_15mhz": 6.961636135887343e-05,
+        "feature_16mhz": 0.12045852952183149
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 62,
+        "first_frame_index": 39348,
+        "stop_frame_index": 39356,
+        "start_saved_sample": 41892352,
+        "stop_saved_sample": 41901568,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.44044691382520823,
+          "peak_saved_sample": 41893514,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09337268422652764,
+          "peak_saved_sample": 41879775,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.0992197166865989,
+          "peak_saved_sample": 41911286,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.458108483406958,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12794439245411643,
+        "common_masked": 0.005586695154261697,
+        "masked_8_9mhz": 0.0008739408146270949,
+        "masked_9_10mhz": 0.001727277591938003,
+        "masked_10_11mhz": 0.0005672134958988326,
+        "masked_11_12mhz": 0.0005238908618779635,
+        "masked_12_13mhz": 0.00039894773291352303,
+        "masked_13_14mhz": 0.00019685235905635652,
+        "masked_14_15mhz": 0.0001428503469565274,
+        "masked_15_16mhz": 0.0002465917837248816,
+        "masked_16_17mhz": 0.00034993876272092526,
+        "masked_17_18mhz": 0.000272105080675742,
+        "masked_18_19mhz": 9.211096930567927e-05,
+        "masked_19_20mhz": 8.79152706414626e-05,
+        "masked_20_21mhz": 0.00010706008392470603,
+        "feature_13_56mhz": 8.193042134133421e-05,
+        "feature_center_14mhz": 0.00042679011563373785,
+        "feature_15mhz": 7.12375246112438e-05,
+        "feature_16mhz": 0.12177773923826841
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 63,
+        "first_frame_index": 39944,
+        "stop_frame_index": 39952,
+        "start_saved_sample": 42502656,
+        "stop_saved_sample": 42511872,
+        "support_duration_us": 576.0,
+        "stratum_index": 8,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.42847888680410157,
+          "peak_saved_sample": 42503727,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08783861504319233,
+          "peak_saved_sample": 42486490,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.10049574554058964,
+          "peak_saved_sample": 42517371,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.534269651157032,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12883896711232112,
+        "common_masked": 0.0055896943156196486,
+        "masked_8_9mhz": 0.0008950976011181797,
+        "masked_9_10mhz": 0.0016659435042420206,
+        "masked_10_11mhz": 0.0005892436060559183,
+        "masked_11_12mhz": 0.0005204508812919097,
+        "masked_12_13mhz": 0.0003977625704382149,
+        "masked_13_14mhz": 0.00020022083845379674,
+        "masked_14_15mhz": 0.00014038597487552553,
+        "masked_15_16mhz": 0.0002726155454523203,
+        "masked_16_17mhz": 0.0003627676558059906,
+        "masked_17_18mhz": 0.000252336389700333,
+        "masked_18_19mhz": 9.333901065025362e-05,
+        "masked_19_20mhz": 8.6780012043938e-05,
+        "masked_20_21mhz": 0.00011275072549124759,
+        "feature_13_56mhz": 7.43372465254887e-05,
+        "feature_center_14mhz": 0.0004308941092861508,
+        "feature_15mhz": 6.776704619607952e-05,
+        "feature_16mhz": 0.12267627439469377
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 64,
+        "first_frame_index": 40569,
+        "stop_frame_index": 40577,
+        "start_saved_sample": 43142656,
+        "stop_saved_sample": 43151872,
+        "support_duration_us": 576.0,
+        "stratum_index": 9,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4262170372886409,
+          "peak_saved_sample": 43143722,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10660737504383591,
+          "peak_saved_sample": 43129918,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09589879575266312,
+          "peak_saved_sample": 43161557,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.516293319216139,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1278257928861613,
+        "common_masked": 0.005609823809599402,
+        "masked_8_9mhz": 0.0009081377163713593,
+        "masked_9_10mhz": 0.0017312485853649676,
+        "masked_10_11mhz": 0.0006017642007288996,
+        "masked_11_12mhz": 0.0005274362452686808,
+        "masked_12_13mhz": 0.0003818123027857367,
+        "masked_13_14mhz": 0.00018895566841738373,
+        "masked_14_15mhz": 0.00012987342400593057,
+        "masked_15_16mhz": 0.00027276381366589543,
+        "masked_16_17mhz": 0.0003265648507933821,
+        "masked_17_18mhz": 0.0002504347605923594,
+        "masked_18_19mhz": 8.855180047409998e-05,
+        "masked_19_20mhz": 8.965165618110546e-05,
+        "masked_20_21mhz": 0.00011262878494960253,
+        "feature_13_56mhz": 8.255003614943891e-05,
+        "feature_center_14mhz": 0.00043046813653816525,
+        "feature_15mhz": 7.270564724705534e-05,
+        "feature_16mhz": 0.12163024525662719
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 65,
+        "first_frame_index": 41194,
+        "stop_frame_index": 41201,
+        "start_saved_sample": 43782656,
+        "stop_saved_sample": 43790848,
+        "support_duration_us": 512.0,
+        "stratum_index": 9,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4592759560607611,
+          "peak_saved_sample": 43783136,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10452145325267963,
+          "peak_saved_sample": 43767440,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09477674559771132,
+          "peak_saved_sample": 43800784,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 7.992789864917529,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1280397238007487,
+        "common_masked": 0.006224256062526573,
+        "masked_8_9mhz": 0.0010335651858405673,
+        "masked_9_10mhz": 0.0019208073267905654,
+        "masked_10_11mhz": 0.0006316908082600153,
+        "masked_11_12mhz": 0.0006026230186027695,
+        "masked_12_13mhz": 0.00043886984152008375,
+        "masked_13_14mhz": 0.00023730940824293552,
+        "masked_14_15mhz": 0.00015461323322090603,
+        "masked_15_16mhz": 0.0003010461126775967,
+        "masked_16_17mhz": 0.0003465127624790133,
+        "masked_17_18mhz": 0.00026887260239964175,
+        "masked_18_19mhz": 8.871962855426335e-05,
+        "masked_19_20mhz": 8.919814472263742e-05,
+        "masked_20_21mhz": 0.00011042798921557803,
+        "feature_13_56mhz": 8.976875901023274e-05,
+        "feature_center_14mhz": 0.0004372863560731128,
+        "feature_15mhz": 7.972402719791747e-05,
+        "feature_16mhz": 0.1212086885959409
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 66,
+        "first_frame_index": 41819,
+        "stop_frame_index": 41827,
+        "start_saved_sample": 44422656,
+        "stop_saved_sample": 44431872,
+        "support_duration_us": 576.0,
+        "stratum_index": 9,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4665406229429671,
+          "peak_saved_sample": 44423714,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09180706936018669,
+          "peak_saved_sample": 44406483,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09119662855303863,
+          "peak_saved_sample": 44437788,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.103057602223114,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1274119613285278,
+        "common_masked": 0.006367060143873416,
+        "masked_8_9mhz": 0.0010835819415518624,
+        "masked_9_10mhz": 0.002002507778221143,
+        "masked_10_11mhz": 0.0005723085708848026,
+        "masked_11_12mhz": 0.0005103519031702264,
+        "masked_12_13mhz": 0.00037871914370482757,
+        "masked_13_14mhz": 0.00020603822050892025,
+        "masked_14_15mhz": 0.0001559229979696028,
+        "masked_15_16mhz": 0.00032417478944733676,
+        "masked_16_17mhz": 0.0005041809073525026,
+        "masked_17_18mhz": 0.00033179729580179137,
+        "masked_18_19mhz": 8.959277351459885e-05,
+        "masked_19_20mhz": 9.907342347925292e-05,
+        "masked_20_21mhz": 0.00010881039826654784,
+        "feature_13_56mhz": 8.727931068792606e-05,
+        "feature_center_14mhz": 0.0004254036785941579,
+        "feature_15mhz": 7.517941487793674e-05,
+        "feature_16mhz": 0.12045703878049437
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 67,
+        "first_frame_index": 42444,
+        "stop_frame_index": 42452,
+        "start_saved_sample": 45062656,
+        "stop_saved_sample": 45071872,
+        "support_duration_us": 576.0,
+        "stratum_index": 9,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.4535877590009313,
+          "peak_saved_sample": 45063684,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.08940657982682083,
+          "peak_saved_sample": 45045200,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09494793869405618,
+          "peak_saved_sample": 45077658,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 9.256561688925444,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12758983338980948,
+        "common_masked": 0.006485792492658216,
+        "masked_8_9mhz": 0.0010187894508370723,
+        "masked_9_10mhz": 0.0020701197690542344,
+        "masked_10_11mhz": 0.0006054778667456659,
+        "masked_11_12mhz": 0.0005551484838055351,
+        "masked_12_13mhz": 0.0003919341508738439,
+        "masked_13_14mhz": 0.0001942759433579853,
+        "masked_14_15mhz": 0.00013923409318230233,
+        "masked_15_16mhz": 0.0002911968920935158,
+        "masked_16_17mhz": 0.00045996842387316524,
+        "masked_17_18mhz": 0.00045072707060875706,
+        "masked_18_19mhz": 0.00010076949078741582,
+        "masked_19_20mhz": 8.827890738126339e-05,
+        "masked_20_21mhz": 0.0001198719500574596,
+        "feature_13_56mhz": 7.525275352667925e-05,
+        "feature_center_14mhz": 0.000407735141923006,
+        "feature_15mhz": 6.734711868394428e-05,
+        "feature_16mhz": 0.12055370588301764
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 68,
+        "first_frame_index": 43093,
+        "stop_frame_index": 43100,
+        "start_saved_sample": 45727232,
+        "stop_saved_sample": 45735424,
+        "support_duration_us": 512.0,
+        "stratum_index": 9,
+        "span_frame_count": 7,
+        "above_threshold_frame_count": 7,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.482673112210154,
+          "peak_saved_sample": 45727584,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.09155916215269598,
+          "peak_saved_sample": 45709244,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.08581830889274736,
+          "peak_saved_sample": 45743467,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.173353251469969,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1273952944365099,
+        "common_masked": 0.006202078695726032,
+        "masked_8_9mhz": 0.0010236096636361016,
+        "masked_9_10mhz": 0.0019651708305692714,
+        "masked_10_11mhz": 0.0006612495940069928,
+        "masked_11_12mhz": 0.000567882875845709,
+        "masked_12_13mhz": 0.0003917353302942993,
+        "masked_13_14mhz": 0.0002207829264141603,
+        "masked_14_15mhz": 0.00015260321657282832,
+        "masked_15_16mhz": 0.00030377328758121553,
+        "masked_16_17mhz": 0.00035222467955866655,
+        "masked_17_18mhz": 0.0002711023683101734,
+        "masked_18_19mhz": 8.926882325776894e-05,
+        "masked_19_20mhz": 9.159833869060411e-05,
+        "masked_20_21mhz": 0.00011107676098824115,
+        "feature_13_56mhz": 9.373456706081281e-05,
+        "feature_center_14mhz": 0.00045348191637330655,
+        "feature_15mhz": 7.818991503108501e-05,
+        "feature_16mhz": 0.1205678093423186
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 69,
+        "first_frame_index": 43694,
+        "stop_frame_index": 43702,
+        "start_saved_sample": 46342656,
+        "stop_saved_sample": 46351872,
+        "support_duration_us": 576.0,
+        "stratum_index": 9,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.46456446303367216,
+          "peak_saved_sample": 46343659,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10906071069913771,
+          "peak_saved_sample": 46326645,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09878800378337617,
+          "peak_saved_sample": 46357947,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.463520146937954,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.12680632940206168,
+        "common_masked": 0.00551530150659433,
+        "masked_8_9mhz": 0.000914419290054647,
+        "masked_9_10mhz": 0.0016704100180175477,
+        "masked_10_11mhz": 0.0005425580367288981,
+        "masked_11_12mhz": 0.0005120064977261823,
+        "masked_12_13mhz": 0.0003660273952221968,
+        "masked_13_14mhz": 0.00019287133956578137,
+        "masked_14_15mhz": 0.0001406987149267197,
+        "masked_15_16mhz": 0.0002839677382459588,
+        "masked_16_17mhz": 0.0003565667755836906,
+        "masked_17_18mhz": 0.00024120928038298293,
+        "masked_18_19mhz": 8.874002597927232e-05,
+        "masked_19_20mhz": 8.582753276580633e-05,
+        "masked_20_21mhz": 0.00011999886139464669,
+        "feature_13_56mhz": 8.553037168524689e-05,
+        "feature_center_14mhz": 0.0004239294210366011,
+        "feature_15mhz": 7.511613784495209e-05,
+        "feature_16mhz": 0.12070645196490058
+      }
+    },
+    {
+      "energy_support": {
+        "energy_group_index": 70,
+        "first_frame_index": 44319,
+        "stop_frame_index": 44327,
+        "start_saved_sample": 46982656,
+        "stop_saved_sample": 46991872,
+        "support_duration_us": 576.0,
+        "stratum_index": 9,
+        "span_frame_count": 8,
+        "above_threshold_frame_count": 8,
+        "qualifies_duration": false
+      },
+      "template": {
+        "support": {
+          "maximum_correlation": 0.5000588561749002,
+          "peak_saved_sample": 46983643,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 0,
+          "screen_pass": true
+        },
+        "before": {
+          "maximum_correlation": 0.10012660962451596,
+          "peak_saved_sample": 46968484,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": -1000,
+          "screen_pass": false
+        },
+        "after": {
+          "maximum_correlation": 0.09240935858753803,
+          "peak_saved_sample": 46998162,
+          "candidate_starts_searched": 6145,
+          "anchor_offset_us": 1000,
+          "screen_pass": false
+        }
+      },
+      "maximum_masked_lift_over_J_median_db": 8.487170089474619,
+      "mean_original_power_in_support_by_band": {
+        "common_raw": 0.1281985864176047,
+        "common_masked": 0.005581508451534381,
+        "masked_8_9mhz": 0.0009044861119358235,
+        "masked_9_10mhz": 0.0017040143952941564,
+        "masked_10_11mhz": 0.0005676657535554582,
+        "masked_11_12mhz": 0.0004854764920100872,
+        "masked_12_13mhz": 0.00038927859686797216,
+        "masked_13_14mhz": 0.0002031554925054332,
+        "masked_14_15mhz": 0.0001330628110857386,
+        "masked_15_16mhz": 0.00026183657912218054,
+        "masked_16_17mhz": 0.0003708684588384616,
+        "masked_17_18mhz": 0.0002505600561152457,
+        "masked_18_19mhz": 9.330068052342805e-05,
+        "masked_19_20mhz": 9.009105851460663e-05,
+        "masked_20_21mhz": 0.00012771196516578917,
+        "feature_13_56mhz": 8.38939794256063e-05,
+        "feature_center_14mhz": 0.00043214244595722844,
+        "feature_15mhz": 7.221224845024431e-05,
+        "feature_16mhz": 0.12202882929223725
+      }
+    }
+  ],
+  "energy_rule": {
+    "threshold_db_over_own_median": 3,
+    "median_power_unit2": 0.001045346813178275,
+    "above_threshold_frame_count": 523,
+    "unmerged_run_count": 71,
+    "merged_group_count": 71,
+    "time_strata": 10,
+    "empty_strata": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "support_and_threshold_counts_are_not_packet_counts": true
+  },
+  "selection_note": "All J supports above own masked median +3dB after the established <=256us support-gap merge. No duration or correlation selection.",
+  "template_note": "Same three notches and 6145 start positions as frozen H/J ten-window controls; flank searches shifted +/-1000us. Not full-record preamble search.",
+  "post_inspection_note": "Residual-support screening added after the main J comparison revealed short energy peaks. This is exploratory follow-up, not preregistered validation.",
+  "protocol_decoder_run": false,
+  "new_iq_bytes": 0,
+  "reported_plc_packet_snr_db": null,
+  "reported_device_frequency_offset_hz": null,
+  "limitations": [
+    "Energy support width includes STFT smearing and merged gaps; not a PHY packet duration.",
+    "Start spacing of energy supports is not a verified protocol interval or hardware timestamp.",
+    "Preamble correlation cannot identify beacons, senders, valid frames or protocol content.",
+    "No known false-alarm rate for threshold 0.2; flank windows can contain unrecognized traffic.",
+    "Stop state is user-reported; these tests do not independently verify silence or pure noise."
+  ],
+  "code_sha256": {
+    "experiments/EXP-0024-stopped-plc-background-control/inspect_residuals.py": "3b77b8c8c35a398da394ace33cade10f35d0f4fafa1a30a085c02d5074ffb59e",
+    "tools/burst_windows.py": "6fabaaf7b80d258288061a31bdfee5572717b7870679fcbfadaa653fa17100f9",
+    "tools/find_slac_candidates.py": "cae7e13e8b53b6ab960dfe4ba14fa871f15b653ea6060041bdd5a7a08b0438b6",
+    "tools/inspect_fine_time.py": "4511431cd5b918ee881fc44f7bf9330d3905e76b94de2a3f8633fa6312ee843a",
+    "tools/iq_notch.py": "d210b3f03b9c62a0a8106c1d6a8e950c58572b7a2be929ce0d265f6f899ed660"
+  }
+}
