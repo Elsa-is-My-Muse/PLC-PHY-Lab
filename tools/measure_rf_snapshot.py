@@ -197,31 +197,155 @@ def plot_report(output, report, rf, density, track, records, event_spectra):
     plt.close(fig)
 
 
+def plot_explanation(output, report, rf, density):
+    """Plain-language figures from existing metrics, without remeasuring IQ."""
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    from matplotlib import font_manager
+    import os
+
+    font_path = Path(os.environ.get('WINDIR', 'C:/Windows'))/'Fonts/msyh.ttc'
+    family = 'DejaVu Sans'
+    if font_path.exists():
+        font_manager.fontManager.addfont(str(font_path))
+        family = font_manager.FontProperties(fname=font_path).get_name()
+    ratio = report['summary']['conditional_signal_to_background_db']
+    with plt.rc_context({'font.family': family, 'axes.unicode_minus': False, 'font.size': 11}):
+        fig, axes = plt.subplots(2, 1, figsize=(11, 8), constrained_layout=True,
+                                 gridspec_kw={'height_ratios': [1.4, 1]})
+        axes[0].plot(rf/1e6, db(density), color='#2563eb', lw=.9, label='收到的信号在各频率上的强弱')
+        for number, (low, high) in enumerate(EXCLUSIONS):
+            axes[0].axvspan(low/1e6, high/1e6, color='#f59e0b', alpha=.14,
+                label='计算信号／背景比时排除的频段' if number == 0 else None)
+        selected = (rf >= 15_875_000)&(rf < 16_125_000)
+        if selected.any():
+            peak = np.flatnonzero(selected)[np.argmax(density[selected])]
+            axes[0].annotate('16 MHz 附近有突出强线\n来源尚未确认',
+                xy=(rf[peak]/1e6, float(db(density[peak]))),
+                xytext=(17.3, float(db(density[peak]))-15),
+                arrowprops={'arrowstyle': '->', 'color': '#b45309'}, color='#92400e', fontsize=10)
+        axes[0].set(xlim=(8, 21), xlabel='频率（MHz）',
+            ylabel='功率谱密度\n（dB，相对 1 单位²/Hz）',
+            title='① PSD：先看哪里有峰、哪里有起伏；纵轴尚未标定为 dBm/Hz')
+        axes[0].grid(alpha=.2)
+        axes[0].legend(loc='lower left', fontsize=9)
+        if ratio['count']:
+            value = ratio['median']
+            signal_multiple = 10**(value/10)
+            total = 1+signal_multiple
+            axes[1].barh([0, 1], [1, 1], height=.5, color='#94a3b8')
+            axes[1].barh(1, signal_multiple, left=1, height=.5, color='#38bdf8')
+            axes[1].text(.5, 0, '背景 1 份', va='center', ha='center', fontsize=10)
+            axes[1].text(.5, 1, '背景 1 份', va='center', ha='center', fontsize=10)
+            axes[1].text(1+signal_multiple/2, 1, f'估出的信号约 {signal_multiple:.1f} 份',
+                         va='center', ha='center', fontsize=10)
+            axes[1].text(total+.08, 1, f'合计约 {total:.1f} 份', va='center', fontsize=10)
+            axes[1].set(yticks=[0, 1], yticklabels=['突发前后（背景）', '突发发生时'],
+                xlim=(0, max(5, total*1.3)), ylim=(1.65, -.65),
+                xlabel='相对功率：把背景当作 1 份',
+                title=f'② {value:.2f} dB 的意思：扣除背景后，估出的信号约为背景的 {signal_multiple:.1f} 倍')
+            axes[1].grid(axis='x', alpha=.15)
+        else:
+            axes[1].text(.5, .5, '还没有通过筛查的窗口，暂不换算信号／背景比。',
+                         ha='center', va='center', transform=axes[1].transAxes)
+            axes[1].set_axis_off()
+        fig.savefig(output/'reading-guide.png', dpi=140)
+        plt.close(fig)
+
+
 def make_html(report, records):
     summary = report['summary']
     ratio = summary['conditional_signal_to_background_db']
-    ratio_text = (f"{ratio['median']:.2f} dB（范围 {ratio['min']:.2f}–{ratio['max']:.2f}；{ratio['count']} 个窗口）"
-                  if ratio['count'] else '没有通过背景与波形检查的窗口')
+    candidates = summary['screened_relative_offset_candidates_hz']
+    if ratio['count']:
+        multiple = 10**(ratio['median']/10)
+        ratio_heading = f"约 {ratio['median']:.2f} dB"
+        ratio_explanation = f'把背景看作 1 份，扣除背景后估出的信号约为 {multiple:.1f} 份。'
+        ratio_detail = f"这次检查了 {ratio['count']} 个通过筛查的窗口，结果为 {ratio['min']:.2f}–{ratio['max']:.2f} dB，中位数为 {ratio['median']:.2f} dB。"
+        activity = '这次看到了高于附近背景的突发信号。它们的来源和报文内容还没有通过解码确认。'
+    else:
+        ratio_heading = '暂时没有可用数值'
+        ratio_explanation = '还没有同时通过背景和波形筛查的窗口。'
+        ratio_detail = '当前数据不足以给出通过筛查的信号／背景比。'
+        activity = '本次还没有通过全部筛查的突发窗口，需要结合信号活动再做检查。'
+    offset_heading = '还没测准' if not candidates else '有候选，仍待确认'
+    offset_explanation = ('前导和循环前缀两种检查方法没有在不同滤波条件下稳定对上。'
+                          if not candidates else '只得到部分突发的相对频偏候选，尚未确认设备的绝对频偏。')
+    spectrum = report.get('capture', {}).get('spectrum_summary', {})
+    feature = spectrum.get('feature_windows', {}).get('rf_16mhz', {})
+    fraction = feature.get('fraction_of_full_digital_band_power')
+    strong_line = (f'16 MHz 附近这一小段占本次全数字带平均功率约 {100*fraction:.1f}%。'
+                   if fraction is not None else '图里需要留意 16 MHz 附近的强线。')
     rows = []
-    for record in records:
+    for number, record in enumerate(records, 1):
         value = record['power']['conditional_signal_to_background_db']
         ratio_cell = f'{value:.2f}' if ratio_qualified(record) else '未通过背景／波形筛查'
         offset = record['relative_offset_candidate_hz']
-        offset_cell = f'{offset:+.1f} Hz（候选）' if offset is not None else '未通过交叉检查'
-        rows.append(f"<tr><td>{record['id']}</td><td>{ratio_cell}</td><td>{offset_cell}</td></tr>")
-    return f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>PLC 射频指标</title>
-<style>body{{max-width:1100px;margin:30px auto;font:16px/1.7 system-ui;padding:0 18px;color:#203047}}img{{width:100%}}table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #ccd5df;padding:8px;text-align:left}}small{{color:#536578}}</style>
-<h1>PLC 射频指标：有限时长 IQ 测量</h1><p>{escape(report['session_name'])}</p>
-<p><b>PSD：</b>已计算双边 Welch 功率谱密度，单位为归一化样本单位²/Hz（未标定为 dBm/Hz）。
-中心 14 MHz，16 MS/s，图中重点为 8–21 MHz；不代表同时覆盖整个 2–30 MHz。</p>
-<p><b>局部信号／背景比：</b>{ratio_text}。使用 8–21 MHz 内排除四处强线后的 12 MHz，
-背景包含噪声、干扰和可能漏检的通信，按 10 log10((P突发−P背景)/P背景) 计算。这是有条件的 S/(N+I)，不是调制解调器真实 SNR。</p>
-<p><b>频偏：</b>{len(summary['screened_relative_offset_candidates_hz'])}/{len(records)} 个窗口通过两种陷波模式及前导／CP 交叉检查。
-只保留每个突发的相对频偏候选；未标定时钟、未区分发送端，不给出设备绝对频偏或 ppm。</p>
-<img src="psd-background.png" alt="原始 PSD 与局部背景"><img src="ratios-frequency.png" alt="条件功率比与频偏诊断">
-<table><tr><th>选择窗口</th><th>条件信号／背景比（dB）</th><th>相对频偏候选</th></tr>{''.join(rows)}</table>
-<p><small>本报告来自一次 3 秒快照，不是实时刷新。原始 IQ 保留在本机；完整参数及每个窗口结果见 report.json，数值见 CSV。波形相关与能量区间均不等于已解码报文。</small></p></html>'''
+        offset_cell = f'{offset:+.1f} Hz（相对候选）' if offset is not None else '暂不出具数值'
+        rows.append(f'<tr><td>窗口 {number}</td><td>{ratio_cell}</td><td>{offset_cell}</td></tr>')
+    return f'''<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLC 测量报告：先看懂三个结果</title>
+<style>
+*{{box-sizing:border-box}}body{{max-width:1100px;margin:32px auto;font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif;padding:0 20px;color:#243449;background:#f7f9fc}}
+h1{{font-size:28px;line-height:1.4;margin-bottom:8px}}h2{{font-size:21px;margin-top:30px}}h3{{margin:0;font-size:16px}}
+.subtle,small{{color:#607086}}.cards{{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}}
+.card,section{{background:white;border:1px solid #dce3ec;border-radius:12px;padding:20px}}.value{{font-size:27px;font-weight:700;color:#1d4ed8;margin:9px 0}}.pending{{color:#a16207}}
+.card p{{margin:8px 0;font-size:14px}}.takeaway{{padding:16px 20px;border-left:4px solid #3b82f6;background:#eef5ff}}
+img{{display:block;width:100%;height:auto;margin:16px 0}}.note{{background:#fff8e7;border-radius:8px;padding:14px 18px}}
+summary{{cursor:pointer;font-weight:700;padding:12px 0}}details{{margin:20px 0}}table{{border-collapse:collapse;width:100%;font-size:14px}}td,th{{border:1px solid #dce3ec;padding:9px;text-align:left}}
+code{{overflow-wrap:anywhere}}a{{color:#1d4ed8}}@media(max-width:720px){{.cards{{grid-template-columns:1fr}}h1{{font-size:24px}}}}
+</style></head><body>
+<h1>这次测量，先看懂三个结果</h1>
+<p class="subtle">一次 3 秒的接收记录 · 展示重点 8–21 MHz · 本页是这次记录的结果，打开页面不会重新采集。</p>
+<div class="takeaway">{activity} 这份报告还不能单独判断充电通信的好坏。</div>
+<div class="cards">
+<div class="card"><h3>① PSD：各个频率上有多强</h3><div class="value">已经画出来</div><p>横轴是频率。曲线在某处越高，表示接收到的信号在那一小段频率上越强。</p><p>先看峰和起伏的位置。纵轴还没有标定为实际输入功率。</p></div>
+<div class="card"><h3>② 信号相对背景有多强</h3><div class="value">{ratio_heading}</div><p>{ratio_explanation}</p><p>这是选定频带内的估算，背景里包含噪声和干扰；还不能直接当作调制解调器内部的 SNR。</p></div>
+<div class="card"><h3>③ 频偏：频率偏了多少</h3><div class="value pending">{offset_heading}</div><p>{offset_explanation}</p><p>暂时没有一个确认可信的设备频偏数值，也不能据此判断哪一端的时钟有问题。</p></div>
+</div>
+<section><h2>这张图这样看</h2>
+<p><b>上半张：</b>看信号分布在哪些频率。16 MHz 附近的尖峰很突出，但现在还不知道它来自哪里，也不能把它当成 PLC 的频偏。</p>
+<p><b>下半张：</b>用“几份功率”解释上面的分贝数。灰色是背景，蓝色是扣除背景后估出的信号；两者加起来才是突发期间接收到的总功率。这是中位比值的换算示意。</p>
+<img src="reading-guide.png" alt="中文读图说明：各频率的相对强弱，以及信号和背景功率的份数关系">
+<p>{ratio_detail}</p>
+<div class="note"><b>为什么要排除几段频率？</b> {strong_line} 如果直接把所有频率加在一起，它会掩盖其他频率上的突发变化。因此，图中橙色底的四小段没有参与信号／背景比计算；原始 PSD 曲线仍保留它们。这个比值只针对保留的 12 MHz，不能推广成整个 PLC 频段的 SNR。</div>
+</section>
+<h2>这次结果能说明什么</h2>
+<p>可以用来观察突发是否出现，以及在接线、增益和计算频带都相同的条件下比较不同测量。暂时不能据此给充电链路打分、判定丢包原因，或说车端／桩端的频率偏了多少。</p>
+<details><summary>展开：逐窗口数值和计算方法</summary>
+<table><tr><th>选取的窗口</th><th>条件信号／背景比（dB）</th><th>相对频偏检查</th></tr>{''.join(rows)}</table>
+<p>PSD 使用双边 Welch 密度，数字归一化为 I/128+jQ/128，单位为归一化样本单位²/Hz；尚未标定为 dBm/Hz。信号／背景比积分范围为 8–21 MHz，排除四处强线附近的频段后保留 12 MHz。</p>
+<p>算法先取突发前后两个窗口的平均功率作为背景，再从突发期间总功率中扣除背景，最后计算 <code>10 log10(估出的信号功率 / 背景功率)</code>。背景中可能还有干扰或漏检的通信，因此结果属于有条件的 S/(N+I)。</p>
+<p>频偏有 {len(candidates)}/{len(records)} 个窗口通过全部候选检查。两种重复结构的估计、不同滤波模式和背景控制需要相互支持；这些检查也不能替代发送端识别和频率参考。</p>
+<p>完整参数见 <a href="report.json">结果 JSON</a>；数值可下载 <a href="mean-psd.csv">PSD CSV</a> 和 <a href="events.csv">窗口 CSV</a>。</p>
+</details>
+<details><summary>展开：原始分析图，供进一步研究</summary>
+<p>第一张图依次是平均 PSD、随时间变化的功率、一个突发前后的 PSD 对比。第二张图上方是各窗口功率比，下方是两种频偏估计的中间结果。频偏中间结果的蓝点和橙色叉号不能直接当作设备真实频偏。</p>
+<img src="psd-background.png" alt="原始平均 PSD、短时功率和局部 PSD 对比"><img src="ratios-frequency.png" alt="逐窗口功率比，以及尚未验证的频偏中间结果">
+</details>
+<p class="subtle"><small>记录：{escape(report['session_name'])}。波形特征和能量突发不等于已解码报文。原始 IQ 保留在本机；打开或刷新本页不会启动采集。</small></p>
+</body></html>'''
 
+
+def render_saved_report(output):
+    """Refresh only presentation assets; keep numerical evidence byte-for-byte."""
+    output = Path(output)
+    data_path = output/'report.json'
+    csv_path = output/'mean-psd.csv'
+    report_digest, csv_digest = sha256_file(data_path), sha256_file(csv_path)
+    report = json.loads(data_path.read_text(encoding='utf-8'))
+    columns = np.loadtxt(csv_path, delimiter=',', skiprows=1)
+    plot_explanation(output, report, columns[:, 0], columns[:, 1])
+    (output/'report.html').write_text(make_html(report, report['events']), encoding='utf-8')
+    assert sha256_file(data_path) == report_digest and sha256_file(csv_path) == csv_digest
+    presentation = {'schema': 'plc-phy-lab.rf-report-presentation.v1',
+        'created_at_utc': datetime.now(timezone.utc).isoformat(),
+        'numeric_report_sha256': report_digest, 'mean_psd_csv_sha256': csv_digest,
+        'renderer_code_sha256': sha256_file(Path(__file__)),
+        'scope': 'Chinese reading guide and presentation only; measurements unchanged; no new IQ'}
+    (output/'presentation.json').write_text(json.dumps(presentation, indent=2)+'\n', encoding='utf-8')
 
 def run(session, output, template_path):
     if output.exists():
@@ -271,6 +395,7 @@ def run(session, output, template_path):
         ((r['id'], r['energy_selection']['start_saved_sample']/stream.rate,
           r['power']['conditional_signal_to_background_db'], ratio_qualified(r), r['relative_offset_candidate_hz']) for r in records))
     plot_report(output, report, rf, density, track, records, example)
+    plot_explanation(output, report, rf, density)
     (output/'report.html').write_text(make_html(report, records), encoding='utf-8')
     return report
 

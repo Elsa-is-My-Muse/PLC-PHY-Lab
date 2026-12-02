@@ -1,0 +1,8 @@
+{
+  "schema": "plc-phy-lab.rf-report-presentation.v1",
+  "created_at_utc": "2026-12-02T10:57:10.026681+00:00",
+  "numeric_report_sha256": "3954342a8c996be6a1d2edc13977e244a2210835d47a285819036aa09a100ae7",
+  "mean_psd_csv_sha256": "e6a9c16268efed743d2928ccffa671e8132f0d832b84711e9cf4ac3c4e1ea26b",
+  "renderer_code_sha256": "26e7b5e0b37a2ecdf7abef1a17200c60f0ec93b49f01dbe0c85cd182a7cbab84",
+  "scope": "Chinese reading guide and presentation only; measurements unchanged; no new IQ"
+}
