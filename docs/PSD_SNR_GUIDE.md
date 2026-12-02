@@ -214,3 +214,7 @@ SNR_est(dB) = 10 log10((P_on - P_noise) / P_noise)
 ## 读卡器拔除对照的边界
 
 [EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md) 在临时双衰减器近似端接下采集读卡器拔除报告后的 IQ，16 MHz 强线仍在。13.56 MHz ±125 kHz 背景区域变化约 −0.038 dB，±5 kHz 窄窗约 −0.389 dB；宽带积分可稀释窄谱线变化，因此同时保留原始局部 PSD。历史参考的读卡器状态未知，现场链断开，不能宣称排除原链 RFID 干扰或改进 PLC SNR。恢复原保护链并完成明确的开／关／开控制后再判断。
+
+## 2026-12-02：先确认有用信号，再判断 SNR
+
+[EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md) 在用户报告恢复现场链及通信后录一秒。16 MHz／13.56 MHz 区域相对前一天现场 A 分别低约 45.13／22.80 dB，但固定 12 MHz 的 425 个 2 ms 窗未见明显抬升。仅凭背景更低不能报告 SNR 改善，需确认有效 PLC 进入取样链并取得可比的信号／背景窗口。读卡器状态继承前日报告，跨日变化不作为 RFID 因果；包 SNR 和设备绝对频偏仍留空。

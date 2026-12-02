@@ -1,0 +1,1492 @@
+{
+  "schema": "plc-phy-lab.restored-field-psd.v1",
+  "created_at_utc": "2026-12-02T07:18:24.485328+00:00",
+  "captures": {
+    "A": {
+      "session_name": "psd-tuning-A-14mhz-20261201-162617",
+      "audit": {
+        "schema": "plc-phy-lab.native-capture-audit.v2",
+        "source_sha256": "0b1844bcf05074c9ee350b6bee192ac4fc690d5073e4a3b78d775ae0452dd4ba",
+        "source_hash_verified": true,
+        "receiver_log_sha256": "d8c03e0cecfbfdb735c3f1408fbee0fe6286f40906b0920bdbe47d13a1f25e00",
+        "capture_started_host_utc": "2026-12-01T08:26:19.679249+00:00",
+        "capture_closed_host_utc": "2026-12-01T08:26:21.021020+00:00",
+        "sample_rate_hz": 16000000,
+        "center_frequency_hz": 14000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "byte_count": 32000000,
+        "sample_count": 16000000,
+        "saved_sample_seconds": 1.0,
+        "requested_seconds": 1,
+        "capture_complete_reported": true,
+        "receiver_return_code": 0,
+        "stop_reason": "requested_samples_complete",
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "overrun_statistic_present": true,
+        "sample_continuity_verified": false,
+        "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+        "all_saved_components_scanned": true,
+        "rf_power_calibrated": false,
+        "zero_power_dbfs_representation": "null, not a finite noise floor",
+        "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+        "total_rail_component_count": 124,
+        "rail_component_fraction": 3.875e-06,
+        "per_second": [
+          {
+            "start_saved_sample": 0,
+            "complex_samples": 16000000,
+            "mean_complex_power_fs": 0.12239846263885498,
+            "rms_complex_dbfs": -9.122240370242404,
+            "rail_component_count": 124,
+            "rail_complex_sample_count": 112,
+            "first_rail_sample": 1038,
+            "last_rail_sample": 1578
+          }
+        ],
+        "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+      },
+      "center_frequency_hz": 14000000,
+      "receiver_settings": {
+        "sample_rate_hz": 16000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "format": "cs8"
+      },
+      "plc_state": "communicating_user_reported",
+      "operator_state_independently_verified": false,
+      "power_stage_state": "unknown",
+      "rawio_on_confirmed_in_receiver_log": true,
+      "rawio_runtime_identity": {
+        "upstream_hackrf_tag": "v2024.02.1",
+        "libusb_version": "1.0.30",
+        "transfer_count": 32,
+        "transfer_buffer_bytes": 262144,
+        "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+        "runtime_files": {
+          "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+          "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+          "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+          "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+          "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+          "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+        }
+      },
+      "analysis_start_saved_sample": 1600000,
+      "analysis_stop_saved_sample": 15200000,
+      "analysis_rail_component_count": 0,
+      "mean_psd_50ms_block_count": 17,
+      "spectrum_summary": {
+        "full_digital_band_power_unit2": 0.12228645315085987,
+        "common_band_power_unit2": 0.12183848527033284,
+        "masked_common_band_power_unit2": 0.0012583706209185548,
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "feature_windows": {
+          "rf_16mhz": {
+            "search_reference_rf_hz": 16000000,
+            "maximum_bin_rf_hz": 16000000.0,
+            "maximum_bin_baseband_hz": 2000000.0,
+            "maximum_bin_density_unit2_per_hz": 8.132000563337522e-05,
+            "integration_band_hz": [
+              15875000,
+              16125000
+            ],
+            "integrated_power_unit2": 0.11943814350953084,
+            "fraction_of_full_digital_band_power": 0.9767078889939249,
+            "fraction_of_common_band_power": 0.9802989855341999
+          },
+          "rf_13_56mhz": {
+            "search_reference_rf_hz": 13560000,
+            "maximum_bin_rf_hz": 13560546.875,
+            "maximum_bin_baseband_hz": -439453.125,
+            "maximum_bin_density_unit2_per_hz": 3.778085730279118e-07,
+            "integration_band_hz": [
+              13435000,
+              13685000
+            ],
+            "integrated_power_unit2": 0.0006935649822868064,
+            "fraction_of_full_digital_band_power": 0.005671641988268179,
+            "fraction_of_common_band_power": 0.00569249511554529
+          },
+          "tuned_center": {
+            "search_reference_rf_hz": 14000000,
+            "maximum_bin_rf_hz": 14000000.0,
+            "maximum_bin_baseband_hz": 0.0,
+            "maximum_bin_density_unit2_per_hz": 2.7581094574249137e-07,
+            "integration_band_hz": [
+              13875000,
+              14125000
+            ],
+            "integrated_power_unit2": 0.00042159556355224196,
+            "fraction_of_full_digital_band_power": 0.0034476064411822992,
+            "fraction_of_common_band_power": 0.0034602823780746617
+          }
+        },
+        "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+      },
+      "tracking_summary": {
+        "block_count": 425,
+        "block_seconds": 0.002,
+        "psd": {
+          "fft_length": 2048,
+          "fft_bin_spacing_hz": 7812.5,
+          "window": "periodic Hann",
+          "overlap_samples": 1024,
+          "equivalent_noise_bandwidth_hz": 11718.75,
+          "scaling": "two-sided density; no detrend; mean of linear periodograms",
+          "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+          "rf_power_calibrated": false
+        },
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "masked_power_min_unit2": 0.0009147798991762102,
+        "masked_power_max_unit2": 0.002352159470319748,
+        "masked_power_is_not_classified_as_signal_or_noise": true
+      },
+      "physical_setup_declared": {
+        "coupler": "MICU300A-S",
+        "limiter": "VLM-33W-2W-S+",
+        "attenuator": "VAT-30A+",
+        "nominal_external_attenuation_db": 30,
+        "removed_attenuator": "VAT-10A+",
+        "geometry": "whole charging cable including CP and PE through clamp",
+        "evidence": "last user report; not physically reverified"
+      },
+      "reader_state_declared": "not_recorded_at_capture_time"
+    },
+    "C": {
+      "session_name": "psd-idle-C-14mhz-20261201-170231",
+      "audit": {
+        "schema": "plc-phy-lab.native-capture-audit.v2",
+        "source_sha256": "2da19e2b8a172ada45e7647c4af523d5575bc01f7208ed83dcdddec9db756744",
+        "source_hash_verified": true,
+        "receiver_log_sha256": "f55d1195fc99a81f4b2b083a0b9a3ab076d8ca81bf761535f4b6b049aacbf21f",
+        "capture_started_host_utc": "2026-12-01T09:02:33.541081+00:00",
+        "capture_closed_host_utc": "2026-12-01T09:02:34.832522+00:00",
+        "sample_rate_hz": 16000000,
+        "center_frequency_hz": 14000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "byte_count": 32000000,
+        "sample_count": 16000000,
+        "saved_sample_seconds": 1.0,
+        "requested_seconds": 1,
+        "capture_complete_reported": true,
+        "receiver_return_code": 0,
+        "stop_reason": "requested_samples_complete",
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "overrun_statistic_present": true,
+        "sample_continuity_verified": false,
+        "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+        "all_saved_components_scanned": true,
+        "rf_power_calibrated": false,
+        "zero_power_dbfs_representation": "null, not a finite noise floor",
+        "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+        "total_rail_component_count": 370,
+        "rail_component_fraction": 1.15625e-05,
+        "per_second": [
+          {
+            "start_saved_sample": 0,
+            "complex_samples": 16000000,
+            "mean_complex_power_fs": 0.12234381285476685,
+            "rms_complex_dbfs": -9.124179888048493,
+            "rail_component_count": 370,
+            "rail_complex_sample_count": 314,
+            "first_rail_sample": 70,
+            "last_rail_sample": 1887
+          }
+        ],
+        "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+      },
+      "center_frequency_hz": 14000000,
+      "receiver_settings": {
+        "sample_rate_hz": 16000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "format": "cs8"
+      },
+      "plc_state": "idle_user_reported",
+      "operator_state_independently_verified": false,
+      "power_stage_state": "stopped_user_reported",
+      "rawio_on_confirmed_in_receiver_log": true,
+      "rawio_runtime_identity": {
+        "upstream_hackrf_tag": "v2024.02.1",
+        "libusb_version": "1.0.30",
+        "transfer_count": 32,
+        "transfer_buffer_bytes": 262144,
+        "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+        "runtime_files": {
+          "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+          "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+          "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+          "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+          "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+          "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+        }
+      },
+      "analysis_start_saved_sample": 1600000,
+      "analysis_stop_saved_sample": 15200000,
+      "analysis_rail_component_count": 0,
+      "mean_psd_50ms_block_count": 17,
+      "spectrum_summary": {
+        "full_digital_band_power_unit2": 0.12223196840308849,
+        "common_band_power_unit2": 0.12186090781716041,
+        "masked_common_band_power_unit2": 0.0010020729229922641,
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "feature_windows": {
+          "rf_16mhz": {
+            "search_reference_rf_hz": 16000000,
+            "maximum_bin_rf_hz": 16000000.0,
+            "maximum_bin_baseband_hz": 2000000.0,
+            "maximum_bin_density_unit2_per_hz": 8.157782362746623e-05,
+            "integration_band_hz": [
+              15875000,
+              16125000
+            ],
+            "integrated_power_unit2": 0.11981190345925312,
+            "fraction_of_full_digital_band_power": 0.980201047439123,
+            "fraction_of_common_band_power": 0.9831857123452452
+          },
+          "rf_13_56mhz": {
+            "search_reference_rf_hz": 13560000,
+            "maximum_bin_rf_hz": 13560546.875,
+            "maximum_bin_baseband_hz": -439453.125,
+            "maximum_bin_density_unit2_per_hz": 3.3604043344038314e-07,
+            "integration_band_hz": [
+              13435000,
+              13685000
+            ],
+            "integrated_power_unit2": 0.0006145007891514772,
+            "fraction_of_full_digital_band_power": 0.005027332842460797,
+            "fraction_of_common_band_power": 0.0050426408284555985
+          },
+          "tuned_center": {
+            "search_reference_rf_hz": 14000000,
+            "maximum_bin_rf_hz": 14000000.0,
+            "maximum_bin_baseband_hz": 0.0,
+            "maximum_bin_density_unit2_per_hz": 2.712817641114431e-07,
+            "integration_band_hz": [
+              13875000,
+              14125000
+            ],
+            "integrated_power_unit2": 0.000413453166588058,
+            "fraction_of_full_digital_band_power": 0.003382528907859845,
+            "fraction_of_common_band_power": 0.003392828545216497
+          }
+        },
+        "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+      },
+      "tracking_summary": {
+        "block_count": 425,
+        "block_seconds": 0.002,
+        "psd": {
+          "fft_length": 2048,
+          "fft_bin_spacing_hz": 7812.5,
+          "window": "periodic Hann",
+          "overlap_samples": 1024,
+          "equivalent_noise_bandwidth_hz": 11718.75,
+          "scaling": "two-sided density; no detrend; mean of linear periodograms",
+          "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+          "rf_power_calibrated": false
+        },
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "masked_power_min_unit2": 0.0009180780616588891,
+        "masked_power_max_unit2": 0.00257613486610353,
+        "masked_power_is_not_classified_as_signal_or_noise": true
+      },
+      "physical_setup_declared": {
+        "coupler": "MICU300A-S",
+        "limiter": "VLM-33W-2W-S+",
+        "attenuator": "VAT-30A+",
+        "nominal_external_attenuation_db": 30,
+        "removed_attenuator": "VAT-10A+",
+        "geometry": "whole charging cable including CP and PE through clamp",
+        "evidence": "last user report; not physically reverified"
+      },
+      "reader_state_declared": "not_recorded_at_capture_time"
+    },
+    "E": {
+      "session_name": "psd-rfid-unplugged-E-14mhz-20261201-185522",
+      "audit": {
+        "schema": "plc-phy-lab.native-capture-audit.v2",
+        "source_sha256": "246e6373ddf3c58e0e522a943c7362d3c1e6b96cebeb36b1d72b5d8b5cee2105",
+        "source_hash_verified": true,
+        "receiver_log_sha256": "9e305394723377edff2d97514ea817aa84aeadca9bf0ac842b6af1e56c1a0339",
+        "capture_started_host_utc": "2026-12-01T10:55:24.402180+00:00",
+        "capture_closed_host_utc": "2026-12-01T10:55:25.750691+00:00",
+        "sample_rate_hz": 16000000,
+        "center_frequency_hz": 14000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "byte_count": 32000000,
+        "sample_count": 16000000,
+        "saved_sample_seconds": 1.0,
+        "requested_seconds": 1,
+        "capture_complete_reported": true,
+        "receiver_return_code": 0,
+        "stop_reason": "requested_samples_complete",
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "overrun_statistic_present": true,
+        "sample_continuity_verified": false,
+        "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+        "all_saved_components_scanned": true,
+        "rf_power_calibrated": false,
+        "zero_power_dbfs_representation": "null, not a finite noise floor",
+        "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+        "total_rail_component_count": 30,
+        "rail_component_fraction": 9.375e-07,
+        "per_second": [
+          {
+            "start_saved_sample": 0,
+            "complex_samples": 16000000,
+            "mean_complex_power_fs": 0.12056254796600342,
+            "rms_complex_dbfs": -9.187875822272485,
+            "rail_component_count": 30,
+            "rail_complex_sample_count": 30,
+            "first_rail_sample": 1075,
+            "last_rail_sample": 1124
+          }
+        ],
+        "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+      },
+      "center_frequency_hz": 14000000,
+      "receiver_settings": {
+        "sample_rate_hz": 16000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "format": "cs8"
+      },
+      "plc_state": "not_observed_field_rf_chain_disconnected_user_reported",
+      "operator_state_independently_verified": false,
+      "power_stage_state": "unknown_not_observed_this_capture",
+      "rawio_on_confirmed_in_receiver_log": true,
+      "rawio_runtime_identity": {
+        "upstream_hackrf_tag": "v2024.02.1",
+        "libusb_version": "1.0.30",
+        "transfer_count": 32,
+        "transfer_buffer_bytes": 262144,
+        "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+        "runtime_files": {
+          "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+          "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+          "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+          "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+          "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+          "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+        }
+      },
+      "analysis_start_saved_sample": 1600000,
+      "analysis_stop_saved_sample": 15200000,
+      "analysis_rail_component_count": 0,
+      "mean_psd_50ms_block_count": 17,
+      "spectrum_summary": {
+        "full_digital_band_power_unit2": 0.1204748259416136,
+        "common_band_power_unit2": 0.12011214681168977,
+        "masked_common_band_power_unit2": 0.0009219434050943925,
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "feature_windows": {
+          "rf_16mhz": {
+            "search_reference_rf_hz": 16000000,
+            "maximum_bin_rf_hz": 16000000.0,
+            "maximum_bin_baseband_hz": 2000000.0,
+            "maximum_bin_density_unit2_per_hz": 8.085106074919596e-05,
+            "integration_band_hz": [
+              15875000,
+              16125000
+            ],
+            "integrated_power_unit2": 0.11874590982729229,
+            "fraction_of_full_digital_band_power": 0.9856491503448264,
+            "fraction_of_common_band_power": 0.988625322078878
+          },
+          "rf_13_56mhz": {
+            "search_reference_rf_hz": 13560000,
+            "maximum_bin_rf_hz": 13551757.8125,
+            "maximum_bin_baseband_hz": -448242.1875,
+            "maximum_bin_density_unit2_per_hz": 6.416500541679284e-11,
+            "integration_band_hz": [
+              13435000,
+              13685000
+            ],
+            "integrated_power_unit2": 1.5243126558873581e-05,
+            "fraction_of_full_digital_band_power": 0.00012652540843894594,
+            "fraction_of_common_band_power": 0.00012690745243919047
+          },
+          "tuned_center": {
+            "search_reference_rf_hz": 14000000,
+            "maximum_bin_rf_hz": 14000000.0,
+            "maximum_bin_baseband_hz": 0.0,
+            "maximum_bin_density_unit2_per_hz": 2.7224298130878355e-07,
+            "integration_band_hz": [
+              13875000,
+              14125000
+            ],
+            "integrated_power_unit2": 0.0004143309759979303,
+            "fraction_of_full_digital_band_power": 0.0034391498203843007,
+            "fraction_of_common_band_power": 0.00344953434765855
+          }
+        },
+        "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+      },
+      "tracking_summary": {
+        "block_count": 425,
+        "block_seconds": 0.002,
+        "psd": {
+          "fft_length": 2048,
+          "fft_bin_spacing_hz": 7812.5,
+          "window": "periodic Hann",
+          "overlap_samples": 1024,
+          "equivalent_noise_bandwidth_hz": 11718.75,
+          "scaling": "two-sided density; no detrend; mean of linear periodograms",
+          "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+          "rf_power_calibrated": false
+        },
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "masked_power_min_unit2": 0.0009049598011188209,
+        "masked_power_max_unit2": 0.0009457413689233363,
+        "masked_power_is_not_classified_as_signal_or_noise": true
+      },
+      "physical_setup_declared": {
+        "role": "open_ended_40db_pad_receiver_background",
+        "attenuators": [
+          "VAT-30A+",
+          "VAT-10A+"
+        ],
+        "nominal_external_attenuation_db": 40,
+        "geometry": "HackRF ANT directly connected to VAT-30A+ then VAT-10A+; far end open",
+        "far_end": "open",
+        "coupler_connected": false,
+        "limiter_connected": false,
+        "field_rf_chain_disconnected": true,
+        "independent_50ohm_load": false,
+        "actual_match_verified": false,
+        "evidence": "Inherited last user-confirmed pad wiring; not re-confirmed or independently inspected for this capture",
+        "observation_recorded_before_capture_utc": "2026-12-01T10:31:23.960377+00:00",
+        "operator_observations_file": "operator-observations.local.json",
+        "rfid_state": "unplugged_user_reported",
+        "rfid_model": null,
+        "rfid_frequency_hz": null,
+        "rfid_field_off_independently_verified": false
+      },
+      "reader_state_declared": "unplugged_user_reported"
+    },
+    "F": {
+      "session_name": "psd-field-reader-unplugged-F-14mhz-20261202-151525",
+      "audit": {
+        "schema": "plc-phy-lab.native-capture-audit.v2",
+        "source_sha256": "a1654561871c3db3288b8a90b28c14239995680299eda58a458a46d8e45d7054",
+        "source_hash_verified": true,
+        "receiver_log_sha256": "b6aa21bf88d4ca37b7f6e78b1d12c5722567725faaf9f91615442eefe28338cd",
+        "capture_started_host_utc": "2026-12-02T07:15:26.896427+00:00",
+        "capture_closed_host_utc": "2026-12-02T07:15:28.257310+00:00",
+        "sample_rate_hz": 16000000,
+        "center_frequency_hz": 14000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "byte_count": 32000000,
+        "sample_count": 16000000,
+        "saved_sample_seconds": 1.0,
+        "requested_seconds": 1,
+        "capture_complete_reported": true,
+        "receiver_return_code": 0,
+        "stop_reason": "requested_samples_complete",
+        "overruns_reported": 0,
+        "longest_overrun_bytes": 0,
+        "overrun_statistic_present": true,
+        "sample_continuity_verified": false,
+        "digital_normalization": "I/128 + jQ/128; complex power = E[|IQ|^2]",
+        "all_saved_components_scanned": true,
+        "rf_power_calibrated": false,
+        "zero_power_dbfs_representation": "null, not a finite noise floor",
+        "adc_rail_fraction_is_not_proof_of_analog_linearity": true,
+        "total_rail_component_count": 0,
+        "rail_component_fraction": 0.0,
+        "per_second": [
+          {
+            "start_saved_sample": 0,
+            "complex_samples": 16000000,
+            "mean_complex_power_fs": 0.0006930006446838379,
+            "rms_complex_dbfs": -31.592663613730373,
+            "rail_component_count": 0,
+            "rail_complex_sample_count": 0,
+            "first_rail_sample": null,
+            "last_rail_sample": null
+          }
+        ],
+        "audit_code_sha256": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f"
+      },
+      "center_frequency_hz": 14000000,
+      "receiver_settings": {
+        "sample_rate_hz": 16000000,
+        "analog_bandwidth_hz": 15000000,
+        "if_gain_db": 32,
+        "vga_gain_db": 32,
+        "rf_amp": false,
+        "antenna_power": false,
+        "format": "cs8"
+      },
+      "plc_state": "communicating_user_reported",
+      "operator_state_independently_verified": false,
+      "power_stage_state": "unknown_not_independently_observed",
+      "rawio_on_confirmed_in_receiver_log": true,
+      "rawio_runtime_identity": {
+        "upstream_hackrf_tag": "v2024.02.1",
+        "libusb_version": "1.0.30",
+        "transfer_count": 32,
+        "transfer_buffer_bytes": 262144,
+        "patched_source_sha256": "0d02238a21a4b2360e6b834c04a55513d39a84fbbc845ecb30b9d9f504e38988",
+        "runtime_files": {
+          "hackrf-0.dll": "21a69b433160c12c285695c7f40c67c4667bf9c522bb98e6e1996027f64803ff",
+          "hackrf_info.exe": "acb7aa46955ba73758df5b7654286bcffeac3267b64f9d12937a5fbf1ea3e8de",
+          "hackrf_transfer.exe": "3e82d8e25676fb1706e82ac3ffb55e69a7d214aefbc61ff3be6d09f2a847f53c",
+          "libgcc_s_seh-1.dll": "89f1eaf8576f691e1aafc8707173618a74b8c82d6d0ac17a1be62c76a6c79aa1",
+          "libusb-1.0.dll": "0b14772f0668db033d82b8af0c93c33daf444ff4ac38ca34e69e2f339b769e91",
+          "libwinpthread-1.dll": "4bde68fbb2c6a9a64535928fc505056ebf6f5dc44f82ea2eaac3c714dc22ce79"
+        }
+      },
+      "analysis_start_saved_sample": 1600000,
+      "analysis_stop_saved_sample": 15200000,
+      "analysis_rail_component_count": 0,
+      "mean_psd_50ms_block_count": 17,
+      "spectrum_summary": {
+        "full_digital_band_power_unit2": 0.0006924881533736958,
+        "common_band_power_unit2": 0.0006177366202199283,
+        "masked_common_band_power_unit2": 0.00019344231644787696,
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "feature_windows": {
+          "rf_16mhz": {
+            "search_reference_rf_hz": 16000000,
+            "maximum_bin_rf_hz": 16018554.6875,
+            "maximum_bin_baseband_hz": 2018554.6875,
+            "maximum_bin_density_unit2_per_hz": 1.5570959656456307e-11,
+            "integration_band_hz": [
+              15875000,
+              16125000
+            ],
+            "integrated_power_unit2": 3.667640931450437e-06,
+            "fraction_of_full_digital_band_power": 0.005296322996403988,
+            "fraction_of_common_band_power": 0.00593722439531701
+          },
+          "rf_13_56mhz": {
+            "search_reference_rf_hz": 13560000,
+            "maximum_bin_rf_hz": 13560546.875,
+            "maximum_bin_baseband_hz": -439453.125,
+            "maximum_bin_density_unit2_per_hz": 1.558554602778278e-11,
+            "integration_band_hz": [
+              13435000,
+              13685000
+            ],
+            "integrated_power_unit2": 3.6419523358567696e-06,
+            "fraction_of_full_digital_band_power": 0.00525922691689921,
+            "fraction_of_common_band_power": 0.005895639365786914
+          },
+          "tuned_center": {
+            "search_reference_rf_hz": 14000000,
+            "maximum_bin_rf_hz": 14000000.0,
+            "maximum_bin_baseband_hz": 0.0,
+            "maximum_bin_density_unit2_per_hz": 2.7822926874839195e-07,
+            "integration_band_hz": [
+              13875000,
+              14125000
+            ],
+            "integrated_power_unit2": 0.0004118951376148636,
+            "fraction_of_full_digital_band_power": 0.5948045978955363,
+            "fraction_of_common_band_power": 0.6667811558075019
+          }
+        },
+        "window_maxima_are_not_carrier_detection_or_device_frequency_offset": true
+      },
+      "tracking_summary": {
+        "block_count": 425,
+        "block_seconds": 0.002,
+        "psd": {
+          "fft_length": 2048,
+          "fft_bin_spacing_hz": 7812.5,
+          "window": "periodic Hann",
+          "overlap_samples": 1024,
+          "equivalent_noise_bandwidth_hz": 11718.75,
+          "scaling": "two-sided density; no detrend; mean of linear periodograms",
+          "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+          "rf_power_calibrated": false
+        },
+        "common_band_integrated_bandwidth_hz": 13000000.0,
+        "masked_common_band_integrated_bandwidth_hz": 12000000.0,
+        "masked_power_min_unit2": 0.00018788868328556418,
+        "masked_power_max_unit2": 0.00019845528004225343,
+        "masked_power_is_not_classified_as_signal_or_noise": true
+      },
+      "physical_setup_declared": {
+        "role": "restored_field_reader_unplugged",
+        "coupler": "MICU300A-S",
+        "limiter": "VLM-33W-2W-S+",
+        "attenuator": "VAT-30A+",
+        "nominal_external_attenuation_db": 30,
+        "removed_attenuator": "VAT-10A+",
+        "geometry": "whole charging cable including CP and PE through clamp",
+        "evidence": "User reported original receive chain restored; geometry inherited from previous field setup; not independently inspected",
+        "field_rf_chain_disconnected": false,
+        "rfid_state": "unplugged_user_reported_inherited",
+        "rfid_state_evidence": "Inherited 2026-12-01 unplug report and immediately preceding keep-unplugged instructions; not independently re-confirmed today",
+        "rfid_model": null,
+        "rfid_frequency_hz": null,
+        "rfid_field_off_independently_verified": false
+      },
+      "reader_state_declared": "unplugged_user_reported_inherited"
+    }
+  },
+  "receiver_settings": {
+    "sample_rate_hz": 16000000,
+    "analog_bandwidth_hz": 15000000,
+    "if_gain_db": 32,
+    "vga_gain_db": 32,
+    "rf_amp": false,
+    "antenna_power": false,
+    "format": "cs8"
+  },
+  "mean_psd": {
+    "fft_length": 16384,
+    "fft_bin_spacing_hz": 976.5625,
+    "window": "periodic Hann",
+    "overlap_samples": 8192,
+    "equivalent_noise_bandwidth_hz": 1464.84375,
+    "scaling": "two-sided density; no detrend; mean of linear periodograms",
+    "units": "normalized sample unit^2/Hz; I/128 + jQ/128 for cs8",
+    "rf_power_calibrated": false
+  },
+  "analysis_saved_seconds": [
+    0.1,
+    0.95
+  ],
+  "common_band_hz": [
+    8000000,
+    21000000
+  ],
+  "excluded_bands_hz": [
+    [
+      13435000,
+      13685000
+    ],
+    [
+      13875000,
+      14125000
+    ],
+    [
+      14875000,
+      15125000
+    ],
+    [
+      15875000,
+      16125000
+    ]
+  ],
+  "comparisons": {
+    "F_over_A": {
+      "capture_start_separation_host_seconds": 82147.217178,
+      "band_powers": {
+        "full_digital_band_power_unit2": {
+          "target_power_unit2": 0.0006924881533736958,
+          "reference_power_unit2": 0.12228645315085987,
+          "target_minus_reference_power_unit2": -0.12159396499748618,
+          "target_over_reference_db": -22.46966000535832,
+          "is_packet_snr": false
+        },
+        "common_band_power_unit2": {
+          "target_power_unit2": 0.0006177366202199283,
+          "reference_power_unit2": 0.12183848527033284,
+          "target_minus_reference_power_unit2": -0.12122074865011291,
+          "target_over_reference_db": -22.949811434574222,
+          "is_packet_snr": false
+        },
+        "masked_common_band_power_unit2": {
+          "target_power_unit2": 0.00019344231644787696,
+          "reference_power_unit2": 0.0012583706209185548,
+          "target_minus_reference_power_unit2": -0.001064928304470678,
+          "target_over_reference_db": -8.132570861232686,
+          "is_packet_snr": false
+        }
+      },
+      "feature_band_powers": {
+        "rf_16mhz": {
+          "target_power_unit2": 3.667640931450437e-06,
+          "reference_power_unit2": 0.11943814350953084,
+          "target_minus_reference_power_unit2": -0.1194344758685994,
+          "target_over_reference_db": -45.127562334203404,
+          "is_packet_snr": false
+        },
+        "rf_13_56mhz": {
+          "target_power_unit2": 3.6419523358567696e-06,
+          "reference_power_unit2": 0.0006935649822868064,
+          "target_minus_reference_power_unit2": -0.0006899230299509497,
+          "target_over_reference_db": -22.79752900076881,
+          "is_packet_snr": false
+        },
+        "tuned_center": {
+          "target_power_unit2": 0.0004118951376148636,
+          "reference_power_unit2": 0.00042159556355224196,
+          "target_minus_reference_power_unit2": -9.700425937378377e-06,
+          "target_over_reference_db": -0.10109366970838211,
+          "is_packet_snr": false
+        }
+      },
+      "is_reader_causal_effect": false,
+      "is_insertion_loss": false
+    },
+    "F_over_C": {
+      "capture_start_separation_host_seconds": 79973.355346,
+      "band_powers": {
+        "full_digital_band_power_unit2": {
+          "target_power_unit2": 0.0006924881533736958,
+          "reference_power_unit2": 0.12223196840308849,
+          "target_minus_reference_power_unit2": -0.1215394802497148,
+          "target_over_reference_db": -22.4677245744369,
+          "is_packet_snr": false
+        },
+        "common_band_power_unit2": {
+          "target_power_unit2": 0.0006177366202199283,
+          "reference_power_unit2": 0.12186090781716041,
+          "target_minus_reference_power_unit2": -0.12124317119694049,
+          "target_over_reference_db": -22.950610614930113,
+          "is_packet_snr": false
+        },
+        "masked_common_band_power_unit2": {
+          "target_power_unit2": 0.00019344231644787696,
+          "reference_power_unit2": 0.0010020729229922641,
+          "target_minus_reference_power_unit2": -0.0008086306065443872,
+          "target_over_reference_db": -7.143478430499329,
+          "is_packet_snr": false
+        }
+      },
+      "feature_band_powers": {
+        "rf_16mhz": {
+          "target_power_unit2": 3.667640931450437e-06,
+          "reference_power_unit2": 0.11981190345925312,
+          "target_minus_reference_power_unit2": -0.11980823581832167,
+          "target_over_reference_db": -45.14113157005746,
+          "is_packet_snr": false
+        },
+        "rf_13_56mhz": {
+          "target_power_unit2": 3.6419523358567696e-06,
+          "reference_power_unit2": 0.0006145007891514772,
+          "target_minus_reference_power_unit2": -0.0006108588368156204,
+          "target_over_reference_db": -22.27188187294476,
+          "is_packet_snr": false
+        },
+        "tuned_center": {
+          "target_power_unit2": 0.0004118951376148636,
+          "reference_power_unit2": 0.000413453166588058,
+          "target_minus_reference_power_unit2": -1.558028973194423e-06,
+          "target_over_reference_db": -0.016396573083119387,
+          "is_packet_snr": false
+        }
+      },
+      "is_reader_causal_effect": false,
+      "is_insertion_loss": false
+    },
+    "F_over_E": {
+      "capture_start_separation_host_seconds": 73202.494247,
+      "band_powers": {
+        "full_digital_band_power_unit2": {
+          "target_power_unit2": 0.0006924881533736958,
+          "reference_power_unit2": 0.1204748259416136,
+          "target_minus_reference_power_unit2": -0.1197823377882399,
+          "target_over_reference_db": -22.4048395933899,
+          "is_packet_snr": false
+        },
+        "common_band_power_unit2": {
+          "target_power_unit2": 0.0006177366202199283,
+          "reference_power_unit2": 0.12011214681168977,
+          "target_minus_reference_power_unit2": -0.11949441019146985,
+          "target_over_reference_db": -22.887835817204692,
+          "is_packet_snr": false
+        },
+        "masked_common_band_power_unit2": {
+          "target_power_unit2": 0.00019344231644787696,
+          "reference_power_unit2": 0.0009219434050943925,
+          "target_minus_reference_power_unit2": -0.0007285010886465156,
+          "target_over_reference_db": -6.781527778703663,
+          "is_packet_snr": false
+        }
+      },
+      "feature_band_powers": {
+        "rf_16mhz": {
+          "target_power_unit2": 3.667640931450437e-06,
+          "reference_power_unit2": 0.11874590982729229,
+          "target_minus_reference_power_unit2": -0.11874224218636084,
+          "target_over_reference_db": -45.102318485119824,
+          "is_packet_snr": false
+        },
+        "rf_13_56mhz": {
+          "target_power_unit2": 3.6419523358567696e-06,
+          "reference_power_unit2": 1.5243126558873581e-05,
+          "target_minus_reference_power_unit2": -1.1601174223016811e-05,
+          "target_over_reference_db": -6.217397977989874,
+          "is_packet_snr": false
+        },
+        "tuned_center": {
+          "target_power_unit2": 0.0004118951376148636,
+          "reference_power_unit2": 0.0004143309759979303,
+          "target_minus_reference_power_unit2": -2.435838383066705e-06,
+          "target_over_reference_db": -0.02560737831982121,
+          "is_packet_snr": false
+        }
+      },
+      "is_reader_causal_effect": false,
+      "is_insertion_loss": false
+    }
+  },
+  "rf_13_56mhz_narrow_window": {
+    "requested_band_hz": [
+      13555000,
+      13565000
+    ],
+    "integrated_bin_bandwidth_hz": 9765.625,
+    "power_unit2": {
+      "A": 0.0006698833762864292,
+      "C": 0.0005962165962492078,
+      "E": 5.810655648430856e-07,
+      "F": 1.433500748823316e-07
+    },
+    "is_carrier_identification": false
+  },
+  "energy_excursions": {
+    "A": {
+      "block_count": 425,
+      "median_band_power_db_re_unit2": -30.10915728327631,
+      "threshold_above_own_trace_median_db": 1.0,
+      "elevated_block_count": 146,
+      "elevated_block_fraction": 0.34352941176470586,
+      "elevated_intervals_saved_seconds": [
+        [
+          0.102,
+          0.104
+        ],
+        [
+          0.11,
+          0.114
+        ],
+        [
+          0.12,
+          0.122
+        ],
+        [
+          0.124,
+          0.126
+        ],
+        [
+          0.132,
+          0.134
+        ],
+        [
+          0.144,
+          0.146
+        ],
+        [
+          0.152,
+          0.156
+        ],
+        [
+          0.16,
+          0.162
+        ],
+        [
+          0.164,
+          0.166
+        ],
+        [
+          0.172,
+          0.176
+        ],
+        [
+          0.184,
+          0.186
+        ],
+        [
+          0.192,
+          0.196
+        ],
+        [
+          0.2,
+          0.202
+        ],
+        [
+          0.204,
+          0.206
+        ],
+        [
+          0.212,
+          0.216
+        ],
+        [
+          0.226,
+          0.228
+        ],
+        [
+          0.234,
+          0.238
+        ],
+        [
+          0.24,
+          0.242
+        ],
+        [
+          0.246,
+          0.248
+        ],
+        [
+          0.252,
+          0.254
+        ],
+        [
+          0.256,
+          0.258
+        ],
+        [
+          0.264,
+          0.266
+        ],
+        [
+          0.268,
+          0.27
+        ],
+        [
+          0.276,
+          0.282
+        ],
+        [
+          0.288,
+          0.29
+        ],
+        [
+          0.292,
+          0.296
+        ],
+        [
+          0.298,
+          0.3
+        ],
+        [
+          0.306,
+          0.308
+        ],
+        [
+          0.31,
+          0.312
+        ],
+        [
+          0.318,
+          0.324
+        ],
+        [
+          0.33,
+          0.332
+        ],
+        [
+          0.338,
+          0.342
+        ],
+        [
+          0.35,
+          0.352
+        ],
+        [
+          0.358,
+          0.364
+        ],
+        [
+          0.37,
+          0.372
+        ],
+        [
+          0.378,
+          0.382
+        ],
+        [
+          0.39,
+          0.392
+        ],
+        [
+          0.398,
+          0.404
+        ],
+        [
+          0.41,
+          0.412
+        ],
+        [
+          0.418,
+          0.422
+        ],
+        [
+          0.43,
+          0.432
+        ],
+        [
+          0.438,
+          0.444
+        ],
+        [
+          0.45,
+          0.452
+        ],
+        [
+          0.458,
+          0.462
+        ],
+        [
+          0.47,
+          0.472
+        ],
+        [
+          0.478,
+          0.484
+        ],
+        [
+          0.49,
+          0.492
+        ],
+        [
+          0.498,
+          0.502
+        ],
+        [
+          0.506,
+          0.508
+        ],
+        [
+          0.512,
+          0.514
+        ],
+        [
+          0.52,
+          0.524
+        ],
+        [
+          0.532,
+          0.534
+        ],
+        [
+          0.54,
+          0.544
+        ],
+        [
+          0.552,
+          0.554
+        ],
+        [
+          0.56,
+          0.564
+        ],
+        [
+          0.572,
+          0.574
+        ],
+        [
+          0.582,
+          0.586
+        ],
+        [
+          0.592,
+          0.594
+        ],
+        [
+          0.6,
+          0.604
+        ],
+        [
+          0.612,
+          0.614
+        ],
+        [
+          0.62,
+          0.624
+        ],
+        [
+          0.632,
+          0.634
+        ],
+        [
+          0.64,
+          0.644
+        ],
+        [
+          0.652,
+          0.654
+        ],
+        [
+          0.66,
+          0.664
+        ],
+        [
+          0.672,
+          0.674
+        ],
+        [
+          0.68,
+          0.684
+        ],
+        [
+          0.692,
+          0.694
+        ],
+        [
+          0.7,
+          0.704
+        ],
+        [
+          0.712,
+          0.714
+        ],
+        [
+          0.72,
+          0.724
+        ],
+        [
+          0.732,
+          0.734
+        ],
+        [
+          0.74,
+          0.744
+        ],
+        [
+          0.748,
+          0.75
+        ],
+        [
+          0.754,
+          0.756
+        ],
+        [
+          0.76,
+          0.764
+        ],
+        [
+          0.774,
+          0.776
+        ],
+        [
+          0.784,
+          0.788
+        ],
+        [
+          0.794,
+          0.796
+        ],
+        [
+          0.8,
+          0.808
+        ],
+        [
+          0.814,
+          0.816
+        ],
+        [
+          0.818,
+          0.82
+        ],
+        [
+          0.824,
+          0.826
+        ],
+        [
+          0.834,
+          0.836
+        ],
+        [
+          0.84,
+          0.846
+        ],
+        [
+          0.854,
+          0.856
+        ],
+        [
+          0.862,
+          0.866
+        ],
+        [
+          0.874,
+          0.876
+        ],
+        [
+          0.88,
+          0.882
+        ],
+        [
+          0.884,
+          0.888
+        ],
+        [
+          0.894,
+          0.896
+        ],
+        [
+          0.902,
+          0.908
+        ],
+        [
+          0.914,
+          0.916
+        ],
+        [
+          0.92,
+          0.926
+        ],
+        [
+          0.934,
+          0.936
+        ],
+        [
+          0.942,
+          0.946
+        ]
+      ],
+      "band_power_quantiles_db_re_unit2": {
+        "0": -30.38683386886412,
+        "0.1": -30.311526277614217,
+        "0.5": -30.10915728327631,
+        "0.9": -26.538584770975422,
+        "1": -26.285332375567343
+      },
+      "these_are_energy_excursions_not_packets_or_noise_labels": true
+    },
+    "C": {
+      "block_count": 425,
+      "median_band_power_db_re_unit2": -30.261403646569768,
+      "threshold_above_own_trace_median_db": 1.0,
+      "elevated_block_count": 35,
+      "elevated_block_fraction": 0.08235294117647059,
+      "elevated_intervals_saved_seconds": [
+        [
+          0.118,
+          0.12
+        ],
+        [
+          0.138,
+          0.142
+        ],
+        [
+          0.158,
+          0.16
+        ],
+        [
+          0.198,
+          0.2
+        ],
+        [
+          0.238,
+          0.242
+        ],
+        [
+          0.278,
+          0.28
+        ],
+        [
+          0.318,
+          0.32
+        ],
+        [
+          0.338,
+          0.342
+        ],
+        [
+          0.358,
+          0.36
+        ],
+        [
+          0.398,
+          0.4
+        ],
+        [
+          0.438,
+          0.442
+        ],
+        [
+          0.478,
+          0.48
+        ],
+        [
+          0.518,
+          0.52
+        ],
+        [
+          0.538,
+          0.542
+        ],
+        [
+          0.558,
+          0.56
+        ],
+        [
+          0.598,
+          0.6
+        ],
+        [
+          0.638,
+          0.642
+        ],
+        [
+          0.678,
+          0.68
+        ],
+        [
+          0.718,
+          0.72
+        ],
+        [
+          0.738,
+          0.742
+        ],
+        [
+          0.758,
+          0.76
+        ],
+        [
+          0.798,
+          0.8
+        ],
+        [
+          0.838,
+          0.842
+        ],
+        [
+          0.878,
+          0.88
+        ],
+        [
+          0.918,
+          0.92
+        ],
+        [
+          0.938,
+          0.942
+        ]
+      ],
+      "band_power_quantiles_db_re_unit2": {
+        "0": -30.37120390360439,
+        "0.1": -30.31020012399103,
+        "0.5": -30.261403646569768,
+        "0.9": -30.19926452629769,
+        "1": -25.89031404483282
+      },
+      "these_are_energy_excursions_not_packets_or_noise_labels": true
+    },
+    "E": {
+      "block_count": 425,
+      "median_band_power_db_re_unit2": -30.35235887816032,
+      "threshold_above_own_trace_median_db": 1.0,
+      "elevated_block_count": 0,
+      "elevated_block_fraction": 0.0,
+      "elevated_intervals_saved_seconds": [],
+      "band_power_quantiles_db_re_unit2": {
+        "0": -30.433707119992384,
+        "0.1": -30.39325307519335,
+        "0.5": -30.35235887816032,
+        "0.9": -30.298036008516654,
+        "1": -30.242276134992125
+      },
+      "these_are_energy_excursions_not_packets_or_noise_labels": true
+    },
+    "F": {
+      "block_count": 425,
+      "median_band_power_db_re_unit2": -37.12988558104944,
+      "threshold_above_own_trace_median_db": 1.0,
+      "elevated_block_count": 0,
+      "elevated_block_fraction": 0.0,
+      "elevated_intervals_saved_seconds": [],
+      "band_power_quantiles_db_re_unit2": {
+        "0": -37.26099377082236,
+        "0.1": -37.210387788445665,
+        "0.5": -37.12988558104944,
+        "0.9": -37.075525726552385,
+        "1": -37.023373418930746
+      },
+      "these_are_energy_excursions_not_packets_or_noise_labels": true
+    }
+  },
+  "target_communication_context": "Contextual interpretation of user reply after request to restore PLC communication; no protocol decoding or endpoint log verification",
+  "target_reader_state_evidence": "Inherited 2026-12-01 unplug report and immediately preceding keep-unplugged instructions; not independently re-confirmed today",
+  "metadata_provenance": {
+    "A": {
+      "session_sha256": "21deb3c4db42deea8e8c7e6563a88277f8ce44608fa9db536fef8669e61fdd0d",
+      "operator_observation_sha256": "906c3e02ca9ac4330da89bc9c8fe9cb6f9667504600da2749926ce8db1d55b4b",
+      "original_session_sha256": null,
+      "recorder_defaults_augmented": false
+    },
+    "C": {
+      "session_sha256": "68e5f69568a5551ca716116ada5610bc03a62d7d9d6b224b832100ab60e68302",
+      "operator_observation_sha256": "deec96a4c06945947c3bdf5bd09705fa34980846633fb5325463ab7d4b1ceb52",
+      "original_session_sha256": null,
+      "recorder_defaults_augmented": false
+    },
+    "E": {
+      "session_sha256": "0ed50ac372a920354c17c030299ff014d964b14f84cffdb6b01b96221af86372",
+      "operator_observation_sha256": "89c8fbf9195cfe17877f40d8b4e031d87c19e838186e0c07d450678a7e1ff129",
+      "original_session_sha256": "fe186ca7119242582518f796ca901139eea4a8aaf0d98a76da2ce67748ce8527",
+      "recorder_defaults_augmented": true
+    },
+    "F": {
+      "session_sha256": "811ec60c949ecbfea79fe9a4471f7556c4f860a5aa068469cb423dc25f2e80c7",
+      "operator_observation_sha256": "1fa718aed558b1296fa7902ca57a776a0b0d3b4adf92bd4e41a6cf36ea7f37a4",
+      "original_session_sha256": "29b11744f7e0fecd10ee1ebbe9289bd54b1a5b1c7d77f32ccf340ce030fe021f",
+      "recorder_defaults_augmented": true
+    }
+  },
+  "rf_power_calibrated": false,
+  "packet_snr_db": null,
+  "device_frequency_offset_hz": null,
+  "plc_packet_presence_verified": false,
+  "reader_causality_established": false,
+  "spectral_line_physical_source_identified": false,
+  "reader_on_off_on_control_completed": false,
+  "limits": [
+    "Dec 2 target is separated from Dec 1 references; physical input networks differ for E/F",
+    "Field restoration and communication are contextual operator reports, not inspected or decoded",
+    "Reader-unplug state is inherited from the prior day and keep-unplugged instruction, not freshly verified",
+    "Reader state in A/C was not recorded; do not relabel these as reader-on",
+    "USB port, power-stage state, clamp placement and receiver thermal state are not independently controlled",
+    "Ratios are receiver PSD differences, not RFID causal effects, coupling loss, packet SNR or frequency offset",
+    "Zero elevated 2 ms windows does not prove absence of PLC, packets or interference",
+    "Unchanged receiver center spike does not prove complete chain gain stability or calibration",
+    "Zero reported overruns and no rail codes do not prove sample continuity or analog linearity"
+  ],
+  "analysis_code_sha256": {
+    "tools/compare_restored_field.py": "429526950099bf8df07ed78bc60269a07c0f68bc50f02e9088bfc10627b7e082",
+    "tools/compare_tuned_psd.py": "0b53c4bc664f1bc783e05af09887be26d8b3d1d838830bc7fc27f0f7273df04d",
+    "tools/compare_pad_background.py": "a30eaca01b5cc71930eec4585ccead0503329f848aefa95e58500c3ab54bc58d",
+    "tools/compare_reader_background.py": "bc20c86cc7bb68633d882b0e20eee73529c714227d51d0ae76a46bd2b18594e6",
+    "tools/compare_idle_psd.py": "e1a79f35c6096adcfce3c270ed30a7d158785a3c777ba6e41c5d860f00468833",
+    "tools/audit_native_capture.py": "bfe8273dee92becac59d06c21b7531e0825bc1fee88e7ebc90b6e6236808019f",
+    "tools/analyze_iq.py": "2db86d727557934de5b3a73c4e61da21d03044b90ccb433972b129b3a3755fd8",
+    "tools/rf_metrics.py": "f3cc3f83c2dbb9b9658a34b418897b0ad54caf9ba626e2a3a74a0f4d1c8bc890"
+  }
+}

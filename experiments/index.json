@@ -164,6 +164,15 @@
       "recorded_date": "2026-12-01",
       "performed_date": "2026-12-01",
       "path": "EXP-0018-reader-unplugged-pad/README.md"
+    },
+    {
+      "id": "EXP-0019",
+      "slug": "restored-field-reader-unplugged",
+      "title": "恢复现场接收链后的读卡器断开状态 PSD 基线",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0019-restored-field-reader-unplugged/README.md"
     }
   ]
 }

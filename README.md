@@ -4,17 +4,18 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-01 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0018](experiments/EXP-0018-reader-unplugged-pad/README.md) 已在用户报告拔掉读卡器后采集 1 秒近似端接背景。相对历史 D，16 MHz 区域低 0.028 dB，13.56 MHz 的 ±125 kHz／±5 kHz 窗口分别低 0.038／0.389 dB；主强线仍在。历史读卡器状态未记录、现场耦合链已断开，不能排除 RFID 对原链的影响。[九个事件的条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)仍为指定 12 MHz 内 6.70–7.10 dB；绝对功率与设备频偏未确立。录制已停止，保留 7 份 IQ、4.240 GB；137 项测试通过。
+> **2026-12-02 当前重点：暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0019](experiments/EXP-0019-restored-field-reader-unplugged/README.md) 在用户报告现场接收链及通信恢复后采集 1 秒，读卡器断开状态继承前述报告。相对 12 月 1 日现场 A，16 MHz／13.56 MHz 区域低约 45.13／22.80 dB；本次没有明显的 2 ms 掩码功率突发，尚未确认有效 PLC 进入记录。跨日且状态未独立控制，不能认定 RFID 因果或 SNR 改善；绝对功率与设备频偏继续留空。录制已停止，保留 8 份 IQ、4.272 GB；140 项测试通过。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 
 > 2026-12-01 更新：[载荷均衡与软判决对照](experiments/EXP-0012-bidirectional-slac-reception/2026-12-01-payload-equalizer.md)将同一份 120 秒 IQ 的已验证结果从 7 条补至 **9 条 SLAC、3 类消息、8 份不同内容**；新增两条 SOUND，仍有 14 个未加密候选载荷失败。此前已分类全部 7,780 个检测候选。尚无可确认的桩侧应答或 V2GTP；新旧录音分别统计。本轮解码未新增录制；后续经用户确认清理旧 IQ，现保留最新完整录制及旧关键片段，共 **4.08 GB**，见 [存储与清理](docs/STORAGE_AND_CLEANUP.md)。
 
-2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，现场 PLC 接收链保留限幅器和标称 30 dB 的 VAT-30A+；18:31 临时改为两只衰减器近似端接，恢复现场前先放回原保护链。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
+2026-11-30 用户确认现有设备：HackRF One、MICU300A-S（-S 型号）耦合器、VLM-33W-2W-S+ 限幅器、VAT-30A+ 与 VAT-10A+ 衰减器。两只衰减器合计标称 40 dB；用户随后移除 VAT-10A+，现场 PLC 接收链保留限幅器和标称 30 dB 的 VAT-30A+；12 月 1 日 18:31 临时改为两只衰减器近似端接，12 月 2 日用户报告已恢复原现场 30 dB 链。耦合器随件说明书标注 2–40 MHz，实测频响与整链电平仍待核对，详见 [设备清单](docs/INVENTORY.md)。
 
 ## 从这里开始
 
-- [最新实验：拔掉读卡器后的近似端接 PSD](experiments/EXP-0018-reader-unplugged-pad/README.md)
+- [最新实验：恢复现场接收链后的 PSD 基线](experiments/EXP-0019-restored-field-reader-unplugged/README.md)
+- [拔掉读卡器后的近似端接 PSD](experiments/EXP-0018-reader-unplugged-pad/README.md)
 - [近似端接与现场 PSD 对照](experiments/EXP-0017-pad-receiver-background/README.md)
 - [统一掩码与分频带条件性比值](experiments/EXP-0016-common-mask-event-bands/README.md)
 - [原始 PSD、条件性 SNR 和频偏对照](experiments/EXP-0013-psd-snr-frequency-offset/README.md)
@@ -30,7 +31,8 @@
 - [实验目录与状态](experiments/README.md)
 - [此前 HackRF 分频带复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
 - [前期实测分析：5.12 µs 重复结构与条件性功率比](experiments/EXP-0006-preamble-and-burst-power/README.md)
-- [最新日志：接收、存储清理与测量方向调整](journal/2026-12-01.md)
+- [最新日志：现场接收链恢复与读卡器对照](journal/2026-12-02.md)
+- [接收、存储清理与测量方向调整](journal/2026-12-01.md)
 - [设备确认、IQ 归档与物理层特征](journal/2026-11-30.md)
 - [建仓与早期验证日志](journal/2026-11-25.md)
 - [日常记录与提交方法](docs/RECORDING_WORKFLOW.md)
@@ -65,6 +67,7 @@
 | 统一掩码与分频带比值 | EXP-0016：相同九事件与相邻背景 | 12 MHz 掩码内 6.70–7.10 dB；小频带背景变化拒绝 11/117；不代表硬件改善 |
 | 近似端接接收本底 | EXP-0017：40 dB 衰减器串联、远端开路，1 秒 IQ | 16 MHz 强线与历史空闲接近；13.56 MHz 区域低约 16 dB；来源与实际匹配未确定 |
 | 读卡器拔除报告后对照 | EXP-0018：1 秒近似端接 IQ | 16 MHz 强线仍在；13.56 MHz 窄窗小幅变化，原现场链 RFID 影响未排除 |
+| 恢复现场链基线 | EXP-0019：12 月 2 日 1 秒 IQ | 16 MHz 强线不再突出；未见明显掩码功率突发，PLC 入链与 RFID 因果待验证 |
 | 离线分析示例 | 合成数据 | 用于验证工具，不代表实际 PLC 波形 |
 | 分频带信号／背景比 | 新 IQ 已完成有条件估算 | EXP-0008 的 16–24 MHz 约 8.8 dB，22–30 MHz 约 10.6 dB；背景变化的频带拒绝报告，PLC 身份与芯片 SNR 仍未知 |
 

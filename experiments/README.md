@@ -28,5 +28,6 @@
 | EXP-0016 | [统一掩码与逐频带信号背景测量](EXP-0016-common-mask-event-bands/README.md) | 同九事件，12 MHz 掩码内 6.70–7.10 dB；117 个小频带组合中 11 个因背景变化拒绝；没有新增 IQ |
 | EXP-0017 | [近似端接与现场背景 PSD 对照](EXP-0017-pad-receiver-background/README.md) | 1 秒新 IQ；16 MHz 强线基本不变、13.56 MHz 区域低约 16 dB；临时端接匹配未测，来源与标定未完成 |
 | EXP-0018 | [读卡器拔除后的近似端接 PSD](EXP-0018-reader-unplugged-pad/README.md) | 1 秒新 IQ；16 MHz 强线仍在，13.56 MHz 窄窗低 0.389 dB；原现场链 RFID 因果未确立 |
+| EXP-0019 | [恢复现场链后的读卡器断开状态 PSD](EXP-0019-restored-field-reader-unplugged/README.md) | 跨日 1 秒基线；16 MHz 不再突出，未见明显功率突发；有效 PLC 和 RFID 因果未确立 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。
