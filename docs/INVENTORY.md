@@ -47,3 +47,6 @@
 
 
 用户随后明确“不给RFID供电了”，当前计划记录为 RFID 持续不供电；不会据此改写 F 的继承状态或认定已独立验证 RF 场关闭。[EXP-0020](../experiments/EXP-0020-fine-time-field-diagnostics/README.md) 离线复用 F，不改接线、不新增器材或 IQ。
+
+
+16:07 用户准备完成并要求开始，HackRF 访问和独立 RAW_IO 运行库核对通过。[EXP-0021](../experiments/EXP-0021-reader-off-three-second-capture/README.md) 沿用名义 30 dB 现场链录制三秒，已停止。通信和 RFID 状态为上下文／继承报告，物理连接未独立确认；没有修改增益、衰减或限幅器。当前仍未确认可测 SNR 的有效 PLC 突发。

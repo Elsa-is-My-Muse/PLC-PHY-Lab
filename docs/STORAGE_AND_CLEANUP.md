@@ -2,7 +2,7 @@
 
 ## 当前保留的波形
 
-2026-12-01 14:51（UTC+8）清理后保留 4.08 GB，随后增加 A／B／C／D／E 五份各 32 MB 的短录制。2026-12-02 15:15 新增恢复现场接收链后的 F 一秒录制。只读清单现为 **8 个 IQ 文件，合计 4.272 GB**，D 盘可用约 **68.23 GiB**；空间为当时快照。本轮只新增 32 MB，没有删除。根目录仍为 `D:/PLC-PHY-Lab-Captures/`，下表文件名均为 `stream.cs8`：
+2026-12-01 清理后保留 4.08 GB，随后增加 A／B／C／D／E／F 六份各 32 MB 的短录制。2026-12-02 16:07 经用户准备完成后新增 G 三秒、96 MB。只读清单现为 **9 个 IQ 文件，合计 4.368 GB**，D 盘当时可用约 **68.12 GiB**；空间为当时快照。本轮只新增 96 MB，没有删除。根目录仍为 `D:/PLC-PHY-Lab-Captures/`，下表文件名均为 `stream.cs8`：
 
 | 会话目录 | IQ 大小 | 保留用途 |
 | --- | ---: | --- |
@@ -14,12 +14,13 @@
 | `psd-pad-D-14mhz-20261201-183123` | 32 MB | 40 dB 衰减器串联、远端开路的近似端接背景；16 MHz 强线仍在 |
 | `psd-rfid-unplugged-E-14mhz-20261201-185522` | 32 MB | 用户报告拔掉读卡器后的近似端接背景；16 MHz 仍在，13.56 MHz 窄窗小幅变化 |
 | `psd-field-reader-unplugged-F-14mhz-20261202-151525` | 32 MB | 用户报告恢复现场链／通信后基线；16 MHz 不再突出，有效 PLC 及 RFID 因果待验证 |
+| `psd-reader-off-G-14mhz-20261202-160750` | 96 MB | 用户准备完成后的三秒接收；零报告溢出／零触轨，尚未确认可测 SNR 的 PLC 突发 |
 
 九条已解报文在第一目录的 `analysis/equalizer-20261201-1359/verification/deduplicated-management.local.pcap`。相邻 `packet-sample-index.csv` 给出文件内样本位置；PCAP 时间戳为零，不作为实际射频时间。
 
 旧片段自身的样本零点对应原恢复录制的第 540,000,000 个样本：**原始样本位置 = 片段位置 + 540,000,000**。片段目录内的 `session.json`、`excerpt-verification.local.json`、`retained-events.local.json` 记录映射、来源与哈希。清理前已复核相关完整源段哈希、拼接范围哈希，并核对旧成功事件周围样本；这次提取没有重新运行解码器。旧候选清单的文件名和偏移需转换后才能用于片段，不能直接套用原整段路径。
 
-两份通信 IQ 的哈希、PSD 与运行库参数见 [EXP-0014](../experiments/EXP-0014-psd-tuning-controls/README.md)；新空闲 C 及通信／空闲对照见 [EXP-0015](../experiments/EXP-0015-idle-background-psd/README.md)。近似端接 D 的哈希、临时接线及与 A／C 比较见 [EXP-0017](../experiments/EXP-0017-pad-receiver-background/README.md)。读卡器拔除报告后的 E 见 [EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md)。恢复现场链后的 F 见 [EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md)。录制均已结束，不自动持续采集。
+两份通信 IQ 的哈希、PSD 与运行库参数见 [EXP-0014](../experiments/EXP-0014-psd-tuning-controls/README.md)；新空闲 C 及通信／空闲对照见 [EXP-0015](../experiments/EXP-0015-idle-background-psd/README.md)。近似端接 D 的哈希、临时接线及与 A／C 比较见 [EXP-0017](../experiments/EXP-0017-pad-receiver-background/README.md)。读卡器拔除报告后的 E 见 [EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md)。恢复现场链后的 F 见 [EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md)，三秒 G 的哈希、接收参数与 PSD 见 [EXP-0021](../experiments/EXP-0021-reader-off-three-second-capture/README.md)。录制均已结束，不自动持续采集。
 
 ## 已执行的清理
 

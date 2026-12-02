@@ -12,8 +12,8 @@
       "firmware_reported": "2024.02.1",
       "calibration_status": "unknown",
       "user_confirmed_on": "2026-11-30",
-      "last_device_check_on": "2026-11-30",
-      "latest_capture_evidence": "experiments/EXP-0019-restored-field-reader-unplugged/README.md"
+      "last_device_check_on": "2026-12-02",
+      "latest_capture_evidence": "experiments/EXP-0021-reader-off-three-second-capture/README.md"
     },
     {
       "id": "coupler-01",
@@ -144,17 +144,17 @@
     "external_attenuation_db_nominal": 30,
     "independently_verified_connections": false,
     "input_protection_validation": "not_independently_verified",
-    "capture_evidence": "experiments/EXP-0019-restored-field-reader-unplugged/README.md",
-    "role": "restored_field_reader_unplugged",
-    "communication_state": "communicating_user_reported_contextual",
+    "capture_evidence": "experiments/EXP-0021-reader-off-three-second-capture/README.md",
+    "role": "field_reader_unpowered_user_reported",
+    "communication_state": "communicating_user_reported_contextual_ready",
     "effective_plc_signal_in_latest_capture_verified": false,
     "nearby_reader_state": "unpowered_by_user_instruction",
     "nearby_reader_state_origin_report_date": "2026-12-02",
     "nearby_reader_rf_off_independently_verified": false,
-    "nearby_reader_state_at_latest_capture": "unplugged_user_reported_inherited",
+    "nearby_reader_state_at_latest_capture": "unpowered_by_user_instruction_inherited",
     "nearby_reader_current_instruction": "Keep RFID unpowered; user instruction after capture F. Do not infer retrospective RF-off verification.",
     "reader_repower_control_status": "deferred_by_user_choice",
-    "latest_offline_analysis_evidence": "experiments/EXP-0020-fine-time-field-diagnostics/README.md"
+    "latest_offline_analysis_evidence": "experiments/EXP-0021-reader-off-three-second-capture/README.md"
   },
   "last_field_receive_setup": {
     "reported_on": "2026-11-30",
