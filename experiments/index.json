@@ -200,6 +200,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0022-startup-bursts-psd-background/README.md"
+    },
+    {
+      "id": "EXP-0023",
+      "slug": "multi-burst-background-repetition",
+      "title": "多突发背景、分频带功率与重复结构对照",
+      "status": "inconclusive",
+      "recorded_date": "2026-12-02",
+      "performed_date": "2026-12-02",
+      "path": "EXP-0023-multi-burst-background-repetition/README.md"
     }
   ]
 }

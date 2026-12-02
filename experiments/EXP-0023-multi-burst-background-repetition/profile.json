@@ -1,0 +1,103 @@
+{
+  "schema": "plc-phy-lab.multiburst-profile.v1",
+  "source_sha256": "3e3dd31c20f90cde8c036cfb36d9f8ea0003ecd3d7acfc14997ac61f415b7572",
+  "reference_sha256": "f6293d02e40f26ade5d0228c4b7f824b1877e7bbb8c74b2b1ce99517bdf0e57d",
+  "template_sha256": "e30747e8a511494364b20ad7448ef5993696e51fbcb70bcdda011ceb1b205744",
+  "template_repository_commit": "bb808003ed110eb63ddc5a9695dd117604ff811f",
+  "template_repository_path": "hpgprx/ref-data/HPAV1.1HybridPreamble.float",
+  "analysis_saved_seconds": [
+    0.1,
+    2.95
+  ],
+  "selection": {
+    "nfft": 2048,
+    "hop": 1024,
+    "threshold_db_over_own_masked_median": 3,
+    "merge_support_gaps_us": 256,
+    "support_duration_us": [
+      600,
+      1500
+    ],
+    "time_strata": 10,
+    "rule": "First support-duration-qualified energy group whose start lies in each equal saved-time stratum. No screening by power ratio, template match or frequency outcome.",
+    "exploratory": true,
+    "population_representative": false,
+    "threshold_counts_are_packet_counts": false
+  },
+  "intervals_from_energy_support_start_us": {
+    "before": [
+      -840,
+      -440
+    ],
+    "on": [
+      160,
+      560
+    ],
+    "after": [
+      1360,
+      1760
+    ]
+  },
+  "band_hz": [
+    8000000,
+    21000000
+  ],
+  "excluded_bands_hz": [
+    [
+      13435000,
+      13685000
+    ],
+    [
+      13875000,
+      14125000
+    ],
+    [
+      14875000,
+      15125000
+    ],
+    [
+      15875000,
+      16125000
+    ]
+  ],
+  "power_nfft": 1024,
+  "power_nfft_sensitivity": [
+    512,
+    1024,
+    2048
+  ],
+  "background_shift_sensitivity_us": [
+    -40,
+    0,
+    40
+  ],
+  "max_background_difference_db": 1.0,
+  "max_background_subband_difference_db": 3.0,
+  "template_search_start_offsets_us": [
+    -128,
+    256
+  ],
+  "template_screen_minimum_correlation": 0.2,
+  "frequency_notch_configurations": {
+    "raw": [],
+    "notch16": [
+      16000000
+    ],
+    "notch3": [
+      16000000,
+      14000000,
+      13560000
+    ]
+  },
+  "frequency_anchor": "Same current-record notch3 template-maximum sample for all modes and same-saved-time G controls. G is a different recording, not synchronized.",
+  "cfo_min_coherence": 0.5,
+  "cfo_max_estimator_difference_hz": 500,
+  "cfo_anchor_left_us": 20,
+  "cfo_anchor_right_us": 170,
+  "post_inspection_note": "Selection, windows and preprocessing chosen after EXP-0022 and a pilot on the same H; fixed for this exploratory batch, not a blind validation.",
+  "same_file_control_anchor_offsets_us": {
+    "before": -1000,
+    "after": 1400
+  },
+  "template_controls": "H before/after use the same search-start range at shifted anchors; G uses the same saved-time anchor in a different recording. Not independent RF ground truth."
+}

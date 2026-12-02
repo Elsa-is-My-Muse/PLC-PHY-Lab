@@ -32,5 +32,6 @@
 | EXP-0020 | [短时功率与未归因谱线](EXP-0020-fine-time-field-diagnostics/README.md) | 无新 IQ；128 µs 下掩码功率最大抬升 0.614 dB；移动窄谱线不能作为 PLC 频偏；RFID 保持不供电 |
 | EXP-0021 | [RFID 断电状态下三秒接收检查](EXP-0021-reader-off-three-second-capture/README.md) | 新增 96 MB；零报告溢出／零触轨；未见明确宽带突发，当前 SNR／CFO 留空；9 份 IQ 共 4.368 GB |
 | EXP-0022 | [启动后的宽带突发、PSD 与局部背景](EXP-0022-startup-bursts-psd-background/README.md) | 新增 96 MB；宽带突发最大抬升 7.472 dB，示例条件性比值 5.608 dB；PLC 身份与 CFO 待验证，16 MHz 强线仍在 |
+| EXP-0023 | [多突发背景、分频带功率与重复结构](EXP-0023-multi-burst-background-repetition/README.md) | 无新 IQ；10 样本条件性比值 4.757–5.651 dB，129/130 小带通过背景筛选；前导匹配明显，三陷波 CFO 仅 3/10 通过诊断 |
 
 建立新实验：`python -m tools.new_experiment --slug your-test --title "实验标题"`。新目录与 JSON 索引会自动建立；上表为建库时的精选入口，后续记录以 JSON 索引和各实验目录为准。

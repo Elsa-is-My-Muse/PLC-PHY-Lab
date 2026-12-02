@@ -23,6 +23,8 @@
 
 两份通信 IQ 的哈希、PSD 与运行库参数见 [EXP-0014](../experiments/EXP-0014-psd-tuning-controls/README.md)；新空闲 C 及通信／空闲对照见 [EXP-0015](../experiments/EXP-0015-idle-background-psd/README.md)。近似端接 D 的哈希、临时接线及与 A／C 比较见 [EXP-0017](../experiments/EXP-0017-pad-receiver-background/README.md)。读卡器拔除报告后的 E 见 [EXP-0018](../experiments/EXP-0018-reader-unplugged-pad/README.md)。恢复现场链后的 F 见 [EXP-0019](../experiments/EXP-0019-restored-field-reader-unplugged/README.md)，三秒 G 的哈希、接收参数与 PSD 见 [EXP-0021](../experiments/EXP-0021-reader-off-three-second-capture/README.md)。启动后的 H 见 [EXP-0022](../experiments/EXP-0022-startup-bursts-psd-background/README.md)。录制均已结束，不自动持续采集。
 
+本轮 [EXP-0023](../experiments/EXP-0023-multi-burst-background-repetition/README.md) 仅复用 H／G 做多突发测量，新增 IQ 0 字节；没有新录制或删除。上述十份／4.464 GB 总量保持不变。
+
 ## 已执行的清理
 
 用户明确确认保留上述两份波形、删除其余旧 IQ。实际删除 **29 个旧会话中的 533 个 `.cs8` 文件，共 68,960,605,615 字节（68.96 GB）**；只删除精确清单中的文件，没有删除目录。原先约 72.80 GB 的 IQ，在额外保存 0.24 GB 片段后减至 4.08 GB，净减少约 68.72 GB。
