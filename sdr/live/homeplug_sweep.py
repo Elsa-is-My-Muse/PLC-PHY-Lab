@@ -19,6 +19,7 @@ from PyQt5 import QtCore, QtGui, QtWidgets
 import pyqtgraph as pg
 import numpy as np
 from tools.sweep_data import SweepAssembler, parse_row
+from sdr.live.metrics_panel import MetricsPanel
 
 
 class LiveSweep(QtWidgets.QMainWindow):
@@ -58,7 +59,7 @@ class LiveSweep(QtWidgets.QMainWindow):
         self.stopping = False
         self.snapshot_taken = False
         stamp = datetime.now().strftime('%Y%m%d_%H%M%S_%f')
-        self.session_dir = ROOT / 'data/processed' / f'live-sweep-{stamp}'
+        self.session_dir = ROOT / 'data/processed' / f'live-sweep-{stamp}-{os.getpid()}'
         self.session_dir.mkdir(parents=True, exist_ok=False)
 
         main = QtWidgets.QWidget()
@@ -117,12 +118,33 @@ class LiveSweep(QtWidgets.QMainWindow):
         self.footer = QtWidgets.QLabel('当前链路记录：MICU300A-S（整缆穿环）→ 限幅器 → VAT-30A+ → HackRF。关闭窗口会停止本窗口的接收。')
         self.footer.setWordWrap(True)
         layout.addWidget(self.footer)
-        self.setCentralWidget(main)
+        self.tabs = QtWidgets.QTabWidget()
+        self.tabs.addTab(main, '全频段扫频与瀑布图')
+        self.metrics = MetricsPanel()
+        self.tabs.addTab(self.metrics, '射频指标  ·  PSD / 信号背景比 / 相对频偏')
+        self.setCentralWidget(self.tabs)
+        self.tabs.currentChanged.connect(self.change_mode)
         self.configure_band()
-        if args.autostart:
+        if args.replay or args.metrics:
+            self.tabs.setCurrentIndex(1)
+            if args.replay:
+                QtCore.QTimer.singleShot(100, lambda: self.metrics.start(args.replay))
+        elif args.autostart:
             QtCore.QTimer.singleShot(200, self.start)
         if args.stop_after > 0:
             QtCore.QTimer.singleShot(round(args.stop_after * 1000), self.close)
+
+    def change_mode(self, index):
+        if index == 1:
+            if self.process.state() != QtCore.QProcess.NotRunning:
+                self.stop()
+                if not self.process.waitForFinished(1200):
+                    self.force_stop()
+                    self.process.waitForFinished(1000)
+            self.setWindowTitle('PLC-PHY-Lab | HackRF 射频指标（接收）')
+        else:
+            self.metrics.shutdown()
+            self.setWindowTitle('PLC-PHY-Lab | HackRF 全频段扫频（接收）')
 
     def configure_band(self):
         self.high_mhz = int(self.band.currentData())
@@ -135,7 +157,7 @@ class LiveSweep(QtWidgets.QMainWindow):
             self.stop()
 
     def start(self):
-        if self.process.state() != QtCore.QProcess.NotRunning:
+        if self.tabs.currentIndex() != 0 or self.process.state() != QtCore.QProcess.NotRunning:
             return
         self.configure_band()
         self.assembler = SweepAssembler(2e6, self.high_mhz * 1e6)
@@ -326,6 +348,7 @@ class LiveSweep(QtWidgets.QMainWindow):
         self.footer.setText(f'画面已保存到：{path}（本地）')
 
     def closeEvent(self, event):
+        self.metrics.shutdown()
         self.stopping = True
         self.refresh_timer.stop()
         if self.process.state() != QtCore.QProcess.NotRunning:
@@ -345,6 +368,8 @@ def main():
     parser.add_argument('--vga-gain', type=int, choices=range(0, 63, 2), default=32)
     parser.add_argument('--bin-width', type=int, default=50000)
     parser.add_argument('--autostart', action='store_true')
+    parser.add_argument('--metrics', action='store_true', help='Open RF metrics tab without starting RX')
+    parser.add_argument('--replay', type=Path, help='Replay a closed three-second snapshot, no device access')
     parser.add_argument('--stop-after', type=float, default=0, help='Bounded smoke check, seconds; 0 keeps GUI open')
     parser.add_argument('--snapshot-after', type=float, default=0)
     args = parser.parse_args()

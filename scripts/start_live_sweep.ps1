@@ -1,7 +1,9 @@
 param(
     [string]$RadiocondaRoot = 'D:/000_soft/radioconda',
     [ValidateSet(30, 40)][int]$HighMHz = 30,
-    [double]$SnapshotAfter = 0
+    [double]$SnapshotAfter = 0,
+    [switch]$Metrics,
+    [string]$Replay = ''
 )
 $ErrorActionPreference = 'Stop'
 $ProjectRoot = Split-Path -Parent $PSScriptRoot
@@ -15,9 +17,17 @@ $OriginalPath = $env:PATH
 try {
     $env:PATH = "$RadiocondaRoot;$(Join-Path $RadiocondaRoot 'Library/bin');$OriginalPath"
     # The visible window is the requested interactive viewer; no console is needed.
-    $Arguments = @(('"' + $ViewerScript + '"'), '--hackrf-sweep', ('"' + $SweepExecutable + '"'), '--high-mhz', "$HighMHz", '--autostart', '--snapshot-after', "$SnapshotAfter")
+    $Arguments = @(('"' + $ViewerScript + '"'), '--hackrf-sweep', ('"' + $SweepExecutable + '"'), '--high-mhz', "$HighMHz", '--snapshot-after', "$SnapshotAfter")
+    if ($Replay) {
+        $Session = (Resolve-Path -LiteralPath $Replay).Path
+        $Arguments += @('--replay', ('"' + $Session + '"'))
+    } elseif ($Metrics) {
+        $Arguments += '--metrics'
+    } else {
+        $Arguments += '--autostart'
+    }
     $ViewerProcess = Start-Process -FilePath $PythonExecutable -ArgumentList $Arguments -WorkingDirectory $ProjectRoot -WindowStyle Normal -PassThru
-    Write-Output "Live receive viewer started (PID $($ViewerProcess.Id)); closing its window releases HackRF."
+    Write-Output "PLC viewer started (PID $($ViewerProcess.Id))."
 }
 finally {
     $env:PATH = $OriginalPath

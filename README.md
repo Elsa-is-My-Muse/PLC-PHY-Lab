@@ -30,7 +30,7 @@
 - [测量链路与输入保护](docs/MEASUREMENT_CHAIN.md)
 - [接电脑测 PSD、分频带 SNR 与频偏](docs/PSD_SNR_GUIDE.md)
 - [PSD／SNR 实测范围与 SLAC／V2GTP 报文来源](docs/PROTOCOL_CAPTURE.md)
-- [实时查看 2–30／2–40 MHz 全频段扫频](sdr/live/README.md)
+- [上位机：全频段扫频、PSD、信号／背景比与相对频偏](sdr/live/README.md)
 - [整根充电电缆穿环：取样原理与接法确认](docs/reading/WHOLE_CABLE_COUPLING.md)
 - [实验目录与状态](experiments/README.md)
 - [此前 HackRF 分频带复测：PSD、过载检查与条件性 SNR](experiments/EXP-0008-hackrf-psd-snr-recheck/README.md)
