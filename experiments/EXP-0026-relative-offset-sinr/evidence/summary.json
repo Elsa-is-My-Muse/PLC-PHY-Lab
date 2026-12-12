@@ -1,0 +1,220 @@
+{
+  "schema": "plc-phy-lab.exp0026.v1",
+  "sessions": [
+    {
+      "capture_started_host_utc": "2026-12-02T10:21:38.880969+00:00",
+      "source_sha256": "499fd0ccb6c2dae5ff7320675c1142cd6ed72dd400ccba681616336f84e07ed2",
+      "report_sha256": "bc7207467b2f39a5be14f9274b4cf80730bdf0e56ae4b0af46a9d27cd0ef21c4",
+      "duration_qualified": 297,
+      "signal_background_db": {
+        "count": 289,
+        "median": 5.1226766150791825,
+        "p10": 4.866623216911421,
+        "p90": 5.391082097046577
+      },
+      "offset_candidates_hz": {
+        "count": 258,
+        "median": 280.7025540898053,
+        "p10": 245.02046562633265,
+        "p90": 312.05609583607173
+      },
+      "relative_at_14mhz_hz": 280.7025540898053
+    },
+    {
+      "capture_started_host_utc": "2026-12-02T11:09:44.953632+00:00",
+      "source_sha256": "507e47879b2fe4cbd1cbefbd9376c493b684886d160e405425765cf7318b92e6",
+      "report_sha256": "04fbee2477f29a671ac0999621561f3051cabea00e360e2f82daa702152d4db1",
+      "duration_qualified": 303,
+      "signal_background_db": {
+        "count": 295,
+        "median": 5.3376764373629015,
+        "p10": 5.026973139318144,
+        "p90": 5.637282741283988
+      },
+      "offset_candidates_hz": {
+        "count": 276,
+        "median": 279.6582782946099,
+        "p10": 247.12531743283634,
+        "p90": 314.80553188389223
+      },
+      "relative_at_14mhz_hz": 279.6582782946099
+    },
+    {
+      "capture_started_host_utc": "2026-12-02T11:10:26.938091+00:00",
+      "source_sha256": "268ed7e12807d29a231337e0d1864e2482fe7d4ab4f55c9dccd5cb2f99bc8a96",
+      "report_sha256": "ec4b8804476bd22af461d1a569f827a99273f8eba3f30e198445e3eed35883db",
+      "duration_qualified": 295,
+      "signal_background_db": {
+        "count": 289,
+        "median": 5.114706291502449,
+        "p10": 4.801749142960788,
+        "p90": 5.394193337107022
+      },
+      "offset_candidates_hz": {
+        "count": 268,
+        "median": 276.6907538021013,
+        "p10": 242.61173544759959,
+        "p90": 317.35033848733383
+      },
+      "relative_at_14mhz_hz": 276.6907538021013
+    },
+    {
+      "capture_started_host_utc": "2026-12-02T11:20:36.519135+00:00",
+      "source_sha256": "92e68a9bc0513ed2cb39c6f0576a7d3701fb893711b9999fa0afcb6b5c15e81d",
+      "report_sha256": "40e99d3fa6eae635fc913e599935708c6b0b7033ab9b526dc74e1532a8b791b5",
+      "duration_qualified": 294,
+      "signal_background_db": {
+        "count": 281,
+        "median": 5.15897018173209,
+        "p10": 4.88482137804533,
+        "p90": 5.4216727880802695
+      },
+      "offset_candidates_hz": {
+        "count": 264,
+        "median": 278.6015706388204,
+        "p10": 243.1434181767459,
+        "p90": 314.5926632719335
+      },
+      "relative_at_14mhz_hz": 278.6015706388204
+    },
+    {
+      "capture_started_host_utc": "2026-12-02T11:46:12.797912+00:00",
+      "source_sha256": "272bb6ca7806bd3a97caff680cd4a955ec9f4df2443fdf4fc3da8b0c32133bd7",
+      "report_sha256": "69713ac3b2c4478fc0f07f4bfb0dbd6c38a074975cf41a1d9b56b7b258f22441",
+      "duration_qualified": 0,
+      "signal_background_db": {
+        "count": 0
+      },
+      "offset_candidates_hz": {
+        "count": 0
+      },
+      "relative_at_14mhz_hz": null
+    }
+  ],
+  "offset_code_sha256": "a1fbe6b9a583ff136a27ef0c3d4dc409aa1cc68a81ddd53102e297c443ac9df2",
+  "scope": "Historical masked signal/background and relative phase drift only",
+  "all": {
+    "duration_qualified": 1189,
+    "signal_background_db": {
+      "count": 1154,
+      "median": 5.171249019577204,
+      "p10": 4.882096231851443,
+      "p90": 5.46808815814377
+    },
+    "offset_probes": 1154,
+    "offset_candidates_hz": {
+      "count": 1066,
+      "median": 279.34710013025636,
+      "p10": 244.40779939918679,
+      "p90": 315.16788957541246
+    },
+    "control_probes": 2308,
+    "control_passes": 0,
+    "repetition_checks_hz": {
+      "preamble": {
+        "count": 1154,
+        "median": 406.58222390120585,
+        "p10": -268.4587581557545,
+        "p90": 1072.02106726548
+      },
+      "frame_cp": {
+        "count": 1154,
+        "median": 313.33259799608726,
+        "p10": 25.40877331229007,
+        "p90": 614.7860342412864
+      },
+      "payload_cp": {
+        "count": 1135,
+        "median": 313.3996058928596,
+        "p10": -19.25244126657114,
+        "p90": 619.1719349741677
+      }
+    },
+    "slope_hz_per_mhz": {
+      "count": 1066,
+      "median": 20.0,
+      "p10": 8.0,
+      "p90": 33.0
+    },
+    "relative_at_14mhz_hz": 279.34710013025636,
+    "absolute_device_hz": null,
+    "modem_snr_db": null
+  },
+  "excluding_first_per_stratum": {
+    "duration_qualified": 1149,
+    "signal_background_db": {
+      "count": 1114,
+      "median": 5.1713456032298115,
+      "p10": 4.880290398115938,
+      "p90": 5.470205801425937
+    },
+    "offset_probes": 1114,
+    "offset_candidates_hz": {
+      "count": 1029,
+      "median": 279.3876979119433,
+      "p10": 244.31652148882168,
+      "p90": 315.38828552047863
+    },
+    "control_probes": 2228,
+    "control_passes": 0,
+    "repetition_checks_hz": {
+      "preamble": {
+        "count": 1114,
+        "median": 405.62993587235917,
+        "p10": -259.54754502224426,
+        "p90": 1072.02106726548
+      },
+      "frame_cp": {
+        "count": 1114,
+        "median": 315.9265795216985,
+        "p10": 26.693913438539948,
+        "p90": 610.2826035371318
+      },
+      "payload_cp": {
+        "count": 1096,
+        "median": 312.2848287734064,
+        "p10": -19.13951200707144,
+        "p90": 617.7062614296443
+      }
+    },
+    "slope_hz_per_mhz": {
+      "count": 1029,
+      "median": 20.0,
+      "p10": 8.0,
+      "p90": 33.0
+    },
+    "relative_at_14mhz_hz": 279.3876979119433,
+    "absolute_device_hz": null,
+    "modem_snr_db": null
+  },
+  "offset_rejections": {
+    "weak_or_boundary_fit": 61,
+    "weak_repetition": 19,
+    "repetition_disagreement": 7,
+    "lag_disagreement_or_ambiguity": 1
+  },
+  "independent_fft": {
+    "windows": 1154,
+    "max_abs_difference_db": 6.217248937900877e-15
+  },
+  "in_memory_fixed_anchor_checks": {
+    "input_count_per_shift": 1066,
+    "observed_change_hz_by_added_hz": {
+      "-400": {
+        "count": 1063,
+        "median": -399.869818067536,
+        "p10": -405.00547064775833,
+        "p90": -395.4036891532054
+      },
+      "100": {
+        "count": 1013,
+        "median": 99.97426822393197,
+        "p10": 98.75002651731536,
+        "p90": 101.33019044095064
+      },
+      "900": {
+        "count": 0
+      }
+    }
+  }
+}

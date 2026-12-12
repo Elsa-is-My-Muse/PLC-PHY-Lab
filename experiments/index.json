@@ -227,6 +227,15 @@
       "recorded_date": "2026-12-02",
       "performed_date": "2026-12-02",
       "path": "EXP-0025-current-psd-snr-offset/README.md"
+    },
+    {
+      "id": "EXP-0026",
+      "slug": "relative-offset-sinr",
+      "title": "历史三秒波形的条件信号背景比与相对频偏复核",
+      "status": "completed",
+      "recorded_date": "2026-12-12",
+      "performed_date": "2026-12-12",
+      "path": "EXP-0026-relative-offset-sinr/README.md"
     }
   ]
 }

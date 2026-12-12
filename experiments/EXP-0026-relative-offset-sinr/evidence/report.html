@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLC 信号与频偏 | 2026-12-02 的历史波形</title>
+<style>
+body{max-width:850px;margin:30px auto;padding:0 18px;color:#202828;background:#fff;font:16px/1.65 'Microsoft YaHei',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,footer,small{color:#536364;font-size:14px}h1{margin:5px 0 18px;font-size:25px}h2{font-size:18px;margin:20px 0 8px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:30px;border-block:1px solid #cbd6d4;padding:18px 0}
+strong{display:block;color:#006c5a;font-size:34px;line-height:1.5}article+article strong{color:#254bb1}p{margin:5px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid #e1e6e6;padding:8px;text-align:right}th{background:#f1f5f4}td:first-child,th:first-child{text-align:left}
+footer{margin-top:18px}summary{cursor:pointer;color:#204ba5;font-weight:bold}details{margin-top:15px}a{color:#204ba5}
+@media(max-width:630px){body{margin-top:16px}section{grid-template-columns:1fr;gap:15px}td,th{font-size:13px;padding:7px 3px}h1{font-size:22px}}
+</style>
+<header>PLC-PHY-Lab · EXP-0026　历史录制：2026-12-02（UTC+8）</header>
+<h1>充电电缆上的突发信号有多强？频率偏了多少？</h1>
+<section>
+  <article><b>信号相对背景的功率比</b><strong>5.17 dB</strong>
+    <p>把背景算作 1 份，扣除背景后，估出的信号约为 <b>3.3 份</b>。背景里还有干扰，所以这不是 PLC 芯片测到的信噪比。</p>
+    <small>1,154 个窗口的中位数 · 中间 80% 为 4.88 至 5.47 dB</small></article>
+  <article><b>相对 HackRF 的频偏估计</b><strong>+279 Hz</strong>
+    <p>以 14 MHz 为参考，收到的波形比预期偏高。HackRF 自身也可能有偏差，<b>不能确定是车端还是桩端偏了</b>。</p>
+    <small>1,066 个窗口的中位数 · 中间 80% 为 +244 至 +315 Hz</small></article>
+</section>
+<h2>五段录制，每段 3 秒</h2>
+<table>
+  <thead><tr><th>开始时间</th><th>信号／背景</th><th>相对频偏</th><th>有效窗口<br>功率 / 频偏</th></tr></thead>
+  <tbody>
+    <tr><td>18:21:38</td><td>5.12 dB</td><td>+281 Hz</td><td>289 / 258</td></tr>
+    <tr><td>19:09:44</td><td>5.34 dB</td><td>+280 Hz</td><td>295 / 276</td></tr>
+    <tr><td>19:10:26</td><td>5.11 dB</td><td>+277 Hz</td><td>289 / 268</td></tr>
+    <tr><td>19:20:36</td><td>5.16 dB</td><td>+279 Hz</td><td>281 / 264</td></tr>
+    <tr><td>19:46:12</td><td colspan="2">无符合时长的突发</td><td>0 / 0</td></tr>
+  </tbody>
+</table>
+<p>前四段的频偏中位数相差约 4 Hz。最后一段没有测量结果，不代表频偏为零。另有一次录制出现 USB 溢出，已排除；一次未录到数据。</p>
+<p><b>这些数值不能判断充电是否会掉线。</b> 当时的充电状态、发射方都没有确认，记录也没有和故障时刻对齐。</p>
+<details><summary>测了哪些频率？怎样检查结果？</summary>
+  <p>整根电缆穿过 MICU300A-S。8 至 21 MHz 内排除四小段后，共统计 12 MHz。背景取自突发前后。每个窗口都独立复算过功率比。没有测到完整 PLC 频段或 CP 与 PE 间的差分电压。</p>
+  <p>频偏来自多符号相位变化，限于 ±480 Hz 范围内的合格结果。给已选波形分别加上 +100 Hz、−400 Hz，测回的变化中位数为 +99.97 Hz、−399.87 Hz。这验证了变化方向，不是硬件校准。</p>
+  <p>统计以窗口为单位，不是报文数。中间 80% 反映窗口间的差异，不是误差范围或置信区间。</p>
+</details>
+<footer>2026-12-12 离线复算 · 非实时数据 · <a href="summary.json">数值与校验记录</a></footer>
+</html>

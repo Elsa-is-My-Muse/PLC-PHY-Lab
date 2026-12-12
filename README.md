@@ -4,7 +4,9 @@
 
 这是一个持续更新的个人学习与实验项目。现阶段使用 HackRF One、PLC 耦合器、限幅器和衰减器，逐步研究耦合前端、信道、噪声及 OFDM。它记录设备确认程度、实验设置、原始数据格式和结论的证据；当前功能包括分频段 GNU Radio 接收流程、离线 IQ／PSD 分析与手选突发／空闲区间的分频带 SNR 估计。
 
-> **2026-12-02 当前重点：RFID 保持不供电，暂缓解码，优先 PSD、SNR 与频偏。** [EXP-0025](experiments/EXP-0025-current-psd-snr-offset/README.md) 新采三秒 IQ（96 MB），输出原始 Welch PSD；固定 12 MHz 掩码内十个突发的条件信号／背景比 **4.936–5.465 dB，中位 5.128 dB**，频偏未通过跨模式检查。已新增三秒快照启动脚本与本机桌面入口，采完恢复扫频并打开报告。[EXP-0024](experiments/EXP-0024-stopped-plc-background-control/README.md) 的停止后记录仍有前导特征短突发，不能当作纯噪声。本次采集已结束，当前仅扫频窗口持续接收；共保留 13 份 IQ、4.752 GB。
+> **2026-12-12 · 频偏与信号质量**　[EXP-0026](experiments/EXP-0026-relative-offset-sinr/README.md) 离线复核 12 月 2 日五段三秒录制，四段有结果。保留的 12 MHz 内，信号／背景功率比中位数 **5.17 dB**；以 14 MHz 为参考，相对 HackRF 的频偏估计中位数 **+279 Hz**。不能当作芯片 SNR 或车／桩晶振偏差。见[一页报告](experiments/EXP-0026-relative-offset-sinr/evidence/report.html)和[三秒测量入口](docs/PSD_SNR_GUIDE.md)。本次没有新录制，解码仍暂停。
+
+> 2026-12-02：[EXP-0025](experiments/EXP-0025-current-psd-snr-offset/README.md) 新采三秒 IQ（96 MB），输出原始 Welch PSD；固定 12 MHz 掩码内十个突发的条件信号／背景比 **4.936–5.465 dB，中位 5.128 dB**，旧方法频偏未通过跨模式检查。[EXP-0024](experiments/EXP-0024-stopped-plc-background-control/README.md) 的停止后记录仍有前导特征短突发，不能当作纯噪声。
 
 > 2026-11-30 新进展：[EXP-0011](experiments/EXP-0011-expanded-slac-decoding/README.md) 已从自己的 HackRF IQ 验证 13 条 SLAC、5 种消息、11 份不同内容，全部来自车辆侧。另一组终端的 9 个候选仅帧头通过、载荷 CRC 失败，尚未恢复完整双向 SLAC 或 V2GTP。关键 IQ 片段、PCAP、地址和密钥留在本地；旧整段 IQ 已按后续保留方案清理。
 

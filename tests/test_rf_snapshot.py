@@ -71,6 +71,32 @@ class SnapshotQualityTests(unittest.TestCase):
         self.assertEqual(summary['screened_relative_offset_candidates_hz'], [])
         self.assertIsNone(summary['reported_device_frequency_offset_hz'])
 
+    def test_extended_html_shows_capture_time_and_all_window_results(self):
+        stats = {'duration_qualified': 15,
+                 'signal_background_db': {'count': 14, 'median': 5.17, 'p10': 4.88, 'p90': 5.47},
+                 'offset_candidates_hz': {'count': 12, 'median': 279.3}, 'offset_probes': 14,
+                 'relative_at_14mhz_hz': 279.3, 'control_passes': 0}
+        report = {'session_name': 'example', 'summary': summarize_events([]), 'extended': {'all': stats},
+                  'capture': {'audit': {'capture_started_host_utc': '2026-12-02T10:21:38+00:00'}}}
+        html = make_html(report, [])
+        for value in ('2026-12-02 18:21:38', '5.17 dB', '3.3 份', '+279 Hz', '14 MHz', '±480 Hz'):
+            self.assertIn(value, html)
+        stats.update(relative_at_14mhz_hz=None, control_passes=1)
+        html = make_html(report, [])
+        self.assertNotIn('+279 Hz', html)
+        self.assertIn('相邻背景', html)
+        self.assertIn('5.17 dB', html)
+
+    def test_empty_extended_html_never_falls_back_to_old_estimates(self):
+        from tools.ofdm_offset import summarize
+        report = {'session_name': 'example', 'summary': summarize_events([example()]),
+                  'extended': {'all': summarize([])}}
+        html = make_html(report, [])
+        self.assertIn('没有找到符合时长要求', html)
+        self.assertIn('未估算频偏', html)
+        self.assertNotIn('5.00 dB', html)
+        self.assertNotIn('+0 Hz', html)
+
     def test_transport_overrun_rejects_before_writing_rf_report(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)/'report'

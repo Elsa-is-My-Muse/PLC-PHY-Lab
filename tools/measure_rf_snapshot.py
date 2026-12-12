@@ -2,13 +2,13 @@
 
 PSD uses normalized complex sample units squared/Hz. Burst/background ratios
 are conditional S/(N+I), not independently verified modem SNR. Frequency results
-remain per-event repeated-waveform diagnostics, not identified device offsets.
+describe relative phase drift at a reference frequency, not a device oscillator.
 """
 from __future__ import annotations
 
 import argparse
 import csv
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import escape
 import json
 from pathlib import Path
@@ -21,6 +21,7 @@ from tools.compare_tuned_psd import COMMON_BAND, EXCLUSIONS, analyze_capture, db
 from tools.find_slac_candidates import IQStream, normalized_correlation, template_at_rate
 from tools.inspect_fine_time import scan, summarize
 from tools.iq_notch import ComplexNotch, NotchedIQStream
+from tools import ofdm_offset
 from tools.rf_metrics import (homeplug_frequency_diagnostics, psd_metadata,
     restore_rf_reference, signal_background_metrics)
 
@@ -109,7 +110,7 @@ def frequency_at(reader, anchor):
     return homeplug_frequency_diagnostics(restored, round(left*75_000_000/reader.rate))
 
 
-def measure_event(stream, readers, template, support, number):
+def measure_support(stream, reader, template, support):
     anchor = support['start_saved_sample']
     bounds = {key: [anchor+round(t*stream.rate/1e6) for t in times]
               for key, times in INTERVALS_US.items()}
@@ -117,22 +118,52 @@ def measure_event(stream, readers, template, support, number):
     args = (values['on'], values['before'], values['after'], stream.rate,
             stream.metadata['center_frequency_hz'], COMMON_BAND)
     power, rf, spectra = signal_background_metrics(*args, EXCLUSIONS, nfft=1024)
-    raw_power, _, _ = signal_background_metrics(*args, nfft=1024)
     controls = {'on': anchor, 'before': anchor-round(1e-3*stream.rate),
                 'after': anchor+round(1.4e-3*stream.rate)}
-    templates = {key: template_peak(readers['notch3'], template, position)
+    templates = {key: template_peak(reader, template, position)
                  for key, position in controls.items()}
-    refined = templates['on']['sample']
+    return {'energy_selection': support, 'measurement_windows_saved_samples': bounds,
+            'power': power, 'template': templates}, rf, spectra, args
+
+
+def measure_event(stream, readers, template, support, number):
+    record, rf, spectra, args = measure_support(stream, readers['notch3'], template, support)
+    raw_power, _, _ = signal_background_metrics(*args, nfft=1024)
+    refined = record['template']['on']['sample']
     frequency_anchors = {'on': refined, 'before': refined-round(1e-3*stream.rate),
                          'after': refined+round(1.4e-3*stream.rate)}
-    record = {'id': f'event-{number:02d}', 'energy_selection': support,
-        'measurement_windows_saved_samples': bounds, 'power': power,
-        'unmasked_power_diagnostic': raw_power, 'template': templates,
+    record.update({'id': f'event-{number:02d}', 'unmasked_power_diagnostic': raw_power,
         'frequency': {key: {mode: frequency_at(reader, position)
                            for mode, reader in readers.items()}
-                      for key, position in frequency_anchors.items()}}
+                      for key, position in frequency_anchors.items()}})
     record['relative_offset_candidate_hz'] = offset_candidate(record)
     return record, rf, spectra
+
+
+def extended_measurement(stream, reader, template, selection, records):
+    """Keep the original ten windows and the remaining supports distinguishable."""
+    original = {r['energy_selection']['start_saved_sample']: r for r in records}
+    rows = []
+    for group in selection['groups']:
+        if not group['qualifies_duration']:
+            continue
+        start = group['start_saved_sample']
+        record = original.get(start)
+        if record is None:
+            record, _, _, _ = measure_support(stream, reader, template, group)
+        accepted = ratio_qualified(record)
+        anchor = record['template']['on']['sample']
+        rows.append({'start_sample': start, 'template_sample': anchor, 'original': start in original,
+                     'power_rejections': record['power']['rejection_reasons'],
+                     'template_correlations': {k: v['maximum_correlation'] for k, v in record['template'].items()},
+                     'ratio_db': record['power']['conditional_signal_to_background_db'] if accepted else None,
+                     'offset': ofdm_offset.inspect_event(stream, anchor) if accepted else None})
+    return {'schema': 'plc-phy-lab.relative-offset.v1', 'reference_hz': ofdm_offset.CENTER,
+            'method_sha256': sha256_file(Path(ofdm_offset.__file__)),
+            'scope': 'Exploratory masked QPSK phase fit; no sender identity, absolute clock or modem SNR',
+            'all': ofdm_offset.summarize(rows),
+            'original': ofdm_offset.summarize([r for r in rows if r['original']]),
+            'remaining': ofdm_offset.summarize([r for r in rows if not r['original']]), 'rows': rows}
 
 
 def write_csv(path, fields, rows):
@@ -197,6 +228,20 @@ def plot_report(output, report, rf, density, track, records, event_spectra):
     plt.close(fig)
 
 
+def display_ratio(report):
+    if 'extended' in report:
+        return report['extended']['all']['signal_background_db']
+    return report['summary']['conditional_signal_to_background_db']
+
+
+def capture_time(report):
+    start = report.get('capture', {}).get('audit', {}).get('capture_started_host_utc')
+    if not start:
+        return ''
+    local = datetime.fromisoformat(start).astimezone(timezone(timedelta(hours=8)))
+    return f'录制时间：{local:%Y-%m-%d %H:%M:%S}（UTC+8） · '
+
+
 def plot_explanation(output, report, rf, density):
     """Plain-language figures from existing metrics, without remeasuring IQ."""
     import matplotlib
@@ -210,7 +255,7 @@ def plot_explanation(output, report, rf, density):
     if font_path.exists():
         font_manager.fontManager.addfont(str(font_path))
         family = font_manager.FontProperties(fname=font_path).get_name()
-    ratio = report['summary']['conditional_signal_to_background_db']
+    ratio = display_ratio(report)
     with plt.rc_context({'font.family': family, 'axes.unicode_minus': False, 'font.size': 11}):
         fig, axes = plt.subplots(2, 1, figsize=(11, 8), constrained_layout=True,
                                  gridspec_kw={'height_ratios': [1.4, 1]})
@@ -221,7 +266,7 @@ def plot_explanation(output, report, rf, density):
         selected = (rf >= 15_875_000)&(rf < 16_125_000)
         if selected.any():
             peak = np.flatnonzero(selected)[np.argmax(density[selected])]
-            axes[0].annotate('16 MHz 附近有突出强线\n来源尚未确认',
+            axes[0].annotate('16 MHz 附近的局部峰值',
                 xy=(rf[peak]/1e6, float(db(density[peak]))),
                 xytext=(17.3, float(db(density[peak]))-15),
                 arrowprops={'arrowstyle': '->', 'color': '#b45309'}, color='#92400e', fontsize=10)
@@ -256,27 +301,51 @@ def plot_explanation(output, report, rf, density):
 
 def make_html(report, records):
     summary = report['summary']
-    ratio = summary['conditional_signal_to_background_db']
+    ratio = display_ratio(report)
+    extended = report.get('extended', {}).get('all')
     candidates = summary['screened_relative_offset_candidates_hz']
     if ratio['count']:
         multiple = 10**(ratio['median']/10)
         ratio_heading = f"约 {ratio['median']:.2f} dB"
         ratio_explanation = f'把背景看作 1 份，扣除背景后估出的信号约为 {multiple:.1f} 份。'
-        ratio_detail = f"这次检查了 {ratio['count']} 个通过筛查的窗口，结果为 {ratio['min']:.2f}–{ratio['max']:.2f} dB，中位数为 {ratio['median']:.2f} dB。"
+        if extended:
+            ratio_detail = (f"{extended['duration_qualified']} 个符合时长的窗口中，{ratio['count']} 个通过信号和背景检查。"
+                            f"中间 80% 的比值为 {ratio['p10']:.2f} 至 {ratio['p90']:.2f} dB。窗口数不代表报文数。")
+        else:
+            ratio_detail = f"这次检查了 {ratio['count']} 个通过筛查的窗口，结果为 {ratio['min']:.2f}–{ratio['max']:.2f} dB，中位数为 {ratio['median']:.2f} dB。"
         activity = '这次看到了高于附近背景的突发信号。它们的来源和报文内容还没有通过解码确认。'
     else:
         ratio_heading = '暂时没有可用数值'
         ratio_explanation = '还没有同时通过背景和波形筛查的窗口。'
         ratio_detail = '当前数据不足以给出通过筛查的信号／背景比。'
-        activity = '本次还没有通过全部筛查的突发窗口，需要结合信号活动再做检查。'
+        activity = '有符合时长的窗口，但没有通过背景和波形检查的信号。' if extended and extended['duration_qualified'] else '没有找到符合时长要求的突发窗口。'
     offset_heading = '还没测准' if not candidates else '有候选，仍待确认'
     offset_explanation = ('前导和循环前缀两种检查方法没有在不同滤波条件下稳定对上。'
                           if not candidates else '只得到部分突发的相对频偏候选，尚未确认设备的绝对频偏。')
+    if extended:
+        hz = extended['relative_at_14mhz_hz']
+        count = extended['offset_candidates_hz']['count']
+        if hz is None:
+            offset_heading = '暂无可靠估计'
+            if not ratio['count']:
+                offset_explanation = '没有通过信号筛查的窗口，未估算频偏。这不代表频偏为零。'
+            elif extended['control_passes']:
+                offset_explanation = '相邻背景也出现类似信号，无法把频偏归给这一组突发。'
+            elif count < 8 or count * 2 < extended['offset_probes']:
+                offset_explanation = f'{count} 个窗口通过频偏检查，数量或占比不足。这不代表频偏为零。'
+            else:
+                offset_explanation = '不同窗口的估计过于分散，或与重复结构的检查结果不一致。'
+        else:
+            offset_heading = f'{hz:+.0f} Hz'
+            offset_explanation = (f'相对 HackRF，以 14 MHz 为参考，{count} 个窗口的估计中位数。'
+                                  '正值表示接收波形比预期偏高，负值表示偏低。只报告 ±480 Hz 内通过检查的结果。')
     spectrum = report.get('capture', {}).get('spectrum_summary', {})
     feature = spectrum.get('feature_windows', {}).get('rf_16mhz', {})
     fraction = feature.get('fraction_of_full_digital_band_power')
     strong_line = (f'16 MHz 附近这一小段占本次全数字带平均功率约 {100*fraction:.1f}%。'
-                   if fraction is not None else '图里需要留意 16 MHz 附近的强线。')
+                   if fraction is not None else '')
+    lower_panel = ('灰色是背景，蓝色是扣除背景后估出的信号；两者加起来才是突发期间的总功率。这是中位比值的换算示意。'
+                   if ratio['count'] else '没有符合条件的功率比，因此不画信号与背景的对比。')
     rows = []
     for number, record in enumerate(records, 1):
         value = record['power']['conditional_signal_to_background_db']
@@ -298,27 +367,28 @@ summary{{cursor:pointer;font-weight:700;padding:12px 0}}details{{margin:20px 0}}
 code{{overflow-wrap:anywhere}}a{{color:#1d4ed8}}@media(max-width:720px){{.cards{{grid-template-columns:1fr}}h1{{font-size:24px}}}}
 </style></head><body>
 <h1>这次测量，先看懂三个结果</h1>
-<p class="subtle">一次 3 秒的接收记录 · 展示重点 8–21 MHz · 本页是这次记录的结果，打开页面不会重新采集。</p>
+<p class="subtle">{capture_time(report)}3 秒快照 · 8–21 MHz · 打开本页不会重新采集。</p>
 <div class="takeaway">{activity} 这份报告还不能单独判断充电通信的好坏。</div>
 <div class="cards">
 <div class="card"><h3>① PSD：各个频率上有多强</h3><div class="value">已经画出来</div><p>横轴是频率。曲线在某处越高，表示接收到的信号在那一小段频率上越强。</p><p>先看峰和起伏的位置。纵轴还没有标定为实际输入功率。</p></div>
 <div class="card"><h3>② 信号相对背景有多强</h3><div class="value">{ratio_heading}</div><p>{ratio_explanation}</p><p>这是选定频带内的估算，背景里包含噪声和干扰；还不能直接当作调制解调器内部的 SNR。</p></div>
-<div class="card"><h3>③ 频偏：频率偏了多少</h3><div class="value pending">{offset_heading}</div><p>{offset_explanation}</p><p>暂时没有一个确认可信的设备频偏数值，也不能据此判断哪一端的时钟有问题。</p></div>
+<div class="card"><h3>③ 相对频偏</h3><div class="value pending">{offset_heading}</div><p>{offset_explanation}</p><p>接收机自身也可能有偏差，不能据此断定车或桩的时钟偏了多少。</p></div>
 </div>
 <section><h2>这张图这样看</h2>
-<p><b>上半张：</b>看信号分布在哪些频率。16 MHz 附近的尖峰很突出，但现在还不知道它来自哪里，也不能把它当成 PLC 的频偏。</p>
-<p><b>下半张：</b>用“几份功率”解释上面的分贝数。灰色是背景，蓝色是扣除背景后估出的信号；两者加起来才是突发期间接收到的总功率。这是中位比值的换算示意。</p>
+<p><b>上半张：</b>看信号分布在哪些频率。不能把 16 MHz 附近的峰值位置当成 PLC 的频偏。</p>
+<p><b>下半张：</b>{lower_panel}</p>
 <img src="reading-guide.png" alt="中文读图说明：各频率的相对强弱，以及信号和背景功率的份数关系">
 <p>{ratio_detail}</p>
-<div class="note"><b>为什么要排除几段频率？</b> {strong_line} 如果直接把所有频率加在一起，它会掩盖其他频率上的突发变化。因此，图中橙色底的四小段没有参与信号／背景比计算；原始 PSD 曲线仍保留它们。这个比值只针对保留的 12 MHz，不能推广成整个 PLC 频段的 SNR。</div>
+<div class="note"><b>为什么要排除几段频率？</b> {strong_line} 为免窄带强线掩盖突发变化，图中橙色底的四小段没有参与信号／背景比计算；原始 PSD 曲线仍保留它们。这个比值只针对保留的 12 MHz，不能推广成整个 PLC 频段的 SNR。</div>
 </section>
 <h2>这次结果能说明什么</h2>
 <p>可以用来观察突发是否出现，以及在接线、增益和计算频带都相同的条件下比较不同测量。暂时不能据此给充电链路打分、判定丢包原因，或说车端／桩端的频率偏了多少。</p>
-<details><summary>展开：逐窗口数值和计算方法</summary>
+<details><summary>展开：原抽样窗口与旧方法对照</summary>
+<p>{'首页用全部符合时长的窗口复核。相对频偏来自多个符号的相位变化，并用前导、循环前缀和背景位置复查。下表和原始图只展示旧方法的抽样结果。' if extended else '下表只展示抽样窗口。'}</p>
 <table><tr><th>选取的窗口</th><th>条件信号／背景比（dB）</th><th>相对频偏检查</th></tr>{''.join(rows)}</table>
 <p>PSD 使用双边 Welch 密度，数字归一化为 I/128+jQ/128，单位为归一化样本单位²/Hz；尚未标定为 dBm/Hz。信号／背景比积分范围为 8–21 MHz，排除四处强线附近的频段后保留 12 MHz。</p>
 <p>算法先取突发前后两个窗口的平均功率作为背景，再从突发期间总功率中扣除背景，最后计算 <code>10 log10(估出的信号功率 / 背景功率)</code>。背景中可能还有干扰或漏检的通信，因此结果属于有条件的 S/(N+I)。</p>
-<p>频偏有 {len(candidates)}/{len(records)} 个窗口通过全部候选检查。两种重复结构的估计、不同滤波模式和背景控制需要相互支持；这些检查也不能替代发送端识别和频率参考。</p>
+<p>旧方法：有 {len(candidates)} 个抽样窗口通过频偏检查。两种重复结构的估计、不同滤波模式和背景控制需要相互支持；这些检查也不能替代发送端识别和频率参考。</p>
 <p>完整参数见 <a href="report.json">结果 JSON</a>；数值可下载 <a href="mean-psd.csv">PSD CSV</a> 和 <a href="events.csv">窗口 CSV</a>。</p>
 </details>
 <details><summary>展开：原始分析图，供进一步研究</summary>
@@ -385,7 +455,8 @@ def run(session, output, template_path):
         'template_repository_commit': 'bb808003ed110eb63ddc5a9695dd117604ff811f',
         'method_code_sha256': sha256_file(Path(__file__)),
         'selection_scope': 'Exploratory first duration-qualified support in each of ten equal time strata; no selection by ratio or CFO result',
-        'summary': summarize_events(records), 'events': records}
+        'summary': summarize_events(records), 'events': records,
+        'extended': extended_measurement(stream, readers['notch3'], template, selection, records)}
     output.mkdir(parents=True, exist_ok=False)
     write_json_exclusive(output/'report.json', report)
     rf = frequencies+14_000_000
@@ -407,7 +478,7 @@ def main():
     parser.add_argument('--template', type=Path, default=ROOT/'.cache/hpgp-emis-rx/hpgprx/ref-data/HPAV1.1HybridPreamble.float')
     args = parser.parse_args()
     result = run(args.session.resolve(), args.output_dir.resolve(), args.template.resolve())
-    print(json.dumps(result['summary'], indent=2, allow_nan=False))
+    print(json.dumps(result['extended']['all'], indent=2, allow_nan=False))
 
 
 if __name__ == '__main__':
